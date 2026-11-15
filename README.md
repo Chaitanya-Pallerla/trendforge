@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-11-14
+## TrendForge daily report — 2026-11-15
 
-_775 repositories and 260 discussions analyzed from api, hackernews, search, trending-daily, trending-weekly._
+_776 repositories and 245 discussions analyzed from api, hackernews, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **AI Agents** | 27.4k | new | [astryx](https://github.com/meta/astryx), [OpenMausBot](https://github.com/milind-soni/OpenMausBot), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) |
-| 2 | **AI Coding Tools** | 18.8k | new | [OpenMausBot](https://github.com/milind-soni/OpenMausBot), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
-| 3 | **Developer Tools** | 18.6k | new | [sherlock](https://github.com/sherlock-project/sherlock), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
-| 4 | **LLM Apps & RAG** | 17.5k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model), [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) |
-| 5 | **Infra, Self-hosting & Security** | 12.6k | new | [sherlock](https://github.com/sherlock-project/sherlock), [OpenMausBot](https://github.com/milind-soni/OpenMausBot), [cleanyourtv](https://github.com/Gathin23/cleanyourtv) |
-| 6 | **Web & App Frameworks** | 12.1k | new | [astryx](https://github.com/meta/astryx), [OpenMausBot](https://github.com/milind-soni/OpenMausBot), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
-| 7 | **MCP Tooling** | 7.8k | new | [ui](https://github.com/vercel-labs/ui), [OpenBot](https://github.com/CopilotKit/OpenBot), [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
-| 8 | **Browser Agents** | 4.3k | new | [agent-browser](https://github.com/vercel-labs/agent-browser), [OpenBot](https://github.com/CopilotKit/OpenBot), [kitesurf](https://github.com/cloudflare/kitesurf) |
+| 1 | **AI Agents** | 33.0k | new | [astryx](https://github.com/meta/astryx), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [OpenMausBot](https://github.com/milind-soni/OpenMausBot) |
+| 2 | **LLM Apps & RAG** | 25.9k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
+| 3 | **AI Coding Tools** | 25.8k | new | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [OpenMausBot](https://github.com/milind-soni/OpenMausBot), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
+| 4 | **Developer Tools** | 22.3k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [sherlock](https://github.com/sherlock-project/sherlock), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
+| 5 | **Web & App Frameworks** | 19.0k | new | [astryx](https://github.com/meta/astryx), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [OpenMausBot](https://github.com/milind-soni/OpenMausBot) |
+| 6 | **Infra, Self-hosting & Security** | 13.4k | new | [sherlock](https://github.com/sherlock-project/sherlock), [OpenMausBot](https://github.com/milind-soni/OpenMausBot), [cleanyourtv](https://github.com/Gathin23/cleanyourtv) |
+| 7 | **MCP Tooling** | 8.7k | new | [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp), [agent-autoloop](https://github.com/KKKKhazix/agent-autoloop), [solidcraft](https://github.com/tangency-labs/solidcraft) |
+| 8 | **Local Inference** | 4.1k | new | [Mika](https://github.com/wangzan101/Mika), [bla](https://github.com/qybaihe/bla), [llama.cpp](https://github.com/ggml-org/llama.cpp) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 111.5k | +667 today | Python CLI that searches social networks for accounts matching a username. |
-| [meta/astryx](https://github.com/meta/astryx) | 27.7k | +13.4k this week | Open-source design system that can be fully customized and is built to work with agents. |
-| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 22.5k | +528 today | Open-source alternative to Grok Bot that gives bots a virtual machine to use. |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 32.2k | +1.2k today | Rust project for understanding how software works and building your own. |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 73.8k | +1.5k today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
-| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 18.9k | +472 today | Open-source plugin for designing and reviewing software with agents |
-| [anthropics/skills](https://github.com/anthropics/skills) | 194.4k | +429 today | Anthropic's public repository of Agent Skills for Claude. |
-| [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 72.1k | +827 today | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time… |
-| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 51.0k | +424 today | Rust CLI that lets AI agents drive a browser through the accessibility tree. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 22.4k | +878 today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [meta/astryx](https://github.com/meta/astryx) | 28.5k | +792 today | Open-source design system that can be fully customized and is built to work with agents. |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 33.4k | +1.2k today | Rust project for understanding how software works and building your own. |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 75.4k | +1.5k today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
+| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 112.1k | +601 today | Python CLI that searches social networks for accounts matching a username. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 23.5k | +1.0k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 23.1k | +520 today | Open-source alternative to Grok Bot that gives bots a virtual machine to use. |
+| [anthropics/skills](https://github.com/anthropics/skills) | 195.1k | +677 today | Anthropic's public repository of Agent Skills for Claude. |
+| [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | 10.0k | +689 today | misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux |
+| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 19.5k | +585 today | Open-source plugin for designing and reviewing software with agents |
+| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 58.1k | +431 today | Tool that removes bloatware from Android or Google TV over Wi-Fi and adds an Apple TV-style home screen. |
 
 ### 🎓 For students
 
@@ -144,23 +144,23 @@ _775 repositories and 260 discussions analyzed from api, hackernews, search, tre
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 459.1k | +37 today | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 401.6k | +45 today | :books: Freely available programming books |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372.0k | +41 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 364.4k | +32 today | A complete computer science study plan to become a software engineer. |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 289.7k | +69 today | Curated list of project-based tutorials |
-| [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | 226.1k | +21 today | All Algorithms implemented in Python |
-| [getify/You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) | 184.9k | +4 today | A book series (2 published editions) on the JS language. |
-| [krahets/hello-algo](https://github.com/krahets/hello-algo) | 132.3k | +20 today | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 82.7k | +207 today | Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-frien… |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 8.1k | +102 today | 数学（小学到高中）、英语（三年级到高中）、初中物理的知识图谱：1644 个知识点、2403 条先修边、6723 道题，对齐课标，附自适应前置诊断。 |
+| [reacher-z/Awesome-REA](https://github.com/reacher-z/Awesome-REA) | 2.9k | +94 today | Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, … |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 87.0k | +49 today | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
+| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | 47.2k | +56 today | A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate va… |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372.1k | +69 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 289.8k | +57 today | Curated list of project-based tutorials |
+| [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) | 2.1k | +12 today | Official SGLang x Datawhale course on LLM inference: understand inference, build a mini-sglang from scratch, then read the real SGLang so… |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [microsoft/vscode](https://github.com/microsoft/vscode/contribute) — 195.4k★ · TypeScript
-- [langgenius/dify](https://github.com/langgenius/dify/contribute) — 161.1k★ · Python
-- [vercel/next.js](https://github.com/vercel/next.js/contribute) — 143.5k★ · JavaScript
-- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/contribute) — 135.7k★ · TypeScript
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 135.0k★ · C++
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 107.6k★ · TypeScript
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 135.2k★ · C++
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 107.7k★ · TypeScript
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 86.6k★ · Rust
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 93.5k★ · TypeScript
+- [langgenius/dify](https://github.com/langgenius/dify/contribute) — 161.2k★ · Python
+- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 97.0k★ · Python
 
 ### 💡 Build opportunities
 
@@ -173,6 +173,16 @@ Growth is going to tools that give agents new abilities. vercel-labs/agent-deskt
 - **Skill Bench** _(intermediate 🎓)_ — A harness that runs the same tasks with and without a skill and reports the difference in results. Skill authors and teams choosing skills would use it.
 - **Skill Lockfile** _(beginner 🎓)_ — A CLI that installs skills from several repos, pins their versions and flags overlapping or conflicting instructions. Developers mixing skill packs would use it.
 - **Agent Action Replay** _(advanced)_ — A recorder that captures accessibility-tree actions from desktop and browser agents and lets users replay them step by step. Teams auditing computer-use agents would use it.
+
+#### LLM Apps & RAG
+
+Users want output that doesn't look AI-generated and agents that remember context. hallmark (+5987) and unslop target generic AI design, and claude-mem (+5130) handles memory. Interest in structured reasoning over data also appears in auto-ontology (+10159).
+
+**Gaps:** No objective way to measure whether a design looks AI-generated; Memory plugins don't let users inspect or edit what was stored; Few ways to connect ontology layers to existing RAG stacks
+
+- **Slop Score** _(intermediate 🎓)_ — A tool that screenshots a UI and scores it on common AI-generated design patterns, so users can compare results before and after applying hallmark or unslop. Designers and agent users would use it.
+- **Memory Inspector** _(beginner 🎓)_ — A local UI for browsing, editing and deleting the compressed sessions stored by claude-mem-style plugins. Heavy agent users would use it.
+- **Ontology-to-RAG Adapter** _(advanced)_ — A library that adds results from an auto-ontology graph to vector search retrieval. RAG builders would use it.
 
 #### AI Coding Tools
 
@@ -193,16 +203,6 @@ Rust CLIs built for agents lead this category: agent-desktop gained +12120 and w
 - **Worktree Board** _(beginner 🎓)_ — A terminal UI that shows each Git worktree with its branch, the agent running in it, its diff size and test status. Developers running parallel agents would use it.
 - **PR Provenance** _(intermediate 🎓)_ — A git hook plus a GitHub Action that attaches a summary of the agent session and its prompts to each PR. Reviewers using pr-agent-style tools would use it.
 - **Repo Trust Check** _(intermediate 🎓)_ — A CLI that reviews a plugin repo before installation, checking its network calls, credential use and install scripts. Developers trying trending plugins would use it.
-
-#### LLM Apps & RAG
-
-Users want output that doesn't look AI-generated and agents that remember context. hallmark (+5987) and unslop target generic AI design, and claude-mem (+5130) handles memory. Interest in structured reasoning over data also appears in auto-ontology (+10159).
-
-**Gaps:** No objective way to measure whether a design looks AI-generated; Memory plugins don't let users inspect or edit what was stored; Few ways to connect ontology layers to existing RAG stacks
-
-- **Slop Score** _(intermediate 🎓)_ — A tool that screenshots a UI and scores it on common AI-generated design patterns, so users can compare results before and after applying hallmark or unslop. Designers and agent users would use it.
-- **Memory Inspector** _(beginner 🎓)_ — A local UI for browsing, editing and deleting the compressed sessions stored by claude-mem-style plugins. Heavy agent users would use it.
-- **Ontology-to-RAG Adapter** _(advanced)_ — A library that adds results from an auto-ontology graph to vector search retrieval. RAG builders would use it.
 
 <!-- TRENDFORGE:END -->
 
