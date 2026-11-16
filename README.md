@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-11-15
+## TrendForge daily report — 2026-11-16
 
-_776 repositories and 245 discussions analyzed from api, hackernews, search, trending-daily, trending-weekly._
+_757 repositories and 223 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **AI Agents** | 33.0k | new | [astryx](https://github.com/meta/astryx), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [OpenMausBot](https://github.com/milind-soni/OpenMausBot) |
-| 2 | **LLM Apps & RAG** | 25.9k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
-| 3 | **AI Coding Tools** | 25.8k | new | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [OpenMausBot](https://github.com/milind-soni/OpenMausBot), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
-| 4 | **Developer Tools** | 22.3k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [sherlock](https://github.com/sherlock-project/sherlock), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
-| 5 | **Web & App Frameworks** | 19.0k | new | [astryx](https://github.com/meta/astryx), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [OpenMausBot](https://github.com/milind-soni/OpenMausBot) |
-| 6 | **Infra, Self-hosting & Security** | 13.4k | new | [sherlock](https://github.com/sherlock-project/sherlock), [OpenMausBot](https://github.com/milind-soni/OpenMausBot), [cleanyourtv](https://github.com/Gathin23/cleanyourtv) |
-| 7 | **MCP Tooling** | 8.7k | new | [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp), [agent-autoloop](https://github.com/KKKKhazix/agent-autoloop), [solidcraft](https://github.com/tangency-labs/solidcraft) |
-| 8 | **Local Inference** | 4.1k | new | [Mika](https://github.com/wangzan101/Mika), [bla](https://github.com/qybaihe/bla), [llama.cpp](https://github.com/ggml-org/llama.cpp) |
+| 1 | **AI Agents** | 38.9k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [astryx](https://github.com/meta/astryx), [modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) |
+| 2 | **LLM Apps & RAG** | 31.6k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
+| 3 | **AI Coding Tools** | 29.4k | new | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
+| 4 | **Developer Tools** | 24.1k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [sherlock](https://github.com/sherlock-project/sherlock), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
+| 5 | **Web & App Frameworks** | 15.4k | new | [astryx](https://github.com/meta/astryx), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ag-ui](https://github.com/ag-ui-protocol/ag-ui) |
+| 6 | **MCP Tooling** | 12.0k | new | [blender-ai-mcp-addon](https://github.com/hitkeeen/blender-ai-mcp-addon), [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp), [stitch-skills](https://github.com/google-labs-code/stitch-skills) |
+| 7 | **Infra, Self-hosting & Security** | 11.3k | new | [sherlock](https://github.com/sherlock-project/sherlock), [cleanyourtv](https://github.com/Gathin23/cleanyourtv), [codex-security](https://github.com/openai/codex-security) |
+| 8 | **Local Inference** | 5.9k | new | [blender-ai-mcp-addon](https://github.com/hitkeeen/blender-ai-mcp-addon), [Mika](https://github.com/wangzan101/Mika), [bla](https://github.com/qybaihe/bla) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [meta/astryx](https://github.com/meta/astryx) | 28.5k | +792 today | Open-source design system that can be fully customized and is built to work with agents. |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 33.4k | +1.2k today | Rust project for understanding how software works and building your own. |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 75.4k | +1.5k today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
-| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 112.1k | +601 today | Python CLI that searches social networks for accounts matching a username. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 23.5k | +1.0k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 23.1k | +520 today | Open-source alternative to Grok Bot that gives bots a virtual machine to use. |
-| [anthropics/skills](https://github.com/anthropics/skills) | 195.1k | +677 today | Anthropic's public repository of Agent Skills for Claude. |
-| [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | 10.0k | +689 today | misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux |
-| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 19.5k | +585 today | Open-source plugin for designing and reviewing software with agents |
-| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 58.1k | +431 today | Tool that removes bloatware from Android or Google TV over Wi-Fi and adds an Apple TV-style home screen. |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 77.0k | +1.6k today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 34.4k | +1.0k today | Rust project for understanding how software works and building your own. |
+| [meta/astryx](https://github.com/meta/astryx) | 29.4k | +815 today | Open-source design system that can be fully customized and is built to work with agents. |
+| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 112.9k | +780 today | Python CLI that searches social networks for accounts matching a username. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 24.5k | +1.0k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | 11.0k | +930 today | misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux |
+| [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 7.8k | +1.2k today | Keep your coding agent up to date with the latest web best practices |
+| [anthropics/skills](https://github.com/anthropics/skills) | 195.7k | +628 today | Anthropic's public repository of Agent Skills for Claude. |
+| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 20.1k | +677 today | Open-source plugin for designing and reviewing software with agents |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | 17.1k | +675 today | A Claude skill that redesigns generic, AI-looking UI into a more polished interface. |
 
 ### 🎓 For students
 
@@ -144,23 +144,23 @@ _776 repositories and 245 discussions analyzed from api, hackernews, search, tre
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 82.7k | +207 today | Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-frien… |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 8.1k | +102 today | 数学（小学到高中）、英语（三年级到高中）、初中物理的知识图谱：1644 个知识点、2403 条先修边、6723 道题，对齐课标，附自适应前置诊断。 |
-| [reacher-z/Awesome-REA](https://github.com/reacher-z/Awesome-REA) | 2.9k | +94 today | Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, … |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 87.0k | +49 today | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
-| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | 47.2k | +56 today | A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate va… |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372.1k | +69 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 289.8k | +57 today | Curated list of project-based tutorials |
-| [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) | 2.1k | +12 today | Official SGLang x Datawhale course on LLM inference: understand inference, build a mini-sglang from scratch, then read the real SGLang so… |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 83.0k | +274 today | Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-frien… |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 8.2k | +126 today | 数学（小学到高中）、英语（三年级到高中）、初中物理的知识图谱：1644 个知识点、2403 条先修边、6723 道题，对齐课标，附自适应前置诊断。 |
+| [reacher-z/Awesome-REA](https://github.com/reacher-z/Awesome-REA) | 3.0k | +89 today | Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, … |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 87.1k | +112 today | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
+| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | 47.3k | +59 today | A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate va… |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372.1k | +78 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 289.8k | +45 today | Curated list of project-based tutorials |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 459.2k | +33 today | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 135.2k★ · C++
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 107.7k★ · TypeScript
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 86.6k★ · Rust
-- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 93.5k★ · TypeScript
-- [langgenius/dify](https://github.com/langgenius/dify/contribute) — 161.2k★ · Python
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 135.3k★ · C++
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 107.9k★ · TypeScript
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 86.7k★ · Rust
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 93.6k★ · TypeScript
 - [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 97.0k★ · Python
+- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/contribute) — 135.8k★ · TypeScript
 
 ### 💡 Build opportunities
 
