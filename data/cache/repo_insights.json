@@ -238,5 +238,405 @@
     "student_angle": "Shows which UI design choices make an interface look deliberately designed.",
     "category": "ai-coding",
     "analyzed_at": "2026-11-10T03:12:20+00:00"
+  },
+  "anefzaoui/misterdownloadmanager": {
+    "summary": "A cross-platform download manager written in Rust with an egui interface.",
+    "problem": "Gives users on Windows, Mac and Linux an open-source download manager with acceleration, BitTorrent and debrid support.",
+    "audience": "developers",
+    "student_angle": "Shows how a networking-heavy desktop app is built in pure Rust.",
+    "category": "devtools",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "GoogleChrome/modern-web-guidance-src": {
+    "summary": "Source for web best-practice guidance meant to be fed to coding agents.",
+    "problem": "Keeps coding agents from writing outdated web code.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "web",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "kajisho5/ffmpeg-skill": {
+    "summary": "A local video-editing toolkit for coding agents: 42 FFmpeg tools with an MCP server.",
+    "problem": "Lets Claude Code, Cursor and Codex users cut, caption and export video locally, with no cloud services or API keys.",
+    "audience": "developers",
+    "student_angle": "Shows how to wrap a CLI tool like FFmpeg as agent-callable tools.",
+    "category": "mcp",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "libracoder/kiri": {
+    "summary": "A small container runtime in Rust for macOS, Windows and Linux with a built-in tunneling feature.",
+    "problem": "Gives developers a lightweight way to run OCI containers and expose them publicly without Ngrok.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "yetone/magpie": {
+    "summary": "A macOS menu-bar app for switching which model each coding agent CLI uses.",
+    "problem": "Lets developers run tools like Codex or Claude Code on other models such as DeepSeek or Kimi from one place.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "obra/superpowers": {
+    "summary": "An agentic skills framework and software development methodology for coding agents.",
+    "problem": "Gives developers structured workflows so coding agents follow a reliable development process.",
+    "audience": "both",
+    "student_angle": "Teaches disciplined software development steps such as brainstorming and planning.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "JuneYaooo/rea-video": {
+    "summary": "An agent skill that breaks a video down shot by shot and explains how to remake it.",
+    "problem": "Helps creators tell whether each shot was filmed, AI-generated or made with code, and how to reproduce it.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "dream-num/univer": {
+    "summary": "An open-source office SDK for spreadsheets, docs and boards that can be embedded in other products.",
+    "problem": "Lets developers add editing, calculation and collaboration features to their apps for both people and AI agents.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "web",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "google/elephant-goldfish-model": {
+    "summary": "An open-source plugin for designing and reviewing software with agents.",
+    "problem": "Helps developers using Claude Code and similar tools run structured design and review with agents.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "alibaba/open-code-review": {
+    "summary": "A code review tool from Alibaba that combines deterministic pipelines with an LLM agent.",
+    "problem": "Gives teams precise line-level review comments that catch issues like null pointer errors, thread-safety bugs, XSS and SQL injection.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "lemomo-ai/lemo-opuscar": {
+    "summary": "A toolbox of 99 film styles for Claude Code, each with a style prompt and a demo film made entirely in code.",
+    "problem": "Lets creators make short films in code with Claude Code instead of using a video model.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "we-promise/sure": {
+    "summary": "An open-source personal finance app built in Ruby.",
+    "problem": "Gives people a free, community-built way to manage their personal finances.",
+    "audience": "both",
+    "student_angle": "Shows how a real-world Ruby app is built and run as a community project.",
+    "category": "web",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "ag-ui-protocol/ag-ui": {
+    "summary": "An open protocol that defines how AI agents interact with users in frontend apps.",
+    "problem": "Gives developers a standard way to connect agents to user interfaces.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "elementalsouls/Claude-BugHunter": {
+    "summary": "A Claude Code skill bundle for bug bounty and red-team work, with 82 skills and 681 disclosed-report patterns.",
+    "problem": "Helps security researchers find vulnerabilities systematically with Claude Code.",
+    "audience": "developers",
+    "student_angle": "Covers 24 core vulnerability classes, which is useful for learning application security.",
+    "category": "infra-security",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "ZhuLinsen/daily_stock_analysis": {
+    "summary": "An LLM-powered stock analysis system for multiple markets, with news, a dashboard and notifications.",
+    "problem": "Gives investors automated daily stock analysis that can run on a schedule at no cost.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "tradermonty/claude-trading-skills": {
+    "summary": "Claude Code skills for equity market analysis, charting, screeners and trading strategy development.",
+    "problem": "Helps investors and traders use Claude Code for market research.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "addyosmani/agent-skills": {
+    "summary": "Production-grade engineering skills that make AI coding agents follow senior-engineer workflows.",
+    "problem": "Makes coding agents apply consistent quality gates at every step from spec to shipping.",
+    "audience": "both",
+    "student_angle": "Shows the full software lifecycle: define, plan, build, verify, review and ship.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "backnotprop/plannotator": {
+    "summary": "A workspace for planning, annotating and reviewing the work of coding agents.",
+    "problem": "Helps developers stay in control of agents and send them feedback in one click.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "Minireel/HGhub": {
+    "summary": "A plugin-based video player in Rust that has no built-in content sources; users import their own JavaScript plugins.",
+    "problem": "Gives users one interface to browse, search and play content from the sources they add.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+    "summary": "An MCP server and CLI that let coding agents control and inspect a live Chrome browser.",
+    "problem": "Gives AI coding assistants the full power of DevTools for automation, debugging and performance analysis.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "browser-agents",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "horizon-rust/horizon": {
+    "summary": "A from-scratch Rust rewrite of Minecraft: Java Edition 26.3, checked against vanilla with 281 differential harnesses.",
+    "problem": "Gives players a Rust version of Minecraft Java that is tested for consistency with the original game.",
+    "audience": "both",
+    "student_angle": "Shows how differential testing can confirm that a rewrite behaves the same as the original.",
+    "category": "other",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "RoutineMiku/apkstart": {
+    "summary": "An early-stage tool for running Android apps on Windows, built on a bundled QEMU runtime.",
+    "problem": "Lets Windows users install an APK with a double-click and run it in its own window, like a native app.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "devtools",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "google-research/paper-orchestra": {
+    "summary": "A multi-agent framework for automated writing of AI research papers.",
+    "problem": "Helps researchers automate the drafting of research papers.",
+    "audience": "both",
+    "student_angle": "Shows how a multi-agent system splits up a writing task.",
+    "category": "ml-research",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "stablyai/orca": {
+    "summary": "A tool for running a fleet of coding agents such as Claude Code and Codex on your own subscription.",
+    "problem": "Lets developers manage many coding agents across desktop, mobile and remote runtimes.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "microsoft/TokenEconomizer": {
+    "summary": "A Microsoft Research method for controlling the cost of coding agents based on past experience.",
+    "problem": "Cuts coding agent costs; it measured 18.4–30.9% lower mean cost on SWE-Bench tasks.",
+    "audience": "both",
+    "student_angle": "Shows a research approach to measuring and cutting LLM agent costs.",
+    "category": "ml-research",
+    "analyzed_at": "2026-11-17T14:04:18+00:00"
+  },
+  "expo/exact": {
+    "summary": "A Rust framework for writing one app that runs natively on web, macOS, iOS and Linux.",
+    "problem": "Lets developers build cross-platform apps that AI agents can build, run, see and test on every platform.",
+    "audience": "developers",
+    "student_angle": "Shows how one codebase can target several native platforms.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "deepseek-ai/chat-demo": {
+    "summary": "A static browser chat demo powered by the DeepSeek API.",
+    "problem": "Gives users a no-backend, no-install chat client for the DeepSeek API.",
+    "audience": "both",
+    "student_angle": "A simple example of calling an LLM API directly from the browser.",
+    "category": "llm-apps",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "NVIDIA/SkillEvaluator": {
+    "summary": "A multi-tier framework for evaluating AI agent skills and plugins.",
+    "problem": "Helps agent builders measure the quality, overlap and behavioral impact of skills before shipping them.",
+    "audience": "developers",
+    "student_angle": "Teaches how agent evaluation and quality gates work.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "openfilm/openfilm": {
+    "summary": "An open-source AI video agent with an editor, built on top of coding agents.",
+    "problem": "Lets creators turn a coding agent into a video maker and edit whatever it produces.",
+    "audience": "developers",
+    "student_angle": "Shows how HTML and motion graphics can be generated by agents.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "krisgfx9/Wireless-Device-Battery-Monitor": {
+    "summary": "A lightweight Windows tray app showing battery levels of wireless peripherals.",
+    "problem": "Shows mouse, headset, keyboard and controller battery on the taskbar without vendor software.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "affaan-m/ECC": {
+    "summary": "An agent harness optimization system with skills, memory and security for coding agents.",
+    "problem": "Helps users of Claude Code, Codex, Cursor and similar tools get better agent performance.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "Jakeschincariol/day-trader-skill": {
+    "summary": "A set of 11 Claude skills for day trading research and backtesting.",
+    "problem": "Helps traders scan charts, track news and replay outcomes before risking money.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "zortos293/Lichii": {
+    "summary": "A very experimental Nintendo Switch 2 emulator.",
+    "problem": "Aims to run Switch 2 games on other hardware for emulation enthusiasts.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "openai/codex-security": {
+    "summary": "OpenAI's CLI and TypeScript SDK for finding, validating and fixing security vulnerabilities.",
+    "problem": "Helps developers detect and fix vulnerabilities in their code with Codex.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "patch-gg/pixelfx": {
+    "summary": "A collection of 244 pixel art effects as small code snippets, plus a Claude Code skill.",
+    "problem": "Gives game and web developers ready-made pixel effects and a way to generate new ones.",
+    "audience": "both",
+    "student_angle": "Each effect is a small readable example of canvas animation.",
+    "category": "web",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "Noniv/abyssal-garden": {
+    "summary": "A procedurally generated underwater world in a single 97 KB WebGPU HTML file.",
+    "problem": "Demonstrates fully code-generated 3D scenes in the browser with no assets.",
+    "audience": "both",
+    "student_angle": "A compact example of procedural graphics with WebGPU.",
+    "category": "web",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "mvanhorn/last30days-skill": {
+    "summary": "An agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web.",
+    "problem": "Gives users a grounded summary of recent discussion on any topic.",
+    "audience": "both",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "janestreet/agent_skills": {
+    "summary": "Jane Street's collection of SKILL.md agent skills, including a Socratic tutor.",
+    "problem": "Turns an LLM into a strict personal tutor using the Socratic method.",
+    "audience": "students",
+    "student_angle": "The socratic-tutor skill gives structured, question-driven study with review and assessment.",
+    "category": "students",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "tangency-labs/solidcraft": {
+    "summary": "An open-source parametric 3D CAD application in pure Rust.",
+    "problem": "Provides desktop and web CAD with automation through MCP.",
+    "audience": "both",
+    "student_angle": "Shows how parametric B-rep CAD is built in Rust.",
+    "category": "mcp",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "LNPANDY/NX2Apple": {
+    "summary": "A one-click macOS app that packages your own Switch games for iPhone and iPad.",
+    "problem": "Lets users build installable iOS apps from their own games without a terminal.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "hitkeeen/blender-ai-mcp-addon": {
+    "summary": "A Blender addon providing an AI assistant and MCP server.",
+    "problem": "Lets 3D artists control Blender scenes with ChatGPT, Claude, Gemini or Ollama.",
+    "audience": "both",
+    "student_angle": "",
+    "category": "mcp",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "pbakaus/impeccable": {
+    "summary": "A design vocabulary and skill set for coding agents.",
+    "problem": "Helps developers steer and review agent-generated UI to avoid low-quality design.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "KKKKhazix/agent-autoloop": {
+    "summary": "A lightweight automation hub that runs CLI agents like Claude Code and Codex in the background.",
+    "problem": "Lets agents pick up and follow through on tasks unattended, asking the user only when unsure.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "pengchujin/aerial-tv": {
+    "summary": "An open-source, ad-free tvOS-style Android TV launcher.",
+    "problem": "Gives owners of Xiaomi, TCL and other China-market TVs a clean home screen.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "career-ops-hq/career-ops": {
+    "summary": "An open-source AI job search agent that runs locally in AI CLIs.",
+    "problem": "Helps job seekers score listings against their CV, tailor resumes and track applications.",
+    "audience": "both",
+    "student_angle": "Useful for students applying to internships and first jobs.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "getarcaneapp/arcane": {
+    "summary": "A modern web UI for managing Docker containers and Compose stacks.",
+    "problem": "Makes Docker management easier for users of any skill level.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "devtools",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "tashfeenahmed/freellmapi": {
+    "summary": "A gateway that puts many free LLM providers behind one OpenAI-compatible endpoint.",
+    "problem": "Gives experimenters routing and failover across free model endpoints for personal use.",
+    "audience": "both",
+    "student_angle": "Lets students try many models without paid API keys.",
+    "category": "llm-apps",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "modelflare-ai/AnyModelBot": {
+    "summary": "A local-first AI bot platform that works with many models through one Modelflare key.",
+    "problem": "Lets users run personal AI bots with memory and computer use in an app, WeChat or Feishu.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "ggml-org/llama.cpp": {
+    "summary": "LLM inference in C/C++.",
+    "problem": "Lets developers run LLMs efficiently on local hardware.",
+    "audience": "both",
+    "student_angle": "A reference codebase for learning how LLM inference works.",
+    "category": "local-inference",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "valentderah/totk-pc-recomp": {
+    "summary": "A static recompilation of Zelda: Tears of the Kingdom to native Windows and Linux with Vulkan.",
+    "problem": "Lets owners of the game run it natively on PC; game files not included.",
+    "audience": "developers",
+    "student_angle": "Shows how static recompilation ports console binaries.",
+    "category": "other",
+    "analyzed_at": "2026-11-17T14:04:44+00:00"
   }
 }

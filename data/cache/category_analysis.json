@@ -1,319 +1,325 @@
 {
   "ai-agents": {
     "analysis": {
-      "why_trending": "Growth is going to tools that give agents new abilities. vercel-labs/agent-desktop (+12120), cloudflare/security-audit-skill (+10695) and NVIDIA/auto-ontology (+10159) gained the most stars. Skill collections are also growing fast: mattpocock/skills has 319861★ (+9800), and claude-mem added +5130.",
-      "what_exists": "There are skill repos from Anthropic, Matt Pocock and Cloudflare, accessibility-tree CLIs for browsers and desktop apps, and memory plugins like claude-mem. There are also large multi-agent setups such as Claude-Code-Game-Studios, which has 49 agents and 72 skills.",
+      "why_trending": "Skill and methodology repos for coding agents are leading the gains: obra/superpowers added 1905 stars and anthropics/skills added 773. Discussion has moved to trust and safety, with high-scoring HN threads on Windows 11 tracking which agents you use (663pts), keeping credentials away from agents (121pts) and agents choosing hackable options (76pts).",
+      "what_exists": "Skill libraries (anthropics/skills, superpowers), domain toolkits (ffmpeg-skill, modern-web-guidance-src) and agent-ready SDKs (astryx, univer) give agents more abilities. Model switchers like magpie and VM sandboxes like OpenMausBot handle routing and isolation.",
       "gaps": [
-        "No way to test or score whether a skill actually improves agent output",
-        "Skills from different repos can conflict or duplicate each other, and nothing manages that",
-        "Hard to see what agents with desktop or VM access actually did",
-        "Multi-agent setups are hard to debug once they reach dozens of agents"
+        "No simple way to give agents scoped credentials without exposing real secrets",
+        "Third-party skills get no vetting or trust scoring before install",
+        "Nothing checks whether an agent chose an insecure dependency or pattern",
+        "Claims like 'free unlimited frontier models' are not verified for safety"
       ],
       "ideas": [
         {
-          "title": "Skill Bench",
-          "pitch": "A harness that runs the same tasks with and without a skill and reports the difference in results. Skill authors and teams choosing skills would use it.",
-          "why_now": "Skill repos like mattpocock/skills (+9800) and cloudflare/security-audit-skill (+10695) are growing faster than anyone can evaluate them.",
+          "title": "Credential Broker for Agents",
+          "pitch": "A local proxy that injects short-lived, scoped tokens into the API calls an agent makes, so the agent never sees the raw secret. For developers who run coding agents on real repos.",
+          "why_now": "The HN thread on running agents without handing over credentials scored 121pts.",
+          "difficulty": "advanced",
+          "good_for_students": false
+        },
+        {
+          "title": "Skill Auditor",
+          "pitch": "A CLI that statically scans an agent skill bundle for risky shell commands, network calls and prompt-injection text before you install it. For teams adopting skills from public repos.",
+          "why_now": "Skill repos like superpowers (+1905) and anthropics/skills (+773) are spreading fast.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Skill Lockfile",
-          "pitch": "A CLI that installs skills from several repos, pins their versions and flags overlapping or conflicting instructions. Developers mixing skill packs would use it.",
-          "why_now": "Developers now pull skills from several popular sources at once, including Anthropic, Matt Pocock and Cloudflare.",
-          "difficulty": "beginner",
+          "title": "Hackable-Choice Linter",
+          "pitch": "A pre-commit check that flags insecure libraries, weak defaults and outdated patterns that an agent added in a diff. For reviewers of agent-written code.",
+          "why_now": "'Your Agent Will Pick the Hackable One' (76pts) and reports of agents being used to build exploits point to this risk.",
+          "difficulty": "intermediate",
           "good_for_students": true
-        },
-        {
-          "title": "Agent Action Replay",
-          "pitch": "A recorder that captures accessibility-tree actions from desktop and browser agents and lets users replay them step by step. Teams auditing computer-use agents would use it.",
-          "why_now": "agent-desktop (+12120) and agent-browser are giving agents control of real apps.",
-          "difficulty": "advanced",
-          "good_for_students": false
         }
       ]
     },
     "repos": [
-      "milind-soni/OpenMausBot",
+      "Ebony-Vinyl/dsh-our-free-model",
       "meta/astryx",
-      "vercel-labs/agent-desktop",
-      "cloudflare/security-audit-skill",
-      "NVIDIA/auto-ontology",
-      "mattpocock/skills",
       "anthropics/skills",
-      "vercel-labs/agent-browser"
+      "GoogleChrome/modern-web-guidance-src",
+      "kajisho5/ffmpeg-skill",
+      "yetone/magpie",
+      "obra/superpowers",
+      "milind-soni/OpenMausBot"
     ],
-    "analyzed_at": "2026-11-10T03:19:15+00:00"
+    "analyzed_at": "2026-11-17T14:05:34+00:00"
   },
   "devtools": {
     "analysis": {
-      "why_trending": "Rust CLIs built for agents lead this category: agent-desktop gained +12120 and worktrunk gained +2395. Worktree management and PR review (pr-agent, +1822) point to developers running several agents in parallel. sherlock (+4267) is still drawing strong interest.",
-      "what_exists": "Tools here include worktrunk for Git worktrees, pr-agent for AI reviews, agent-autoloop for background agent tasks, and Concat, a video editor that can be scripted over MCP. Several new native Rust apps are also listed.",
+      "why_trending": "Tools for running and controlling agent fleets lead this category: orca (+1052), ECC (+902), chrome-devtools-mcp (+562), TokenEconomizer (+466). Privacy is also a concern, with the Windows 11 telemetry thread at 663pts.",
+      "what_exists": "orca runs fleets of agents, ECC tunes agent harnesses, and agent-browser and chrome-devtools-mcp drive browsers. TokenEconomizer controls cost based on past experience.",
       "gaps": [
-        "No dashboard showing which agent is working in which worktree",
-        "AI-written PRs are hard to tie back to the agent session that produced them",
-        "No simple check of whether a tool's claims are legitimate (for example, dsh-our-free-model's claim of free, unlimited model access with no API key)"
+        "No way to see what OS telemetry reports about your dev tools",
+        "No shared dashboard for a fleet of agents",
+        "Agent-browser and DevTools MCP results can't be compared",
+        "Hard to keep a self-hosted Forgejo repo in sync with GitHub"
       ],
       "ideas": [
         {
-          "title": "Worktree Board",
-          "pitch": "A terminal UI that shows each Git worktree with its branch, the agent running in it, its diff size and test status. Developers running parallel agents would use it.",
-          "why_now": "worktrunk gained +2395 stars as people adopted parallel worktree workflows.",
-          "difficulty": "beginner",
-          "good_for_students": true
-        },
-        {
-          "title": "PR Provenance",
-          "pitch": "A git hook plus a GitHub Action that attaches a summary of the agent session and its prompts to each PR. Reviewers using pr-agent-style tools would use it.",
-          "why_now": "pr-agent (+1822) shows that AI review is becoming standard, but reviewers still lack context on how the code was written.",
+          "title": "DevTool Telemetry Inspector",
+          "pitch": "A Windows utility that lists and toggles telemetry tied to developer tools and agents. For privacy-minded developers.",
+          "why_now": "The HN thread on Windows 11 collecting this data scored 663pts.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Repo Trust Check",
-          "pitch": "A CLI that reviews a plugin repo before installation, checking its network calls, credential use and install scripts. Developers trying trending plugins would use it.",
-          "why_now": "Trending plugins include ones making bold claims, such as dsh-our-free-model's free, unlimited frontier model access.",
+          "title": "Fleet Timeline",
+          "pitch": "A TUI that combines logs, costs and states from agents run by orca or similar tools into one timeline. For developers running several agents in parallel.",
+          "why_now": "orca gained 1052 stars and ECC gained 902.",
+          "difficulty": "intermediate",
+          "good_for_students": true
+        },
+        {
+          "title": "Forge Mirror Bot",
+          "pitch": "Syncs issues and PRs both ways between a self-hosted Forgejo instance and a GitHub mirror. For self-hosters who still want GitHub contributions.",
+          "why_now": "An r/selfhosted thread asks exactly how to manage both.",
           "difficulty": "intermediate",
           "good_for_students": true
         }
       ]
     },
     "repos": [
-      "sherlock-project/sherlock",
-      "vercel-labs/agent-desktop",
-      "vercel-labs/agent-browser",
-      "huamidev/GestaltX",
-      "storytold/photocraft",
       "Ebony-Vinyl/dsh-our-free-model",
-      "jub0t/Concat",
-      "max-sixty/worktrunk"
+      "huamidev/GestaltX",
+      "google/elephant-goldfish-model",
+      "storytold/photocraft",
+      "vercel-labs/agent-browser",
+      "ChromeDevTools/chrome-devtools-mcp",
+      "stablyai/orca",
+      "microsoft/TokenEconomizer"
     ],
-    "analyzed_at": "2026-11-10T03:19:15+00:00"
+    "analyzed_at": "2026-11-17T14:05:34+00:00"
   },
   "web": {
     "analysis": {
-      "why_trending": "Web frameworks are being redesigned with agents as users. meta/astryx (+3278) is a design system built for agents, and Scrapling (+8226) is a scraping framework. Open alternatives to Grok Bot are also rising, such as OpenMausBot (+1587) and rakazo (+143).",
-      "what_exists": "Options include agent-friendly design systems (astryx), native UI frameworks (rune), scrapers (Scrapling) and auto-generated news sites (AIHOT). There are also mobile clients for agent harnesses, such as dsh-Go.",
+      "why_trending": "Frontends are adapting to agents: ag-ui added 1444 stars, and meta/astryx (+595) is a design system built to work with agents. Established frameworks such as svelte (+533) are still growing steadily.",
+      "what_exists": "ag-ui defines a protocol for how agents talk to users in frontend apps, and astryx provides agent-ready components. arcane is a web UI for Docker, and rune is a native UI framework.",
       "gaps": [
-        "No way to check whether agent-generated UI actually follows a design system",
-        "Few templates for web front ends that let people supervise sandboxed bots",
-        "Few mobile-first interfaces for controlling agents"
+        "No ready-made UI components that implement ag-ui",
+        "No docs for design systems written for agents to read",
+        "No testing tools for agent-driven UIs",
+        "Little guidance on how frontend workflows change with agents"
       ],
       "ideas": [
         {
-          "title": "Design System Linter for Agents",
-          "pitch": "A CI check that flags components and tokens in agent-written UI that don't come from astryx or another chosen design system. Frontend teams using coding agents would use it.",
-          "why_now": "astryx (+3278) is designed to work with agents, but nothing checks whether agents actually follow it.",
+          "title": "AG-UI Svelte Kit",
+          "pitch": "Svelte components for ag-ui events such as streaming, tool calls and approvals. For Svelte developers adding agents to their apps.",
+          "why_now": "ag-ui gained 1444 stars and svelte gained 533.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Sandbox Bot Console Kit",
-          "pitch": "A React starter app that streams the screen, logs and approval prompts from a bot's VM or sandbox. Builders of OpenMausBot or rakazo deployments would use it.",
-          "why_now": "Open Grok Bot alternatives like OpenMausBot (+1587) need front ends.",
-          "difficulty": "intermediate",
-          "good_for_students": true
-        },
-        {
-          "title": "Source-to-Digest Starter",
-          "pitch": "A small template that uses Scrapling to pull from configured sources and publishes a static daily digest site. Niche communities and students would use it.",
-          "why_now": "Scrapling (+8226) and AIHOT (10100★) show demand for automated topic sites.",
+          "title": "Design System to Agent Spec",
+          "pitch": "Exports a component library's tokens and usage rules into a context file that agents can follow. For design teams using coding agents.",
+          "why_now": "astryx (+595) shows interest in design systems built for agents.",
           "difficulty": "beginner",
           "good_for_students": true
+        },
+        {
+          "title": "AG-UI Replay Tester",
+          "pitch": "Records ag-ui event streams and replays them in tests to catch UI regressions. For teams shipping agent UIs.",
+          "why_now": "The protocol is new and growing fast, but has no testing tooling.",
+          "difficulty": "advanced",
+          "good_for_students": false
         }
       ]
     },
     "repos": [
-      "milind-soni/OpenMausBot",
-      "meta/astryx",
-      "NVIDIA/auto-ontology",
-      "D4Vinci/Scrapling",
       "ccch1mneyyy/dsh-Go",
-      "deepseek-ai/DeepInfer",
-      "elie222/rakazo",
-      "ruvnet/RuView"
+      "meta/astryx",
+      "obra/superpowers",
+      "milind-soni/OpenMausBot",
+      "ag-ui-protocol/ag-ui",
+      "google-research/paper-orchestra",
+      "openai/codex-security",
+      "getarcaneapp/arcane"
     ],
-    "analyzed_at": "2026-11-10T03:19:15+00:00"
+    "analyzed_at": "2026-11-17T14:05:34+00:00"
   },
   "infra-security": {
     "analysis": {
-      "why_trending": "Security work is moving into agents: cloudflare/security-audit-skill gained +10695. Sandboxes for agents are also active (OpenSandbox +168, OpenMausBot +1587), and OSINT tools like sherlock (+4267) keep growing.",
-      "what_exists": "There are agent sandbox runtimes (OpenSandbox), network monitors (sniffnet), Android privacy auditors (NOIR), bloatware removers (cleanyourtv) and agent-run audit skills.",
+      "why_trending": "Lightweight runtimes and sandboxes are rising: kiri gained 1621 stars, and OpenMausBot and rakazo offer VM-backed agents. Security tooling for agents is also growing, including Claude-BugHunter (+1007), codex-security and LoopForge with approval gates.",
+      "what_exists": "kiri is a Rust container runtime with tunneling, arcane manages Docker, and LoopForge and SoduWork orchestrate agents. On the security side there is codex-security, BugHunter and the PacketHound firewall.",
       "gaps": [
-        "Machine-readable audit findings don't feed into existing issue trackers or SARIF dashboards",
-        "Agent sandboxes don't show which network destinations an agent contacts",
-        "No guidance on responsible use of OSINT username searches"
+        "No network egress policy built for agent sandboxes",
+        "Approval gates don't keep audit trails across tools",
+        "Bug-bounty skills have no guardrails to keep work in scope",
+        "No simple outbound monitoring for agent processes"
       ],
       "ideas": [
         {
-          "title": "Audit Findings Bridge",
-          "pitch": "A converter that turns security-audit-skill output into SARIF and GitHub issues, and removes duplicates across runs. Security engineers would use it.",
-          "why_now": "cloudflare/security-audit-skill (+10695) produces machine-readable findings, but they have nowhere standard to go.",
-          "difficulty": "beginner",
-          "good_for_students": true
-        },
-        {
-          "title": "Sandbox Egress Monitor",
-          "pitch": "A sniffnet-style view of the network traffic leaving an OpenSandbox or bot VM, with allow-list alerts. Teams self-hosting agents would use it.",
-          "why_now": "Agent sandboxes (OpenSandbox, OpenMausBot) are trending alongside network monitoring (sniffnet, 42241★).",
+          "title": "Agent Egress Policy",
+          "pitch": "A per-sandbox allowlist and logger for outbound traffic from agent containers, compatible with kiri or Docker. For self-hosters who run agents.",
+          "why_now": "kiri (+1621) and the sandboxed Grok Bot alternatives are trending.",
           "difficulty": "advanced",
           "good_for_students": false
         },
         {
-          "title": "Self Exposure Check",
-          "pitch": "A privacy tool that runs only on your own username or device and suggests cleanup steps, combining username searches with NOIR-style app audits. Privacy-minded individuals would use it.",
-          "why_now": "sherlock (+4267) and NOIR show interest in exposure tools, and this version is aimed at self-defense.",
+          "title": "Scope Guard",
+          "pitch": "Checks targets against a bug bounty's scope file before security skills are allowed to act. For researchers using BugHunter-style bundles.",
+          "why_now": "Claude-BugHunter gained 1007 stars.",
+          "difficulty": "beginner",
+          "good_for_students": true
+        },
+        {
+          "title": "Approval Audit Log",
+          "pitch": "A unified, signed log of human approvals across LoopForge, Arcane and CI. For teams that need traceability.",
+          "why_now": "LoopForge (+590) builds human approval gates into agent delivery.",
           "difficulty": "intermediate",
           "good_for_students": true
         }
       ]
     },
     "repos": [
-      "sherlock-project/sherlock",
-      "milind-soni/OpenMausBot",
-      "cloudflare/security-audit-skill",
       "Gathin23/cleanyourtv",
-      "jub0t/Concat",
-      "l0ng-ai/openidea",
-      "elie222/rakazo",
-      "Verlintas/NOIR"
+      "libracoder/kiri",
+      "milind-soni/OpenMausBot",
+      "elementalsouls/Claude-BugHunter",
+      "openai/codex-security",
+      "getarcaneapp/arcane",
+      "Tencent/LoopForge",
+      "l0ng-ai/openidea"
     ],
-    "analyzed_at": "2026-11-10T03:19:15+00:00"
+    "analyzed_at": "2026-11-17T14:05:34+00:00"
   },
   "llm-apps": {
     "analysis": {
-      "why_trending": "Users want output that doesn't look AI-generated and agents that remember context. hallmark (+5987) and unslop target generic AI design, and claude-mem (+5130) handles memory. Interest in structured reasoning over data also appears in auto-ontology (+10159).",
-      "what_exists": "Projects include design skills (hallmark, unslop), session memory (claude-mem), tutoring agents (DeepTutor), stock analysis pipelines and Claude quickstarts.",
+      "why_trending": "Claude skills for creative and specialist work are growing quickly, including Claude-BugHunter (+1007), ffmpeg-skill (+1376), rea-video and lemo-opuscar. On r/ClaudeAI, the top posts are about creative builds and prompt injection (469pts).",
+      "what_exists": "There are skills for UI polish (unslop), video breakdown (rea-video), film styles (lemo-opuscar) and code review (open-code-review). Clients like dsh-Go and magpie handle access to models and switching between them.",
       "gaps": [
-        "No objective way to measure whether a design looks AI-generated",
-        "Memory plugins don't let users inspect or edit what was stored",
-        "Few ways to connect ontology layers to existing RAG stacks"
+        "No shared way to judge whether the output of a creative skill is good",
+        "Prompt-injection defense for skills that read untrusted content",
+        "No easy way to discover and combine related skills",
+        "No cost visibility per skill run"
       ],
       "ideas": [
         {
-          "title": "Slop Score",
-          "pitch": "A tool that screenshots a UI and scores it on common AI-generated design patterns, so users can compare results before and after applying hallmark or unslop. Designers and agent users would use it.",
-          "why_now": "hallmark (+5987) and unslop (12808★) show demand, but there is no way to measure their effect.",
+          "title": "Skill Output Eval Harness",
+          "pitch": "Runs a skill against fixed inputs and scores the results with rubrics and screenshots. For skill authors like those behind unslop or opuscar.",
+          "why_now": "Many skill repos gained hundreds of stars this period, with no shared way to check quality.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Memory Inspector",
-          "pitch": "A local UI for browsing, editing and deleting the compressed sessions stored by claude-mem-style plugins. Heavy agent users would use it.",
-          "why_now": "claude-mem reached 115434★ (+5130), so a lot of memory is being stored without a way to review it.",
-          "difficulty": "beginner",
-          "good_for_students": true
-        },
-        {
-          "title": "Ontology-to-RAG Adapter",
-          "pitch": "A library that adds results from an auto-ontology graph to vector search retrieval. RAG builders would use it.",
-          "why_now": "auto-ontology gained +10159 stars quickly but has no RAG integrations.",
+          "title": "Injection Tripwire",
+          "pitch": "A wrapper that marks untrusted text inside a skill's input and warns when the model follows instructions hidden in it. For anyone whose skills read web pages, videos or documents.",
+          "why_now": "The 'Nice try prompt injector!' post reached 469pts.",
           "difficulty": "advanced",
           "good_for_students": false
+        },
+        {
+          "title": "Skill Pipeline Composer",
+          "pitch": "A small YAML runner that chains skills together, for example rea-video breakdown, then a film style, then ffmpeg editing. For creators building multi-step media workflows.",
+          "why_now": "ffmpeg-skill, rea-video and lemo-opuscar are all trending in this category at the same time.",
+          "difficulty": "intermediate",
+          "good_for_students": true
         }
       ]
     },
     "repos": [
-      "NVIDIA/auto-ontology",
-      "Nutlope/hallmark",
-      "thedotmack/claude-mem",
-      "Donchitos/Claude-Code-Game-Studios",
       "Ebony-Vinyl/dsh-our-free-model",
-      "HKUDS/DeepTutor",
       "ccch1mneyyy/dsh-Go",
-      "heydamir/unslop"
+      "kajisho5/ffmpeg-skill",
+      "heydamir/unslop",
+      "yetone/magpie",
+      "JuneYaooo/rea-video",
+      "google/elephant-goldfish-model",
+      "alibaba/open-code-review"
     ],
-    "analyzed_at": "2026-11-10T03:19:15+00:00"
+    "analyzed_at": "2026-11-17T14:05:34+00:00"
   },
   "ai-coding": {
     "analysis": {
-      "why_trending": "Coding agents are being extended with design skills (hallmark +5987), memory (claude-mem +5130) and workflow tools like worktrunk (+2395) and pr-agent (+1822). magpie (33214★) shows developers want to switch the model behind each agent.",
-      "what_exists": "magpie routes agents to different models, agent-autoloop runs agents in the background, and pr-agent reviews PRs. Several skill packs are also aimed at Claude Code, Cursor and Codex.",
+      "why_trending": "Interest is centered on model routing, running agents from other devices and review tooling: dsh-Go (+1167), open-code-review (+764), magpie (+518). Talk is about verification (80pts) and usage limits costing 2x to 10x (76pts).",
+      "what_exists": "open-code-review combines deterministic pipelines with an LLM agent, and elephant-goldfish-model supports design review. magpie switches models per CLI, and dsh-Go runs or controls DeepSeek Harness from a phone.",
       "gaps": [
-        "No cost or quality comparison when switching models behind an agent",
-        "Background agents need better escalation and approval inboxes",
-        "Skills and memory don't carry over between Claude Code, Cursor and Codex"
+        "No clear breakdown of why a session used so much of the usage limit",
+        "Verification steps are ad hoc and not built into the agent loop",
+        "No mobile approval flow that works across different agents",
+        "Review results are not linked back to agent prompts"
       ],
       "ideas": [
         {
-          "title": "Model Swap Benchmarks",
-          "pitch": "A runner that sends the same coding task to the same agent with different backend models and compares the diffs, test results and cost. Developers using magpie-style routing would use it.",
-          "why_now": "magpie (33214★) makes model swapping easy but doesn't show the tradeoffs.",
+          "title": "Usage Limit Explainer",
+          "pitch": "Parses agent session logs and shows which steps used the most tokens, such as large reads or retries, with suggested fixes. For Claude Code users who hit their limits.",
+          "why_now": "The 'costs 2x to 10x of usage limits' thread drew 76pts.",
+          "difficulty": "beginner",
+          "good_for_students": true
+        },
+        {
+          "title": "Verify Gate",
+          "pitch": "A hook that requires tests, type checks or screenshots to pass before an agent can mark a task done. For teams that want agent work they can rely on.",
+          "why_now": "The HN post on how the Claude Code team thinks about verification scored 80pts.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Agent Approval Inbox",
-          "pitch": "A mobile or web inbox that collects decision cards from background coding agents in one place. Solo developers running agent-autoloop would use it.",
-          "why_now": "agent-autoloop (4306★) and dsh-Go point to agents that run unattended and only ask for decisions when needed.",
-          "difficulty": "beginner",
-          "good_for_students": true
-        },
-        {
-          "title": "Cross-Agent Skill Sync",
-          "pitch": "A converter that keeps skills and rules files in sync across Claude Code, Cursor and Codex. Teams using more than one agent would use it.",
-          "why_now": "hallmark already targets all three agents, which shows demand for working across them.",
-          "difficulty": "beginner",
+          "title": "Pocket Approver",
+          "pitch": "A phone notification app for approving or rejecting agent permission requests from any CLI. For developers who run long agent tasks.",
+          "why_now": "dsh-Go gained 1167 stars for mobile control of a coding harness.",
+          "difficulty": "intermediate",
           "good_for_students": true
         }
       ]
     },
     "repos": [
-      "milind-soni/OpenMausBot",
-      "Nutlope/hallmark",
-      "thedotmack/claude-mem",
-      "Donchitos/Claude-Code-Game-Studios",
-      "Gathin23/cleanyourtv",
-      "max-sixty/worktrunk",
       "ccch1mneyyy/dsh-Go",
-      "The-PR-Agent/pr-agent"
+      "GoogleChrome/modern-web-guidance-src",
+      "kajisho5/ffmpeg-skill",
+      "Gathin23/cleanyourtv",
+      "yetone/magpie",
+      "milind-soni/OpenMausBot",
+      "JuneYaooo/rea-video",
+      "google/elephant-goldfish-model"
     ],
-    "analyzed_at": "2026-11-10T03:19:15+00:00"
+    "analyzed_at": "2026-11-17T14:05:34+00:00"
   },
   "mcp": {
     "analysis": {
-      "why_trending": "Creative desktop apps are shipping with MCP built in, such as Concat for video and SolidCraft for CAD. Agent control of apps is also growing fast (agent-desktop +12120, Scrapling +8226), and Anthropic now runs an official plugin directory (46648★).",
-      "what_exists": "There are MCP-scriptable creative apps, Anthropic's official plugin directory and learning resources like ai-engineering-from-scratch. There are also tools like BLA that try to resist AI reverse-engineering.",
+      "why_trending": "MCP is spreading into creative and specialist apps: ffmpeg-skill (+1376), blender-ai-mcp-addon (+459) and chrome-devtools-mcp (+562). Knowledge tools like graphify (+615) and SEO servers show the protocol moving beyond coding.",
+      "what_exists": "There are servers for browsers, video, Blender, SEO and SQL (LibreDB Studio, read-only), plus skill libraries paired with MCP (stitch-skills). bla offers MCP-based defense.",
       "gaps": [
-        "No standard test suite for MCP servers built into apps",
-        "Long-running creative MCP operations have no undo or preview",
-        "Hard to find MCP-enabled apps outside the official directory"
+        "No way to declare an MCP server read-only or check permissions",
+        "Tool catalogs are scattered and unrated",
+        "No local tester that checks how a server behaves",
+        "No MCP server for CAD tools like solidcraft"
       ],
       "ideas": [
         {
-          "title": "MCP Conformance Tester",
-          "pitch": "A CLI that checks an MCP server's schemas, error handling and timeouts. Developers adding MCP to apps like Concat or SolidCraft would use it.",
-          "why_now": "Creative apps such as Concat and SolidCraft are now shipping MCP support.",
+          "title": "MCP Inspector Bench",
+          "pitch": "Connects to any MCP server, lists its tools, flags write and destructive actions and runs a smoke test on each tool. For server authors and adopters.",
+          "why_now": "New servers keep appearing, including ffmpeg, Blender and a read-only SQL endpoint.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "MCP Dry-Run Proxy",
-          "pitch": "A proxy that logs tool calls, previews them and lets users roll back destructive calls before they reach the app. Creators who give agents control of editors would use it.",
-          "why_now": "Video and CAD tools like Concat and SolidCraft let agents edit project files directly.",
+          "title": "SolidCraft MCP",
+          "pitch": "An MCP server that exposes solidcraft's parametric CAD operations to agents. For makers who want text-driven 3D modeling.",
+          "why_now": "solidcraft (+180) and the Blender MCP addon (+459) are both trending.",
           "difficulty": "advanced",
-          "good_for_students": false
+          "good_for_students": true
         },
         {
-          "title": "MCP App Index",
-          "pitch": "A searchable list of desktop apps that support MCP, with their capabilities and setup snippets. Agent users would use it.",
-          "why_now": "The official plugin directory has 46648★, but app-embedded MCP servers are spread across many repos.",
+          "title": "Read-Only MCP Wrapper",
+          "pitch": "A proxy that blocks write-type tool calls on any MCP server according to a policy. For users connecting agents to production data.",
+          "why_now": "LibreDB Studio added a read-only MCP endpoint, which shows demand for this.",
           "difficulty": "beginner",
           "good_for_students": true
         }
       ]
     },
     "repos": [
-      "vercel-labs/agent-desktop",
-      "D4Vinci/Scrapling",
-      "jub0t/Concat",
-      "rohitg00/ai-engineering-from-scratch",
-      "KKKKhazix/agent-autoloop",
+      "kajisho5/ffmpeg-skill",
+      "ChromeDevTools/chrome-devtools-mcp",
       "tangency-labs/solidcraft",
-      "ruvnet/RuView",
-      "anthropics/claude-plugins-official"
+      "hitkeeen/blender-ai-mcp-addon",
+      "KKKKhazix/agent-autoloop",
+      "Graphify-Labs/graphify",
+      "Ryze-AI-Adgent/open-seo-mcp-skills",
+      "google-labs-code/stitch-skills"
     ],
-    "analyzed_at": "2026-11-10T03:19:15+00:00"
+    "analyzed_at": "2026-11-17T14:05:34+00:00"
   },
   "browser-agents": {
     "analysis": {
@@ -359,5 +365,51 @@
       "amontlabs/lcu"
     ],
     "analyzed_at": "2026-11-10T03:19:15+00:00"
+  },
+  "students": {
+    "analysis": {
+      "why_trending": "Students are using AI in their careers and studies (career-ops +259, hello-agents) while also worrying about real skill: r/codedbyhand drew 177pts and a 'know what your code does' post drew 82pts. Concern about the job market is also high, with a post on empty niche postings at 86pts.",
+      "what_exists": "developer-roadmap and hello-agents provide learning paths, and career-ops automates job searching. cn-math-taxonomy shows a knowledge graph with prerequisite diagnosis.",
+      "gaps": [
+        "No way to check that you understand code an AI wrote",
+        "Pseudocode practice for algorithms classes",
+        "No CS prerequisite graph with self-diagnosis",
+        "No tracking of job postings by niche"
+      ],
+      "ideas": [
+        {
+          "title": "Explain-Your-Code Quizzer",
+          "pitch": "Generates questions from a student's own repo and checks whether they can explain what each part does. For interns and students who use AI.",
+          "why_now": "The 'know what your code does' post (82pts) and r/codedbyhand (177pts) show this concern.",
+          "difficulty": "beginner",
+          "good_for_students": true
+        },
+        {
+          "title": "Pseudocode Playground",
+          "pitch": "Runs CLRS-style pseudocode step by step with variable traces. For students in algorithms classes.",
+          "why_now": "An algorithms-class pseudocode help post reached 247pts.",
+          "difficulty": "intermediate",
+          "good_for_students": true
+        },
+        {
+          "title": "CS Prereq Graph",
+          "pitch": "A knowledge graph of CS topics with adaptive quizzes that place a student on a roadmap, following cn-math-taxonomy's approach. For self-learners.",
+          "why_now": "cn-math-taxonomy (+150) and developer-roadmap show demand for structured learning paths.",
+          "difficulty": "intermediate",
+          "good_for_students": true
+        }
+      ]
+    },
+    "repos": [
+      "career-ops-hq/career-ops",
+      "ggml-org/llama.cpp",
+      "xiaoyang111222/cn-math-taxonomy",
+      "nexu-io/open-design",
+      "rtk-ai/rtk",
+      "reacher-z/Awesome-REA",
+      "microsoft/vscode",
+      "pytorch/pytorch"
+    ],
+    "analyzed_at": "2026-11-17T14:05:34+00:00"
   }
 }
