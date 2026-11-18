@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-11-17
+## TrendForge daily report — 2026-11-18
 
-_765 repositories and 243 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
+_770 repositories and 270 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **AI Agents** | 41.3k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [astryx](https://github.com/meta/astryx), [skills](https://github.com/anthropics/skills) |
-| 2 | **LLM Apps & RAG** | 34.8k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
-| 3 | **AI Coding Tools** | 34.6k | new | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src), [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
-| 4 | **Developer Tools** | 22.5k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [GestaltX](https://github.com/huamidev/GestaltX), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
-| 5 | **Web & App Frameworks** | 19.9k | new | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [astryx](https://github.com/meta/astryx), [superpowers](https://github.com/obra/superpowers) |
-| 6 | **Infra, Self-hosting & Security** | 14.5k | new | [cleanyourtv](https://github.com/Gathin23/cleanyourtv), [kiri](https://github.com/libracoder/kiri), [OpenMausBot](https://github.com/milind-soni/OpenMausBot) |
-| 7 | **MCP Tooling** | 12.4k | new | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill), [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp), [solidcraft](https://github.com/tangency-labs/solidcraft) |
-| 8 | **ML & Research Code** | 5.2k | new | [paper-orchestra](https://github.com/google-research/paper-orchestra), [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator), [ANR](https://github.com/apex-compute/ANR) |
+| 1 | **AI Agents** | 39.3k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [astryx](https://github.com/meta/astryx), [univer](https://github.com/dream-num/univer) |
+| 2 | **LLM Apps & RAG** | 36.5k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
+| 3 | **AI Coding Tools** | 35.3k | new | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) |
+| 4 | **Developer Tools** | 19.0k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [photocraft](https://github.com/storytold/photocraft), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
+| 5 | **Web & App Frameworks** | 17.0k | new | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [astryx](https://github.com/meta/astryx), [paper-orchestra](https://github.com/google-research/paper-orchestra) |
+| 6 | **Infra, Self-hosting & Security** | 14.1k | new | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [cleanyourtv](https://github.com/Gathin23/cleanyourtv), [SoduWork](https://github.com/mdiri-ai/SoduWork) |
+| 7 | **MCP Tooling** | 12.8k | new | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill), [SoduWork](https://github.com/mdiri-ai/SoduWork), [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
+| 8 | **ML & Research Code** | 6.0k | new | [paper-orchestra](https://github.com/google-research/paper-orchestra), [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator), [heretic](https://github.com/p-e-w/heretic) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 78.2k | +1.3k today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 35.4k | +934 today | Rust project for understanding how software works and building your own. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 25.7k | +1.2k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [meta/astryx](https://github.com/meta/astryx) | 29.9k | +595 today | Open-source design system that can be fully customized and is built to work with agents. |
-| [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | 11.7k | +724 today | A cross-platform download manager written in Rust with an egui interface. |
-| [anthropics/skills](https://github.com/anthropics/skills) | 196.5k | +773 today | Anthropic's public repository of Agent Skills for Claude. |
-| [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 8.3k | +501 today | Source for web best-practice guidance meant to be fed to coding agents. |
-| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 7.6k | +1.4k today | A local video-editing toolkit for coding agents: 42 FFmpeg tools with an MCP server. |
-| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 58.8k | +346 today | Tool that removes bloatware from Android or Google TV over Wi-Fi and adds an Apple TV-style home screen. |
-| [heydamir/unslop](https://github.com/heydamir/unslop) | 17.5k | +469 today | A Claude skill that redesigns generic, AI-looking UI into a more polished interface. |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 79.5k | +1.3k today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 36.5k | +1.1k today | Rust project for understanding how software works and building your own. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 26.9k | +1.2k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | 3.6k | +2.1k today | A lightweight Windows tray app showing battery levels of wireless peripherals. |
+| [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | 12.8k | +1.1k today | A cross-platform download manager written in Rust with an egui interface. |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 10.6k | +2.3k today | A Claude Code skill bundle for bug bounty and red-team work, with 82 skills and 681 disclosed-report patterns. |
+| [meta/astryx](https://github.com/meta/astryx) | 30.4k | +496 today | Open-source design system that can be fully customized and is built to work with agents. |
+| [dream-num/univer](https://github.com/dream-num/univer) | 29.8k | +1.2k today | An open-source office SDK for spreadsheets, docs and boards that can be embedded in other products. |
+| [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 8.7k | +419 today | Source for web best-practice guidance meant to be fed to coding agents. |
+| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 7.9k | +1.3k today | A local video-editing toolkit for coding agents: 42 FFmpeg tools with an MCP server. |
 
 ### 🎓 For students
 
@@ -144,23 +144,23 @@ _765 repositories and 243 discussions analyzed from api, hackernews, reddit, sea
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 83.2k | +259 today | An open-source AI job search agent that runs locally in AI CLIs. |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 8.4k | +150 today | 数学（小学到高中）、英语（三年级到高中）、初中物理的知识图谱：1644 个知识点、2403 条先修边、6723 道题，对齐课标，附自适应前置诊断。 |
-| [reacher-z/Awesome-REA](https://github.com/reacher-z/Awesome-REA) | 3.0k | +65 today | Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, … |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 87.2k | +81 today | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
-| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | 47.4k | +62 today | A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate va… |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372.2k | +81 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 289.9k | +83 today | Curated list of project-based tutorials |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 459.2k | +49 today | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 83.5k | +251 today | An open-source AI job search agent that runs locally in AI CLIs. |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 8.5k | +107 today | 数学（小学到高中）、英语（三年级到高中）、初中物理的知识图谱：1644 个知识点、2403 条先修边、6723 道题，对齐课标，附自适应前置诊断。 |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 87.3k | +95 today | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
+| [reacher-z/Awesome-REA](https://github.com/reacher-z/Awesome-REA) | 3.1k | +87 today | Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, … |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372.3k | +73 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | 47.4k | +47 today | A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate va… |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290.0k | +61 today | Curated list of project-based tutorials |
+| [Xin-YuXiao/Awesome-AI-for-Astronomy](https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy) | 372 | +58 today | A curated list of papers for AI in Astronomy & Astrophysics. |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 135.5k★ · C++
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 108.0k★ · TypeScript
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 86.9k★ · Rust
-- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 93.6k★ · TypeScript
-- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 97.1k★ · Python
-- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/contribute) — 135.9k★ · TypeScript
+- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv/contribute) — 59.2k★ · Python
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 135.6k★ · C++
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 108.3k★ · TypeScript
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 87.0k★ · Rust
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 93.7k★ · TypeScript
+- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 97.2k★ · Python
 
 ### 💡 Build opportunities
 
