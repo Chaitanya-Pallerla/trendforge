@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-11-18
+## TrendForge daily report — 2026-11-19
 
-_770 repositories and 270 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
+_759 repositories and 266 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **AI Agents** | 39.3k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [astryx](https://github.com/meta/astryx), [univer](https://github.com/dream-num/univer) |
-| 2 | **LLM Apps & RAG** | 36.5k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
-| 3 | **AI Coding Tools** | 35.3k | new | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) |
-| 4 | **Developer Tools** | 19.0k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [photocraft](https://github.com/storytold/photocraft), [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
-| 5 | **Web & App Frameworks** | 17.0k | new | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [astryx](https://github.com/meta/astryx), [paper-orchestra](https://github.com/google-research/paper-orchestra) |
-| 6 | **Infra, Self-hosting & Security** | 14.1k | new | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [cleanyourtv](https://github.com/Gathin23/cleanyourtv), [SoduWork](https://github.com/mdiri-ai/SoduWork) |
-| 7 | **MCP Tooling** | 12.8k | new | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill), [SoduWork](https://github.com/mdiri-ai/SoduWork), [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
-| 8 | **ML & Research Code** | 6.0k | new | [paper-orchestra](https://github.com/google-research/paper-orchestra), [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator), [heretic](https://github.com/p-e-w/heretic) |
+| 1 | **AI Agents** | 27.4k | new | [univer](https://github.com/dream-num/univer), [modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src), [superpowers](https://github.com/obra/superpowers) |
+| 2 | **AI Coding Tools** | 22.5k | new | [rust-anything](https://github.com/erkamyaman/rust-anything), [modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
+| 3 | **LLM Apps & RAG** | 19.0k | new | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [last30days-skill](https://github.com/mvanhorn/last30days-skill) |
+| 4 | **Web & App Frameworks** | 13.6k | new | [rust-anything](https://github.com/erkamyaman/rust-anything), [superpowers](https://github.com/obra/superpowers), [astryx](https://github.com/meta/astryx) |
+| 5 | **Developer Tools** | 11.9k | new | [rust-anything](https://github.com/erkamyaman/rust-anything), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [photocraft](https://github.com/storytold/photocraft) |
+| 6 | **MCP Tooling** | 10.5k | new | [rust-anything](https://github.com/erkamyaman/rust-anything), [SoduWork](https://github.com/mdiri-ai/SoduWork), [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
+| 7 | **Infra, Self-hosting & Security** | 9.0k | new | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [SoduWork](https://github.com/mdiri-ai/SoduWork), [cleanyourtv](https://github.com/Gathin23/cleanyourtv) |
+| 8 | **Local Inference** | 3.5k | new | [linger](https://github.com/simplexai-labs/linger), [yogurt](https://github.com/FrigadeHQ/yogurt), [inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 79.5k | +1.3k today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 36.5k | +1.1k today | Rust project for understanding how software works and building your own. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 26.9k | +1.2k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | 3.6k | +2.1k today | A lightweight Windows tray app showing battery levels of wireless peripherals. |
-| [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | 12.8k | +1.1k today | A cross-platform download manager written in Rust with an egui interface. |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 10.6k | +2.3k today | A Claude Code skill bundle for bug bounty and red-team work, with 82 skills and 681 disclosed-report patterns. |
-| [meta/astryx](https://github.com/meta/astryx) | 30.4k | +496 today | Open-source design system that can be fully customized and is built to work with agents. |
-| [dream-num/univer](https://github.com/dream-num/univer) | 29.8k | +1.2k today | An open-source office SDK for spreadsheets, docs and boards that can be embedded in other products. |
-| [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 8.7k | +419 today | Source for web best-practice guidance meant to be fed to coding agents. |
-| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 7.9k | +1.3k today | A local video-editing toolkit for coding agents: 42 FFmpeg tools with an MCP server. |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 4.4k | +1.9k today | Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers a… |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 38.0k | +1.5k today | Rust project for understanding how software works and building your own. |
+| [dream-num/univer](https://github.com/dream-num/univer) | 30.4k | +574 today | An open-source office SDK for spreadsheets, docs and boards that can be embedded in other products. |
+| [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 9.0k | +327 today | Source for web best-practice guidance meant to be fed to coding agents. |
+| [obra/superpowers](https://github.com/obra/superpowers) | 321.7k | +2.0k today | An agentic skills framework and software development methodology for coding agents. |
+| [meta/astryx](https://github.com/meta/astryx) | 30.8k | +370 today | Open-source design system that can be fully customized and is built to work with agents. |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 80.7k | +1.2k today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
+| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | 4.4k | +818 today | A lightweight Windows tray app showing battery levels of wireless peripherals. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 27.9k | +1.1k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 70.5k | +952 today | An agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web. |
 
 ### 🎓 For students
 
@@ -144,23 +144,23 @@ _770 repositories and 270 discussions analyzed from api, hackernews, reddit, sea
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 83.5k | +251 today | An open-source AI job search agent that runs locally in AI CLIs. |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 8.5k | +107 today | 数学（小学到高中）、英语（三年级到高中）、初中物理的知识图谱：1644 个知识点、2403 条先修边、6723 道题，对齐课标，附自适应前置诊断。 |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 87.3k | +95 today | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
-| [reacher-z/Awesome-REA](https://github.com/reacher-z/Awesome-REA) | 3.1k | +87 today | Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, … |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372.3k | +73 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | 47.4k | +47 today | A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate va… |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290.0k | +61 today | Curated list of project-based tutorials |
-| [Xin-YuXiao/Awesome-AI-for-Astronomy](https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy) | 372 | +58 today | A curated list of papers for AI in Astronomy & Astrophysics. |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 459.3k | +49 today | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 401.9k | +65 today | :books: Freely available programming books |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372.4k | +68 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 364.5k | +43 today | A complete computer science study plan to become a software engineer. |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290.0k | +48 today | Curated list of project-based tutorials |
+| [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | 226.3k | +41 today | All Algorithms implemented in Python |
+| [getify/You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) | 184.9k | +5 today | A book series (2 published editions) on the JS language. |
+| [krahets/hello-algo](https://github.com/krahets/hello-algo) | 132.5k | +29 today | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv/contribute) — 59.2k★ · Python
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 135.6k★ · C++
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 108.3k★ · TypeScript
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 87.0k★ · Rust
-- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 93.7k★ · TypeScript
-- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 97.2k★ · Python
+- [microsoft/vscode](https://github.com/microsoft/vscode/contribute) — 195.6k★ · TypeScript
+- [vercel/next.js](https://github.com/vercel/next.js/contribute) — 143.6k★ · JavaScript
+- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/contribute) — 136.0k★ · TypeScript
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 135.7k★ · C++
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 108.4k★ · TypeScript
+- [pytorch/pytorch](https://github.com/pytorch/pytorch/contribute) — 105.7k★ · Python
 
 ### 💡 Build opportunities
 
@@ -174,16 +174,6 @@ Skill and methodology repos for coding agents are leading the gains: obra/superp
 - **Skill Auditor** _(intermediate 🎓)_ — A CLI that statically scans an agent skill bundle for risky shell commands, network calls and prompt-injection text before you install it. For teams adopting skills from public repos.
 - **Hackable-Choice Linter** _(intermediate 🎓)_ — A pre-commit check that flags insecure libraries, weak defaults and outdated patterns that an agent added in a diff. For reviewers of agent-written code.
 
-#### LLM Apps & RAG
-
-Claude skills for creative and specialist work are growing quickly, including Claude-BugHunter (+1007), ffmpeg-skill (+1376), rea-video and lemo-opuscar. On r/ClaudeAI, the top posts are about creative builds and prompt injection (469pts).
-
-**Gaps:** No shared way to judge whether the output of a creative skill is good; Prompt-injection defense for skills that read untrusted content; No easy way to discover and combine related skills; No cost visibility per skill run
-
-- **Skill Output Eval Harness** _(intermediate 🎓)_ — Runs a skill against fixed inputs and scores the results with rubrics and screenshots. For skill authors like those behind unslop or opuscar.
-- **Injection Tripwire** _(advanced)_ — A wrapper that marks untrusted text inside a skill's input and warns when the model follows instructions hidden in it. For anyone whose skills read web pages, videos or documents.
-- **Skill Pipeline Composer** _(intermediate 🎓)_ — A small YAML runner that chains skills together, for example rea-video breakdown, then a film style, then ffmpeg editing. For creators building multi-step media workflows.
-
 #### AI Coding Tools
 
 Interest is centered on model routing, running agents from other devices and review tooling: dsh-Go (+1167), open-code-review (+764), magpie (+518). Talk is about verification (80pts) and usage limits costing 2x to 10x (76pts).
@@ -194,15 +184,25 @@ Interest is centered on model routing, running agents from other devices and rev
 - **Verify Gate** _(intermediate 🎓)_ — A hook that requires tests, type checks or screenshots to pass before an agent can mark a task done. For teams that want agent work they can rely on.
 - **Pocket Approver** _(intermediate 🎓)_ — A phone notification app for approving or rejecting agent permission requests from any CLI. For developers who run long agent tasks.
 
-#### Developer Tools
+#### LLM Apps & RAG
 
-Tools for running and controlling agent fleets lead this category: orca (+1052), ECC (+902), chrome-devtools-mcp (+562), TokenEconomizer (+466). Privacy is also a concern, with the Windows 11 telemetry thread at 663pts.
+Claude skills for creative and specialist work are growing quickly, including Claude-BugHunter (+1007), ffmpeg-skill (+1376), rea-video and lemo-opuscar. On r/ClaudeAI, the top posts are about creative builds and prompt injection (469pts).
 
-**Gaps:** No way to see what OS telemetry reports about your dev tools; No shared dashboard for a fleet of agents; Agent-browser and DevTools MCP results can't be compared; Hard to keep a self-hosted Forgejo repo in sync with GitHub
+**Gaps:** No shared way to judge whether the output of a creative skill is good; Prompt-injection defense for skills that read untrusted content; No easy way to discover and combine related skills; No cost visibility per skill run
 
-- **DevTool Telemetry Inspector** _(intermediate 🎓)_ — A Windows utility that lists and toggles telemetry tied to developer tools and agents. For privacy-minded developers.
-- **Fleet Timeline** _(intermediate 🎓)_ — A TUI that combines logs, costs and states from agents run by orca or similar tools into one timeline. For developers running several agents in parallel.
-- **Forge Mirror Bot** _(intermediate 🎓)_ — Syncs issues and PRs both ways between a self-hosted Forgejo instance and a GitHub mirror. For self-hosters who still want GitHub contributions.
+- **Skill Output Eval Harness** _(intermediate 🎓)_ — Runs a skill against fixed inputs and scores the results with rubrics and screenshots. For skill authors like those behind unslop or opuscar.
+- **Injection Tripwire** _(advanced)_ — A wrapper that marks untrusted text inside a skill's input and warns when the model follows instructions hidden in it. For anyone whose skills read web pages, videos or documents.
+- **Skill Pipeline Composer** _(intermediate 🎓)_ — A small YAML runner that chains skills together, for example rea-video breakdown, then a film style, then ffmpeg editing. For creators building multi-step media workflows.
+
+#### Web & App Frameworks
+
+Frontends are adapting to agents: ag-ui added 1444 stars, and meta/astryx (+595) is a design system built to work with agents. Established frameworks such as svelte (+533) are still growing steadily.
+
+**Gaps:** No ready-made UI components that implement ag-ui; No docs for design systems written for agents to read; No testing tools for agent-driven UIs; Little guidance on how frontend workflows change with agents
+
+- **AG-UI Svelte Kit** _(intermediate 🎓)_ — Svelte components for ag-ui events such as streaming, tool calls and approvals. For Svelte developers adding agents to their apps.
+- **Design System to Agent Spec** _(beginner 🎓)_ — Exports a component library's tokens and usage rules into a context file that agents can follow. For design teams using coding agents.
+- **AG-UI Replay Tester** _(advanced)_ — Records ag-ui event streams and replays them in tests to catch UI regressions. For teams shipping agent UIs.
 
 <!-- TRENDFORGE:END -->
 
