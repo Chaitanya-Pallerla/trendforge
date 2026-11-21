@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-11-20
+## TrendForge daily report — 2026-11-21
 
-_757 repositories and 116 discussions analyzed from api, hackernews, search, trending-daily, trending-weekly._
+_757 repositories and 85 discussions analyzed from api, hackernews, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **AI Agents** | 34.9k | -19% | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [univer](https://github.com/dream-num/univer), [SoduWork](https://github.com/mdiri-ai/SoduWork) |
-| 2 | **AI Coding Tools** | 30.7k | +18% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [rust-anything](https://github.com/erkamyaman/rust-anything), [SoduWork](https://github.com/mdiri-ai/SoduWork) |
-| 3 | **LLM Apps & RAG** | 28.2k | +5% | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [last30days-skill](https://github.com/mvanhorn/last30days-skill) |
-| 4 | **Web & App Frameworks** | 17.0k | +30% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [rust-anything](https://github.com/erkamyaman/rust-anything), [superpowers](https://github.com/obra/superpowers) |
-| 5 | **Developer Tools** | 16.7k | -40% | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [rust-anything](https://github.com/erkamyaman/rust-anything), [photocraft](https://github.com/storytold/photocraft) |
-| 6 | **MCP Tooling** | 14.9k | +29% | [rust-anything](https://github.com/erkamyaman/rust-anything), [SoduWork](https://github.com/mdiri-ai/SoduWork), [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
-| 7 | **Infra, Self-hosting & Security** | 11.9k | -40% | [SoduWork](https://github.com/mdiri-ai/SoduWork), [cleanyourtv](https://github.com/Gathin23/cleanyourtv), [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
-| 8 | **Local Inference** | 5.8k | -2% | [linger](https://github.com/simplexai-labs/linger), [yogurt](https://github.com/FrigadeHQ/yogurt), [blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) |
+| 1 | **AI Agents** | 45.0k | +56% | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [SoduWork](https://github.com/mdiri-ai/SoduWork), [ARTEX](https://github.com/BaaRai/ARTEX) |
+| 2 | **AI Coding Tools** | 41.4k | +100% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [SoduWork](https://github.com/mdiri-ai/SoduWork), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
+| 3 | **LLM Apps & RAG** | 40.2k | +82% | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
+| 4 | **MCP Tooling** | 24.1k | +276% | [SoduWork](https://github.com/mdiri-ai/SoduWork), [ARTEX](https://github.com/BaaRai/ARTEX), [rust-anything](https://github.com/erkamyaman/rust-anything) |
+| 5 | **Infra, Self-hosting & Security** | 20.6k | +65% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [SoduWork](https://github.com/mdiri-ai/SoduWork), [ARTEX](https://github.com/BaaRai/ARTEX) |
+| 6 | **Developer Tools** | 19.9k | +9% | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [rust-anything](https://github.com/erkamyaman/rust-anything), [photocraft](https://github.com/storytold/photocraft) |
+| 7 | **Web & App Frameworks** | 19.7k | -11% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [rust-anything](https://github.com/erkamyaman/rust-anything) |
+| 8 | **Local Inference** | 11.1k | +280% | [linger](https://github.com/simplexai-labs/linger), [blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon), [yogurt](https://github.com/FrigadeHQ/yogurt) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 38.5k | +1.5k today | Rust project for understanding how software works and building your own. |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 81.0k | +1.2k today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 28.2k | +1.0k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 5.2k | +1.8k today | Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers a… |
-| [dream-num/univer](https://github.com/dream-num/univer) | 30.4k | +557 today | Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for peo… |
-| [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 4.2k | +1.3k today | The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. |
-| [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | 13.7k | +736 today | misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux |
-| [obra/superpowers](https://github.com/obra/superpowers) | 322.1k | +2.0k today | An agentic skills framework & software development methodology that works. |
-| [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | 9.1k | +285 today | Keep your coding agent up to date with the latest web best practices |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 70.8k | +954 today | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 83.1k | +2.1k today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 40.3k | +1.8k today | Rust project for understanding how software works and building your own. |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 15.9k | +1.8k today | A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curat… |
+| [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 6.4k | +2.2k today | The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 29.6k | +1.4k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | 15.5k | +1.8k today | misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 15.1k | +3.1k today | ARTEX - AI autonomous penetration testing system (English translation; upstream: Autumn-27/ARTEX, AGPL-3.0) |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 7.4k | +2.2k today | Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers a… |
+| [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | 3.4k | +1.9k today | Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI … |
+| [dream-num/univer](https://github.com/dream-num/univer) | 31.1k | +660 today | Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for peo… |
 
 ### 🎓 For students
 
@@ -144,23 +144,23 @@ _757 repositories and 116 discussions analyzed from api, hackernews, search, tre
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 83.8k | +240 today | Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-frien… |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 8.7k | +142 today | 数学（小学到高中）、英语（三年级到高中）、初中物理的知识图谱：1644 个知识点、2403 条先修边、6723 道题，对齐课标，附自适应前置诊断。 |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 87.4k | +95 today | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
-| [reacher-z/Awesome-REA](https://github.com/reacher-z/Awesome-REA) | 3.2k | +50 today | Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, … |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372.4k | +74 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290.1k | +67 today | Curated list of project-based tutorials |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 401.9k | +61 today | :books: Freely available programming books |
-| [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | 47.4k | +29 today | A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate va… |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 84.1k | +256 today | Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-frien… |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 8.8k | +180 today | 中小学 10 学科知识图谱查漏补缺：4,068 个知识点、6,429 条先修关系、16,419 道题。按国家课程标准逐条核对，诊断定位真正没学会的前置知识点，给出补学路径。 |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 87.6k | +149 today | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372.5k | +116 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [reacher-z/Awesome-REA](https://github.com/reacher-z/Awesome-REA) | 3.3k | +80 today | Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, … |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290.2k | +153 today | Curated list of project-based tutorials |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 402.0k | +124 today | :books: Freely available programming books |
+| [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 364.7k | +167 today | A complete computer science study plan to become a software engineer. |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv/contribute) — 59.6k★ · Python
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 108.5k★ · TypeScript
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 135.8k★ · C++
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 87.2k★ · Rust
-- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 93.9k★ · TypeScript
-- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 97.2k★ · Python
+- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv/contribute) — 60.1k★ · Python
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 108.8k★ · TypeScript
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 136.0k★ · C++
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 87.4k★ · Rust
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 94.0k★ · TypeScript
+- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/contribute) — 136.1k★ · TypeScript
 
 ### 💡 Build opportunities
 
@@ -194,15 +194,15 @@ Users want output that doesn't look AI-generated and agents that remember contex
 - **Memory Inspector** _(beginner 🎓)_ — A local UI for browsing, editing and deleting the compressed sessions stored by claude-mem-style plugins. Heavy agent users would use it.
 - **Ontology-to-RAG Adapter** _(advanced)_ — A library that adds results from an auto-ontology graph to vector search retrieval. RAG builders would use it.
 
-#### Web & App Frameworks
+#### MCP Tooling
 
-Web frameworks are being redesigned with agents as users. meta/astryx (+3278) is a design system built for agents, and Scrapling (+8226) is a scraping framework. Open alternatives to Grok Bot are also rising, such as OpenMausBot (+1587) and rakazo (+143).
+Creative desktop apps are shipping with MCP built in, such as Concat for video and SolidCraft for CAD. Agent control of apps is also growing fast (agent-desktop +12120, Scrapling +8226), and Anthropic now runs an official plugin directory (46648★).
 
-**Gaps:** No way to check whether agent-generated UI actually follows a design system; Few templates for web front ends that let people supervise sandboxed bots; Few mobile-first interfaces for controlling agents
+**Gaps:** No standard test suite for MCP servers built into apps; Long-running creative MCP operations have no undo or preview; Hard to find MCP-enabled apps outside the official directory
 
-- **Design System Linter for Agents** _(intermediate 🎓)_ — A CI check that flags components and tokens in agent-written UI that don't come from astryx or another chosen design system. Frontend teams using coding agents would use it.
-- **Sandbox Bot Console Kit** _(intermediate 🎓)_ — A React starter app that streams the screen, logs and approval prompts from a bot's VM or sandbox. Builders of OpenMausBot or rakazo deployments would use it.
-- **Source-to-Digest Starter** _(beginner 🎓)_ — A small template that uses Scrapling to pull from configured sources and publishes a static daily digest site. Niche communities and students would use it.
+- **MCP Conformance Tester** _(intermediate 🎓)_ — A CLI that checks an MCP server's schemas, error handling and timeouts. Developers adding MCP to apps like Concat or SolidCraft would use it.
+- **MCP Dry-Run Proxy** _(advanced)_ — A proxy that logs tool calls, previews them and lets users roll back destructive calls before they reach the app. Creators who give agents control of editors would use it.
+- **MCP App Index** _(beginner 🎓)_ — A searchable list of desktop apps that support MCP, with their capabilities and setup snippets. Agent users would use it.
 
 <!-- TRENDFORGE:END -->
 
