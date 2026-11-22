@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-11-21
+## TrendForge daily report — 2026-11-22
 
-_758 repositories and 242 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
+_766 repositories and 201 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **AI Agents** | 34.7k | +26% | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [SoduWork](https://github.com/mdiri-ai/SoduWork), [univer](https://github.com/dream-num/univer) |
-| 2 | **LLM Apps & RAG** | 33.4k | +91% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
-| 3 | **AI Coding Tools** | 33.0k | +75% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [SoduWork](https://github.com/mdiri-ai/SoduWork) |
-| 4 | **MCP Tooling** | 17.2k | +122% | [SoduWork](https://github.com/mdiri-ai/SoduWork), [rust-anything](https://github.com/erkamyaman/rust-anything), [ARTEX](https://github.com/BaaRai/ARTEX) |
-| 5 | **Infra, Self-hosting & Security** | 16.2k | +28% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [SoduWork](https://github.com/mdiri-ai/SoduWork), [ARTEX](https://github.com/BaaRai/ARTEX) |
-| 6 | **Developer Tools** | 16.0k | -14% | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [rust-anything](https://github.com/erkamyaman/rust-anything), [photocraft](https://github.com/storytold/photocraft) |
-| 7 | **Web & App Frameworks** | 14.6k | +21% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [rust-anything](https://github.com/erkamyaman/rust-anything), [ARTEX](https://github.com/BaaRai/ARTEX) |
-| 8 | **Local Inference** | 8.4k | +165% | [linger](https://github.com/simplexai-labs/linger), [blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon), [neonclipping](https://github.com/iamajmeena/neonclipping) |
+| 1 | **AI Agents** | 33.2k | +0% | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [SoduWork](https://github.com/mdiri-ai/SoduWork), [univer](https://github.com/dream-num/univer) |
+| 2 | **LLM Apps & RAG** | 33.2k | +28% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
+| 3 | **AI Coding Tools** | 32.9k | +28% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [SoduWork](https://github.com/mdiri-ai/SoduWork) |
+| 4 | **MCP Tooling** | 16.0k | +84% | [SoduWork](https://github.com/mdiri-ai/SoduWork), [ARTEX](https://github.com/BaaRai/ARTEX), [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) |
+| 5 | **Infra, Self-hosting & Security** | 15.3k | +14% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [SoduWork](https://github.com/mdiri-ai/SoduWork), [cleanyourtv](https://github.com/Gathin23/cleanyourtv) |
+| 6 | **Developer Tools** | 15.0k | -33% | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [rust-anything](https://github.com/erkamyaman/rust-anything), [photocraft](https://github.com/storytold/photocraft) |
+| 7 | **Web & App Frameworks** | 14.5k | -24% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [astryx](https://github.com/meta/astryx), [ARTEX](https://github.com/BaaRai/ARTEX) |
+| 8 | **Local Inference** | 8.4k | +102% | [linger](https://github.com/simplexai-labs/linger), [blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon), [neonclipping](https://github.com/iamajmeena/neonclipping) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 15.3k | +1.8k today | A Claude Code skill bundle for bug bounty and red-team work, with 82 skills and 681 disclosed-report patterns. |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 82.8k | +995 today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 40.0k | +798 today | Rust project for understanding how software works and building your own. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 29.4k | +603 today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | 15.0k | +893 today | A cross-platform download manager written in Rust with an egui interface. |
-| [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 6.3k | +898 today | The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. |
-| [dream-num/univer](https://github.com/dream-num/univer) | 31.0k | +170 today | An open-source office SDK for spreadsheets, docs and boards that can be embedded in other products. |
-| [heydamir/unslop](https://github.com/heydamir/unslop) | 19.6k | +558 today | A Claude skill that redesigns generic, AI-looking UI into a more polished interface. |
-| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 7.1k | +1.0k today | Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers a… |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 14.5k | +1.5k today | ARTEX - AI autonomous penetration testing system (English translation; upstream: Autumn-27/ARTEX, AGPL-3.0) |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 17.0k | +1.7k today | A Claude Code skill bundle for bug bounty and red-team work, with 82 skills and 681 disclosed-report patterns. |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 40.9k | +898 today | Rust project for understanding how software works and building your own. |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 83.7k | +881 today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
+| [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | 16.4k | +1.3k today | A cross-platform download manager written in Rust with an egui interface. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 30.0k | +624 today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 6.7k | +421 today | The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. |
+| [dream-num/univer](https://github.com/dream-num/univer) | 31.2k | +166 today | An open-source office SDK for spreadsheets, docs and boards that can be embedded in other products. |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | 20.0k | +441 today | A Claude skill that redesigns generic, AI-looking UI into a more polished interface. |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 72.4k | +673 today | An agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web. |
+| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 60.2k | +269 today | Tool that removes bloatware from Android or Google TV over Wi-Fi and adds an Apple TV-style home screen. |
 
 ### 🎓 For students
 
@@ -144,23 +144,23 @@ _758 repositories and 242 discussions analyzed from api, hackernews, reddit, sea
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 84.0k | +114 today | An open-source AI job search agent that runs locally in AI CLIs. |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 8.8k | +107 today | 中小学 10 学科知识图谱查漏补缺：4,068 个知识点、6,429 条先修关系、16,419 道题。按国家课程标准逐条核对，诊断定位真正没学会的前置知识点，给出补学路径。 |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 87.6k | +60 today | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372.5k | +58 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [reacher-z/Awesome-REA](https://github.com/reacher-z/Awesome-REA) | 3.3k | +38 today | Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, … |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290.2k | +78 today | Curated list of project-based tutorials |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 402.0k | +60 today | :books: Freely available programming books |
-| [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 364.7k | +87 today | A complete computer science study plan to become a software engineer. |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 84.1k | +118 today | An open-source AI job search agent that runs locally in AI CLIs. |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 8.9k | +126 today | 中小学 10 学科知识图谱查漏补缺：4,068 个知识点、6,429 条先修关系、16,419 道题。按国家课程标准逐条核对，诊断定位真正没学会的前置知识点，给出补学路径。 |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 87.6k | +51 today | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 372.5k | +62 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290.3k | +89 today | Curated list of project-based tutorials |
+| [reacher-z/Awesome-REA](https://github.com/reacher-z/Awesome-REA) | 3.3k | +58 today | Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, … |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 402.1k | +65 today | :books: Freely available programming books |
+| [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 364.8k | +59 today | A complete computer science study plan to become a software engineer. |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv/contribute) — 60.0k★ · Python
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 108.8k★ · TypeScript
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 135.9k★ · C++
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 87.4k★ · Rust
-- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 93.9k★ · TypeScript
-- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 97.3k★ · Python
+- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv/contribute) — 60.2k★ · Python
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 108.9k★ · TypeScript
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 136.1k★ · C++
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 87.5k★ · Rust
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 94.0k★ · TypeScript
+- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/contribute) — 136.1k★ · TypeScript
 
 ### 💡 Build opportunities
 
