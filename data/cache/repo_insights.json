@@ -638,5 +638,405 @@
     "student_angle": "Shows how static recompilation ports console binaries.",
     "category": "other",
     "analyzed_at": "2026-11-17T14:04:44+00:00"
+  },
+  "ivall/xcl": {
+    "summary": "A Rust compatibility layer that runs Xbox Series game code natively on Windows.",
+    "problem": "Lets emulation developers run console titles on PC by reimplementing system libraries and translating RDNA2 shaders to DXIL.",
+    "audience": "developers",
+    "student_angle": "Shows how system library reimplementation and shader recompilation work.",
+    "category": "other",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "AFK-surf/xnulinux": {
+    "summary": "Runs the XNU kernel as a loadable module inside arm64 Linux to give it a macOS personality.",
+    "problem": "Gives systems hackers a way to run macOS kernel interfaces on top of Linux.",
+    "audience": "developers",
+    "student_angle": "A deep example of kernel modules and OS personalities.",
+    "category": "other",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "mdiri-ai/SoduWork": {
+    "summary": "A self-hosted engine for teams to run and orchestrate multiple AI agents and harnesses.",
+    "problem": "Helps teams coordinate work between people and several AI agents on their own infrastructure.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "havenicec/google-qr-sms-helper": {
+    "summary": "A Chrome MV3 extension that switches Google's QR code verification back to 6-digit SMS codes.",
+    "problem": "Helps users who can't scan Google's mandatory QR verification sign in with SMS instead.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "web",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "jingyaogong/minimind": {
+    "summary": "A project for training a 64M-parameter LLM from scratch in about two hours.",
+    "problem": "Lets learners and researchers train a small LLM end to end on modest hardware.",
+    "audience": "both",
+    "student_angle": "Walks through every step of training a language model from scratch.",
+    "category": "students",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "BaaRai/ARTEX": {
+    "summary": "An English translation of ARTEX, an autonomous AI penetration testing system written in Go.",
+    "problem": "Helps security testers and bug bounty hunters automate pentesting with AI agents.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "simplexai-labs/linger": {
+    "summary": "An open-source personal AI agent with memory that runs fully on your PC.",
+    "problem": "Gives everyday users a proactive personal agent without relying on Big Tech cloud AI.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "local-inference",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "EL4CTEO/fast-anything": {
+    "summary": "An agent skill that profiles Python, Node or Ruby apps and ports only the hot functions to Rust.",
+    "problem": "Helps developers speed up slow apps without a full rewrite, and checks that the ported code behaves the same.",
+    "audience": "developers",
+    "student_angle": "Teaches profiling-driven optimization and equivalence testing.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "os6/nospeaker": {
+    "summary": "A Swift macOS app that makes the MacBook trackpad produce speech through its haptic motor.",
+    "problem": "A playful hack that gets audio out of a muted Mac through the trackpad's haptics.",
+    "audience": "developers",
+    "student_angle": "A fun look at signal synthesis on unusual hardware.",
+    "category": "other",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "erkamyaman/rust-anything": {
+    "summary": "An agent skill for migrating apps to Rust piece by piece, checking each step against the original's recorded behavior.",
+    "problem": "Helps teams port CLIs, servers and libraries from TypeScript, Python, C, Go, Ruby or Java to Rust safely.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "XiaoYouChR/Ghost-Downloader-3": {
+    "summary": "A cross-platform async download manager with BitTorrent support.",
+    "problem": "Gives users one tool for HTTP and BitTorrent downloads.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "devtools",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "HKUDS/CLI-Anything": {
+    "summary": "A framework and CLI hub that wraps existing software in CLIs so AI agents can use it.",
+    "problem": "Lets agents operate any software through command-line interfaces.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "XinaTian/MROffice": {
+    "summary": "An open-source browser office suite for documents, spreadsheets, slides, PDF and code, with a built-in AI copilot and an MCP server.",
+    "problem": "Lets users and AI agents create and edit real Word, Excel and PowerPoint files, and can be embedded in other apps.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "mcp",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "google-labs-code/stitch-skills": {
+    "summary": "A library of Agent Skills for the Stitch MCP server.",
+    "problem": "Gives coding agents like Gemini CLI, Claude Code and Cursor ready-made skills for Stitch.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "mcp",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "Marvisak/VIctory": {
+    "summary": "A Rust project that tries to run the Xbox Series version of GTA VI natively on Windows, using game files the user supplies.",
+    "problem": "Aims to make the Xbox title playable on PC. As of 2026-11-23 it boots but isn't playable because world rendering fails.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "ubiquitarianism/leonida": {
+    "summary": "A Python continuation of Leonida, an interface for porting GTA VI from Xbox to PC.",
+    "problem": "Continues community work on running the Xbox version of GTA VI on PC.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "firecrawl/firecrawl": {
+    "summary": "An API for searching, scraping and accessing 550+ data providers for AI agents.",
+    "problem": "Gives agents clean web data through a single API.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "browser-agents",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "sybil-solutions/inference-optimisation-skill": {
+    "summary": "An agent skill that steadily tunes local LLM serving speed on any hardware and quantization.",
+    "problem": "Helps developers improve decode speed, prefill, KV cache use, startup time and time to first token (TTFT) for local models.",
+    "audience": "developers",
+    "student_angle": "Explains the levers that affect LLM inference performance.",
+    "category": "local-inference",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "zhouxiaoka/autoclip": {
+    "summary": "An open-source AI desktop tool that cuts long videos into short clips with subtitles, covers and post copy.",
+    "problem": "Helps creators repurpose podcasts, interviews and courses for TikTok, Reels, Shorts, Douyin and Xiaohongshu.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "Lee-xeo/Claude-Cage": {
+    "summary": "A lightweight Go virtual machine for running Claude in isolation to prevent network leaks.",
+    "problem": "Helps users run Claude in isolation, with multi-account management, remote deployment and mobile control.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "mjmirza/app-store-compliance": {
+    "summary": "A playbook and pre-submission check covering 124 documented App Store and Google Play rejection patterns.",
+    "problem": "Helps mobile developers avoid app store rejections and track regulatory deadlines like the EU AI Act and COPPA.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "devtools",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "cursor/plugins": {
+    "summary": "Cursor's plugin specification and its official plugins.",
+    "problem": "Gives developers official Cursor plugins for popular tools and frameworks, plus a spec for building their own.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "vercel-labs/ui": {
+    "summary": "A library of accessible UI behaviors that AI agents can use to build and drive interfaces.",
+    "problem": "Gives agents reusable, accessible interaction patterns for building and driving user interfaces.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "web",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "shinyobjectz/raea": {
+    "summary": "An engine that turns AI prompts into videos, motion graphics, 3D and games as React/TypeScript, rendered locally with Rust and Bevy.",
+    "problem": "Lets creators produce rendered media with AI on their own GPU.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "haydenschmitty/floorplan": {
+    "summary": "A Claude/Codex plugin that draws an interactive, plain-English map of a codebase.",
+    "problem": "Helps developers and newcomers see how an app's parts fit together.",
+    "audience": "both",
+    "student_angle": "Helps students understand how unfamiliar codebases are structured.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-24T14:04:10+00:00"
+  },
+  "cathrynlavery/diagram-design": {
+    "summary": "An agent skill that helps AI coding tools make clean diagrams as self-contained HTML and SVG, with 52 diagram types.",
+    "problem": "Gives developers who use AI coding tools better-looking diagrams than default Mermaid output.",
+    "audience": "both",
+    "student_angle": "Shows how diagrams can be drawn in plain SVG and how agent skills are packaged.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "anhao/ai-pose-gallery-zh": {
+    "summary": "A Chinese static gallery of pose, depth, clothing and portrait reference images, with AI image tool and ComfyUI integration.",
+    "problem": "Gives Chinese-speaking AI artists one place to find translated pose and outfit references.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "R0Y00/Xbox2Windows": {
+    "summary": "Research into statically recompiling Xbox Series X|S software to run on x64 Windows, with CPU and GPU tests.",
+    "problem": "Looks at running Xbox Series software on PC. Starting a full game has not been verified yet.",
+    "audience": "developers",
+    "student_angle": "A hands-on look at static recompilation and D3D12 translation.",
+    "category": "other",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "ersinkoc/phonebox": {
+    "summary": "Turns an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with 124 widgets.",
+    "problem": "Lets people reuse an old phone for system stats, media and AI coding controls without a cloud service.",
+    "audience": "both",
+    "student_angle": "Shows how a phone and a desktop can talk over USB or Wi-Fi.",
+    "category": "devtools",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "toeverything/AFFiNE": {
+    "summary": "An open-source, privacy-first knowledge base that combines docs, whiteboards and planning.",
+    "problem": "An open-source, customizable alternative to Notion and Miro for people and teams.",
+    "audience": "both",
+    "student_angle": "A large real-world app built on CRDTs and Electron.",
+    "category": "web",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "pierridotite/mobile-agent-testers": {
+    "summary": "Runs 20 Claude Code testing agents in parallel on iOS simulators and Android emulators using GitHub's free runners.",
+    "problem": "Helps mobile developers find broken flows, translation, layout and accessibility bugs automatically.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "HolyArrs/HolyArrs": {
+    "summary": "A single self-hosted app for managing shows, movies and music.",
+    "problem": "Replaces several separate media tools for homelab users with one app.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "omonkeyz/xbox-emulator": {
+    "summary": "Progress notes on running Xbox Series X|S builds on PC.",
+    "problem": "Documents emulation progress for people following Xbox-on-PC efforts.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "wangzan101/Mika": {
+    "summary": "An on-device AI agent for Android that operates apps and the web for you.",
+    "problem": "Automates tasks on a phone through accessibility controls, without manual taps.",
+    "audience": "both",
+    "student_angle": "Shows how Android accessibility APIs can drive an AI agent, written in Kotlin and Jetpack Compose.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "qybaihe/bla": {
+    "summary": "An MCP server and CLI that protects code, binaries and model files against AI reverse-engineering agents.",
+    "problem": "Helps developers defend their apps and models from being reverse-engineered by AI agents.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "storytold/pdfcraft": {
+    "summary": "An open-source PDF reader and editor written from scratch in pure Rust.",
+    "problem": "Gives people an open-source tool for reading and editing PDFs.",
+    "audience": "both",
+    "student_angle": "Shows how a PDF engine works inside, written in Rust.",
+    "category": "devtools",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "nexu-io/open-design": {
+    "summary": "A local-first, open-source workspace where teams and AI agents create designs, prototypes, sites and videos together.",
+    "problem": "Gives teams one shared place to make, review and iterate on design work with AI agents.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "n8n-io/nod": {
+    "summary": "An open-source personal agent from n8n that uses its own computer and asks before it acts.",
+    "problem": "Handles chores on real websites, like chasing invoices and cancelling trials, using a model you choose on your own machine.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "browser-agents",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "vAPI-Network/vapi-network": {
+    "summary": "A client for x402 API payments in USDC on Base, where the buyer stays in control.",
+    "problem": "Lets developers and AI agents pay for APIs while keeping control of what they spend.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "mcp",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "Jakeschincariol/replica-skill": {
+    "summary": "Eleven free Claude skills that reverse-engineer an app, rebuild it, test it and fix what its users complain about.",
+    "problem": "Helps builders clone and improve existing apps with Claude Code.",
+    "audience": "both",
+    "student_angle": "Walks through how to reverse-engineer and rebuild an app step by step.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "lyogavin/airllm": {
+    "summary": "A library for running very large language models on GPUs with little memory.",
+    "problem": "Lets people run 70B-class models on a single 4GB GPU without quantization.",
+    "audience": "both",
+    "student_angle": "Shows how layer-by-layer loading cuts the memory needed for inference.",
+    "category": "local-inference",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "HeyPuter/everything": {
+    "summary": "A project to rebuild well-known software from scratch and release it as open source.",
+    "problem": "Aims to offer open-source versions of commercial apps such as office, CAD and photo-editing tools.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "Tracer-Cloud/opensre": {
+    "summary": "A self-hosted CLI agent that reads failed CI runs, finds the cause and pushes a fix for review.",
+    "problem": "Explains why CI broke and how to fix it, not just that it broke. The project is in public alpha.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "observability",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "iamajmeena/neonclipping": {
+    "summary": "A free, local tool that turns a video link into captioned 9:16 clips.",
+    "problem": "Lets creators make short clips quickly without paid cloud services.",
+    "audience": "both",
+    "student_angle": "Shows how faster-whisper, ffmpeg and a local LLM can work together.",
+    "category": "llm-apps",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "xiaoyang111222/cn-math-taxonomy": {
+    "summary": "A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions.",
+    "problem": "Pinpoints the prerequisite topics a student never learned and suggests a path to catch up.",
+    "audience": "students",
+    "student_angle": "Find and fill gaps in your foundational knowledge.",
+    "category": "students",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "ai-job-search-dev/ai-job-search": {
+    "summary": "A local job-application framework built on Claude Code that evaluates postings, tailors CVs and preps interviews.",
+    "problem": "Helps job seekers handle applications with AI on their own machine.",
+    "audience": "both",
+    "student_angle": "Useful for graduates applying to their first jobs.",
+    "category": "llm-apps",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "FlorianBruniaux/claude-code-ultimate-guide": {
+    "summary": "A large guide to Claude Code covering workflows, hooks, skills, MCP servers, quizzes and templates.",
+    "problem": "Helps developers learn to use Claude Code well.",
+    "audience": "both",
+    "student_angle": "Agentic coding lessons with quizzes.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "4lwayz/portwatch-vi": {
+    "summary": "A tracker, updated daily, of community efforts to run GTA VI on PC through recompilation and emulation.",
+    "problem": "Shows gamers in one place whether GTA VI runs on PC yet.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "Jakeschincariol/founder-skill": {
+    "summary": "Eleven free Claude skills that test a business idea using simulated advisors and a panel of 100 buyer agents.",
+    "problem": "Helps founders check a business plan before they launch.",
+    "audience": "both",
+    "student_angle": "A practical look at unit economics and testing a business idea.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "storytold/filmcraft": {
+    "summary": "An open-source nonlinear video editor written from scratch in pure Rust.",
+    "problem": "Gives creators an open-source video editor.",
+    "audience": "both",
+    "student_angle": "Shows how a video editor is built in Rust.",
+    "category": "devtools",
+    "analyzed_at": "2026-11-24T14:04:39+00:00"
   }
 }
