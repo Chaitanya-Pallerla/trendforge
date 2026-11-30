@@ -104,7 +104,7 @@ Rust-migration skills are rising (fast-anything +681, rust-anything +561), as ar
 - **Emulator Farm Action** _(intermediate 🎓)_ — A reusable GitHub Action that starts parallel emulators for agent beta tests. Built for indie mobile developers.
 - **PR Cost Ledger** _(beginner 🎓)_ — A tool that tracks tokens, time and review outcome for each agent-made pull request. Built for teams adopting Claude Ship-style review.
 
-#### MCP Tooling
+#### LLM Apps & RAG
 
 Creative and domain-specific skill bundles lead this category: Claude-BugHunter +1833, unslop +508, rea-video +400 and lemo-opuscar +384. r/ClaudeAI posts about weak default web search (613pts) and non-developers building apps (457pts) show demand for practical fixes.
 
@@ -124,7 +124,7 @@ Tools that make software usable by agents are leading: CLI-Anything +1075, MROff
 - **Living Floorplan CI** _(beginner 🎓)_ — A CI step that regenerates the codebase map on each pull request and shows what changed. Built for teams using floorplan-style maps.
 - **Post-Deploy Hook Helper** _(beginner 🎓)_ — Simple templates for running build steps after a Git deploy on panels like DirectAdmin. Built for webdev beginners.
 
-#### Web & App Frameworks
+#### MCP Tooling
 
 Media and office apps are adding MCP servers: ffmpeg-skill, MROffice +929 and autoclip +981. Skill libraries for specific MCP servers, like stitch-skills, are also growing.
 
