@@ -70,7 +70,7 @@ CAMOFOX_URL=http://localhost:9377
 and pushes the new data, which triggers the GitHub Pages redeploy. Schedule it once:
 
 ```powershell
-.\scripts\install-schedule.ps1            # every day at 08:00 (runs later if the PC was off)
+.scriptsinstall-schedule.ps1            # every day at 07:00 (later if the PC was off); camofox is stopped after each run and at 09:00
 .\scripts\install-schedule.ps1 -At 07:30  # pick a time
 Start-ScheduledTask -TaskName 'TrendForge Daily'   # run now
 .\scripts\install-schedule.ps1 -Uninstall
