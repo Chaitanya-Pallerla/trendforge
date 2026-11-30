@@ -115,7 +115,14 @@ if ($runOk -and (Test-Path (Join-Path $Root '.git'))) {
   if ($NoPush) { Write-Log "push skipped (-NoPush)" }
   elseif (-not $remote) { Write-Log "no git remote yet; push skipped" }
   else {
-    cmd /c "git pull --rebase --autostash -q >> `"$Log`" 2>&1"
+    # Merge the cloud backup's commits; on conflicts keep this PC's data (it includes Reddit).
+    # Never leave the repo mid-merge/mid-rebase: that silently blocked pushes Nov 12-29 2026.
+    cmd /c "git fetch -q origin >> `"$Log`" 2>&1"
+    cmd /c "git merge -q -X ours --no-edit origin/main >> `"$Log`" 2>&1"
+    if ($LASTEXITCODE -ne 0) {
+      cmd /c "git merge --abort >nul 2>&1"
+      Write-Log "WARNING: merge with origin failed and was aborted; push will likely fail"
+    }
     cmd /c "git push -q >> `"$Log`" 2>&1"
     Write-Log ("git push " + $(if ($LASTEXITCODE -eq 0) { 'ok' } else { "FAILED (exit $LASTEXITCODE)" }))
   }
