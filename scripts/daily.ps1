@@ -94,11 +94,11 @@ try {
   $runOk = ($LASTEXITCODE -eq 0)
   Write-Log ("trendforge run " + $(if ($runOk) { 'succeeded' } else { "FAILED (exit $LASTEXITCODE)" }))
 } finally {
-  # ---- 4. stop camofox if we started it ------------------------------------
+  # ---- 4. always stop camofox (also one that was already running) ---------
   if ($started -and -not $started.HasExited) {
     cmd /c "taskkill /PID $($started.Id) /T /F >nul 2>&1"
-    Write-Log "camofox stopped"
   }
+  Write-Log (& (Join-Path $PSScriptRoot 'stop-camofox.ps1') -Port $Port)
 }
 
 # ---- 5. commit & push -------------------------------------------------------
