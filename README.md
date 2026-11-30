@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-11-29
+## TrendForge daily report — 2026-11-30
 
-_795 repositories and 222 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
+_793 repositories and 227 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **AI Agents** | 33.4k | +1% | [ARTEX](https://github.com/BaaRai/ARTEX), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [superpowers](https://github.com/obra/superpowers) |
-| 2 | **AI Coding Tools** | 33.3k | +1% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [app-store-compliance](https://github.com/mjmirza/app-store-compliance) |
-| 3 | **LLM Apps & RAG** | 32.3k | -3% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
-| 4 | **Developer Tools** | 24.0k | +60% | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [CLI-Anything](https://github.com/HKUDS/CLI-Anything), [last30days-skill](https://github.com/mvanhorn/last30days-skill) |
-| 5 | **MCP Tooling** | 20.5k | +28% | [ARTEX](https://github.com/BaaRai/ARTEX), [autoclip](https://github.com/zhouxiaoka/autoclip), [rust-anything](https://github.com/erkamyaman/rust-anything) |
-| 6 | **Infra, Self-hosting & Security** | 19.1k | +25% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [ARTEX](https://github.com/BaaRai/ARTEX), [app-store-compliance](https://github.com/mjmirza/app-store-compliance) |
-| 7 | **Web & App Frameworks** | 17.9k | +23% | [ARTEX](https://github.com/BaaRai/ARTEX), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [superpowers](https://github.com/obra/superpowers) |
-| 8 | **Local Inference** | 7.6k | -10% | [llm.asm](https://github.com/alesha-pro/llm.asm), [opensre](https://github.com/Tracer-Cloud/opensre), [linger](https://github.com/simplexai-labs/linger) |
+| 1 | **AI Coding Tools** | 33.7k | +9% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [autoclip](https://github.com/zhouxiaoka/autoclip) |
+| 2 | **AI Agents** | 33.4k | -7% | [ARTEX](https://github.com/BaaRai/ARTEX), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [superpowers](https://github.com/obra/superpowers) |
+| 3 | **LLM Apps & RAG** | 33.3k | +14% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [firecrawl](https://github.com/firecrawl/firecrawl) |
+| 4 | **Developer Tools** | 23.4k | +17% | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [CLI-Anything](https://github.com/HKUDS/CLI-Anything), [last30days-skill](https://github.com/mvanhorn/last30days-skill) |
+| 5 | **MCP Tooling** | 22.1k | +20% | [ARTEX](https://github.com/BaaRai/ARTEX), [autoclip](https://github.com/zhouxiaoka/autoclip), [rust-anything](https://github.com/erkamyaman/rust-anything) |
+| 6 | **Infra, Self-hosting & Security** | 20.1k | +41% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [ARTEX](https://github.com/BaaRai/ARTEX), [app-store-compliance](https://github.com/mjmirza/app-store-compliance) |
+| 7 | **Web & App Frameworks** | 17.7k | +10% | [ARTEX](https://github.com/BaaRai/ARTEX), [superpowers](https://github.com/obra/superpowers), [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
+| 8 | **Local Inference** | 11.3k | +55% | [llm.asm](https://github.com/alesha-pro/llm.asm), [opensre](https://github.com/Tracer-Cloud/opensre), [linger](https://github.com/simplexai-labs/linger) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 28.0k | +1.2k today | A Claude Code skill bundle for bug bounty and red-team work, with 82 skills and 681 disclosed-report patterns. |
-| [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 8.2k | +2.8k today | VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DL… |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 25.2k | +1.1k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 90.4k | +680 today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 45.5k | +457 today | Rust project for understanding how software works and building your own. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 34.4k | +657 today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [obra/superpowers](https://github.com/obra/superpowers) | 329.5k | +825 today | An agentic skills framework and software development methodology for coding agents. |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 212.7k | +657 today | An API for searching, scraping and accessing 550+ data providers for AI agents. |
-| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | 20.9k | +609 today | A cross-platform async download manager with BitTorrent support. |
-| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | 9.0k | +717 today | A playbook and pre-submission check covering 124 documented App Store and Google Play rejection patterns. |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 29.4k | +1.5k today | A Claude Code skill bundle for bug bounty and red-team work, with 82 skills and 681 disclosed-report patterns. |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 26.4k | +1.2k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 91.2k | +799 today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
+| [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | 10.2k | +2.0k today | VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DL… |
+| [obra/superpowers](https://github.com/obra/superpowers) | 330.4k | +910 today | An agentic skills framework and software development methodology for coding agents. |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 213.4k | +796 today | An API for searching, scraping and accessing 550+ data providers for AI agents. |
+| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | 21.7k | +815 today | A cross-platform async download manager with BitTorrent support. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 35.0k | +550 today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 68.6k | +724 today | A framework and CLI hub that wraps existing software in CLIs so AI agents can use it. |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 77.9k | +768 today | An agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web. |
 
 ### 🎓 For students
 
@@ -144,35 +144,25 @@ _795 repositories and 222 discussions analyzed from api, hackernews, reddit, sea
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 85.5k | +140 today | An open-source AI job search agent that runs locally in AI CLIs. |
-| [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) | 7.3k | +144 today | Daily updated list of Tech Company OAs and Interview Problems. Save your time from finding them all over the internet. |
-| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | 13.1k | +100 today | OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 88.2k | +49 today | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 9.5k | +93 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373.0k | +85 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290.7k | +47 today | Curated list of project-based tutorials |
-| [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) | 365.2k | +41 today | A complete computer science study plan to become a software engineer. |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 85.7k | +192 today | An open-source AI job search agent that runs locally in AI CLIs. |
+| [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) | 7.4k | +131 today | Daily updated list of Tech Company OAs and Interview Problems. Save your time from finding them all over the internet. |
+| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | 13.2k | +144 today | OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 9.6k | +143 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 88.3k | +86 today | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373.1k | +50 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 290.7k | +54 today | Curated list of project-based tutorials |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 402.5k | +66 today | :books: Freely available programming books |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv/contribute) — 61.8k★ · Python
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 110.1k★ · TypeScript
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 88.2k★ · Rust
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 136.6k★ · C++
-- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 94.5k★ · TypeScript
-- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 97.8k★ · Python
+- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv/contribute) — 62.1k★ · Python
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 110.3k★ · TypeScript
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 88.3k★ · Rust
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 136.7k★ · C++
+- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 97.9k★ · Python
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 94.6k★ · TypeScript
 
 ### 💡 Build opportunities
-
-#### AI Agents
-
-Skill frameworks and orchestration are gaining the most stars: obra/superpowers added +1006, ARTEX +1525, and SoduWork +543 for running many agents together. On HN, 'LLM agents work for their parent companies, not for you' (155pts) shows people are worried about trust, and local agents like linger are getting attention.
-
-**Gaps:** No neutral way to audit whose interests an agent is acting in; Hard to debug agents that work on localhost but fail on the server; Little guidance on when coordinating multiple agents beats a single agent; Skill quality and safety are not checked before installing
-
-- **Agent Loyalty Auditor** _(intermediate 🎓)_ — A local proxy that logs agent actions and flags steering toward vendor products or outbound data sharing. Useful for developers who run third-party agents.
-- **Skill Linter** _(beginner 🎓)_ — A CLI that scans agent skills for risky commands, vague prompts and missing tests before you install them. Built for users of superpowers-style skill ecosystems.
-- **Env Diff for Agents** _(intermediate 🎓)_ — A tool that compares the localhost and server environments a browser agent runs in, covering things like headless flags, fonts and network. Built for developers deploying browser agents.
 
 #### AI Coding Tools
 
@@ -183,6 +173,16 @@ Rust-migration skills are rising (fast-anything +681, rust-anything +561), as ar
 - **Migration Regression Recorder** _(advanced)_ — A tool that records real traffic and replays it against code ported to Rust to catch changes in behavior. Built for teams using fast-anything or rust-anything.
 - **Emulator Farm Action** _(intermediate 🎓)_ — A reusable GitHub Action that starts parallel emulators for agent beta tests. Built for indie mobile developers.
 - **PR Cost Ledger** _(beginner 🎓)_ — A tool that tracks tokens, time and review outcome for each agent-made pull request. Built for teams adopting Claude Ship-style review.
+
+#### AI Agents
+
+Skill frameworks and orchestration are gaining the most stars: obra/superpowers added +1006, ARTEX +1525, and SoduWork +543 for running many agents together. On HN, 'LLM agents work for their parent companies, not for you' (155pts) shows people are worried about trust, and local agents like linger are getting attention.
+
+**Gaps:** No neutral way to audit whose interests an agent is acting in; Hard to debug agents that work on localhost but fail on the server; Little guidance on when coordinating multiple agents beats a single agent; Skill quality and safety are not checked before installing
+
+- **Agent Loyalty Auditor** _(intermediate 🎓)_ — A local proxy that logs agent actions and flags steering toward vendor products or outbound data sharing. Useful for developers who run third-party agents.
+- **Skill Linter** _(beginner 🎓)_ — A CLI that scans agent skills for risky commands, vague prompts and missing tests before you install them. Built for users of superpowers-style skill ecosystems.
+- **Env Diff for Agents** _(intermediate 🎓)_ — A tool that compares the localhost and server environments a browser agent runs in, covering things like headless flags, fonts and network. Built for developers deploying browser agents.
 
 #### LLM Apps & RAG
 
