@@ -1038,5 +1038,405 @@
     "student_angle": "Shows how a video editor is built in Rust.",
     "category": "devtools",
     "analyzed_at": "2026-11-24T14:04:39+00:00"
+  },
+  "trustno1-coder/VIctory-NVIDIA": {
+    "summary": "A version of the VIctory Xbox Series compatibility layer tuned for NVIDIA RTX cards, with DLSS and frame generation.",
+    "problem": "Lets PC gamers with RTX cards run Xbox Series titles at higher resolution with better performance.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "rust504/pc-game-save-backup-manager": {
+    "summary": "A free Windows tool that backs up and restores game saves for Steam, Epic, GOG and Steam Deck.",
+    "problem": "Keeps PC gamers from losing their save files.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "Reukix/Reloc": {
+    "summary": "An iOS location simulator that works at the accessory level using iAP2, MFi and NMEA.",
+    "problem": "Lets iOS developers and testers fake device location through the accessory protocols.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "gary23w/f-ck_data_brokers": {
+    "summary": "A Python script that sends opt-out and deletion requests to data brokers for you.",
+    "problem": "Saves individuals the manual work of removing their personal data from data brokers under GDPR, CCPA and similar laws.",
+    "audience": "both",
+    "student_angle": "Shows how privacy laws like GDPR and CCPA turn into automated requests.",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "pithings/unkernel": {
+    "summary": "A real Linux kernel compiled to WebAssembly that boots to a shell in the browser in under a second.",
+    "problem": "Gives developers a full Linux environment inside the browser with no server.",
+    "audience": "both",
+    "student_angle": "A hands-on way to explore Linux and WebAssembly without installing anything.",
+    "category": "web",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "INK-Q/agy-fast": {
+    "summary": "An MCP plugin for Google Antigravity that reports fewer LLM turns, less token use and less upload traffic.",
+    "problem": "Cuts quota and token costs for developers who code with Antigravity.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "mcp",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "alesha-pro/llm.asm": {
+    "summary": "Qwen3-0.6B inference, a bootable bare-metal OS and a Mini-GPT trainer, all written in pure x86-64 assembly.",
+    "problem": "Shows how LLM inference and training can run with no libraries or runtime at all.",
+    "audience": "both",
+    "student_angle": "Shows how transformers work at the lowest level, down to CPU instructions.",
+    "category": "local-inference",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "nexu-io/opengame": {
+    "summary": "An AI game agent setup that connects coding agents to Unity and Unreal, with remixable game templates and publishing to many platforms.",
+    "problem": "Helps developers build and publish games and playable ads quickly using AI coding agents.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "github/spec-kit": {
+    "summary": "GitHub's toolkit for spec-driven development (SDD) with AI coding assistants.",
+    "problem": "Gives developers a structured way to turn specs into code with AI agents.",
+    "audience": "both",
+    "student_angle": "Teaches writing clear specs before writing code.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "obsidianmd/obsidian-skills": {
+    "summary": "Agent skills that teach AI agents to use Obsidian and open formats like Markdown, Bases and JSON Canvas.",
+    "problem": "Lets AI agents read and edit Obsidian notes correctly.",
+    "audience": "both",
+    "student_angle": "Shows how agent skills package know-how about a tool.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "Nwflower/Reims-Go": {
+    "summary": "A portable launcher for running GPU-accelerated macOS virtual machines on x86 Windows.",
+    "problem": "Lets Windows users run macOS with graphics acceleration in a VM.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "devtools",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "EL4CTEO/blender-skills": {
+    "summary": "Agent skills for Blender 5.3 that cover modeling, UVs, PBR, rigging, animation and export.",
+    "problem": "Lets AI coding agents carry out professional 3D work in Blender.",
+    "audience": "both",
+    "student_angle": "Shows how a 3D production pipeline can be scripted with bpy.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "anomalyco/opencode": {
+    "summary": "An open-source AI coding agent you run in the terminal.",
+    "problem": "Gives developers an open alternative to proprietary coding agents.",
+    "audience": "both",
+    "student_angle": "A readable codebase for learning how coding agents are built.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "Wangdev0/ebti": {
+    "summary": "An open-source engine that turns Solana, Robinhood Chain and file-imported market events into one record format, each with a proof you can recompute.",
+    "problem": "Gives crypto developers consistent market event data they can verify.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "QuixiAI/nvdriver": {
+    "summary": "A clean-room, open-source Rust Linux kernel driver meant as a drop-in replacement for NVIDIA's proprietary driver.",
+    "problem": "Gives GPU owners an open driver that works with unmodified CUDA, PyTorch and the rest of NVIDIA's userspace.",
+    "audience": "developers",
+    "student_angle": "A real-world example of no_std Rust kernel driver development.",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "DeadInternetStudios/100x-engineer-skill": {
+    "summary": "An agent skill that aims to turn prompts into formally verified, production-ready code.",
+    "problem": "Helps developers using coding agents get code that is more reliable.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "Red2076-arch/waifu2x-image-upscaler-windows": {
+    "summary": "A free Windows image upscaler and denoiser that uses ncnn neural networks with Vulkan GPU acceleration.",
+    "problem": "Lets Windows users upscale and clean up images on their own GPU.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "leaf7684/windows-modern-media-player": {
+    "summary": "A free Windows media player built on VLC, with streaming, subtitles and picture-in-picture.",
+    "problem": "Gives Windows users a modern media player.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "Loris-593/notebook-fan-control-windows": {
+    "summary": "Free Windows software for controlling laptop fans with custom cooling profiles.",
+    "problem": "Lets laptop users manage temperatures and fan noise.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "Ash793318/windows-hardware-monitor": {
+    "summary": "A free Windows app that monitors CPU, GPU, RAM and SSD temperatures, fan speeds and system performance.",
+    "problem": "Lets Windows users keep an eye on hardware health.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "earendil-works/pi": {
+    "summary": "An AI agent toolkit with a unified LLM API, an agent loop, a TUI and a coding agent CLI.",
+    "problem": "Gives developers the building blocks for their own agents and coding tools.",
+    "audience": "both",
+    "student_angle": "Shows the core parts of an agent: the LLM API, the loop and the interface.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "mist-8659/windows-mouse-keyboard-sharing-kvm": {
+    "summary": "Free software KVM that shares one keyboard and mouse across Windows, macOS and Linux computers.",
+    "problem": "Lets people control several computers from one set of input devices.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "nocta1554/windows-video-downloader-gui": {
+    "summary": "A free Windows GUI for yt-dlp that downloads video from YouTube and over 1,000 other sites.",
+    "problem": "Lets Windows users download videos without using the command line.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "p-e-w/heretic": {
+    "summary": "A training-free tool that changes language model behavior, for example removing censorship or reducing sycophancy.",
+    "problem": "Lets developers adjust LLM behavior without fine-tuning.",
+    "audience": "both",
+    "student_angle": "Shows how abliteration edits model behavior directly.",
+    "category": "ml-research",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "hollow-445/windows-keyboard-manager": {
+    "summary": "Free keyboard remapping software for Windows with layers, programmable keys and tap-hold actions.",
+    "problem": "Lets Windows users customize their keyboard layouts.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:04:38+00:00"
+  },
+  "Quill400/windows-image-viewer": {
+    "summary": "A free Windows image viewer written in C++ that can also browse, edit and play video.",
+    "problem": "Gives Windows users one fast app for browsing photos, light editing and managing folders.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "riveran0226/windows-explorer-blur-mica": {
+    "summary": "A tool that adds Acrylic, Mica and blur effects to Windows 10 and 11 Explorer.",
+    "problem": "Lets Windows users change how Explorer looks with transparency and blur.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "quartzdev666/windows-pdf-editor": {
+    "summary": "A free, open-source Python app for organizing PDF pages with a visual interface.",
+    "problem": "Lets users merge, split, rotate, crop and reorder PDF pages without paid software.",
+    "audience": "both",
+    "student_angle": "Shows how to build a GTK desktop app in Python.",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "rustdesk/rustdesk": {
+    "summary": "An open-source, self-hostable remote desktop app written in Rust and Flutter.",
+    "problem": "Gives people and teams a self-hosted alternative to TeamViewer and AnyDesk.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "Leaf82770/windows-mica-backdrop-customizer": {
+    "summary": "A C# app for customizing Mica, Acrylic and backdrop effects in Windows 11 apps.",
+    "problem": "Lets Windows 11 users apply modern backdrop effects to Win32 applications.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "Lordog/dive-into-llms": {
+    "summary": "A free Chinese-language set of hands-on LLM programming tutorials based on Shanghai Jiao Tong University course notes.",
+    "problem": "Helps students get started with large language models through practical exercises.",
+    "audience": "students",
+    "student_angle": "Covers LLM topics such as math reasoning, GUI agents, alignment and steganography.",
+    "category": "students",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "EbookFoundation/free-programming-books": {
+    "summary": "A large curated list of free programming books and learning resources in many languages.",
+    "problem": "Saves learners from hunting across the web for free programming material.",
+    "audience": "students",
+    "student_angle": "Gives students free books and courses on almost any programming topic.",
+    "category": "students",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "xcl-dev/xcl": {
+    "summary": "A compatibility layer that runs Xbox Series game code natively on Windows.",
+    "problem": "Runs console games on PC by reimplementing system libraries and recompiling RDNA2 shaders to DXIL.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "rohitg00/ai-engineering-from-scratch": {
+    "summary": "A Python course that teaches AI engineering by building and shipping projects.",
+    "problem": "Gives learners a structured path from AI basics to building agents and other applications.",
+    "audience": "students",
+    "student_angle": "Teaches AI engineering hands-on, including agents and computer vision.",
+    "category": "students",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "FlashML-org/FreeVideo": {
+    "summary": "A tool for running the MiniMax H3 video-generation model on consumer hardware.",
+    "problem": "Lets people generate video locally with as little as 8 GB of VRAM and 16 GB of RAM.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "local-inference",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "perixtar/Tech-OA-Interview-Questions": {
+    "summary": "A daily-updated list of online assessments and interview problems from tech companies.",
+    "problem": "Saves job seekers time by collecting tech interview questions in one place.",
+    "audience": "students",
+    "student_angle": "Helps students prepare for internship and new-grad interviews.",
+    "category": "students",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "openvinotoolkit/openvino": {
+    "summary": "An open-source toolkit for optimizing and deploying AI inference.",
+    "problem": "Helps developers run deep learning models faster across different hardware.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "local-inference",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "microsoft/markitdown": {
+    "summary": "A Python tool from Microsoft that converts files and Office documents to Markdown.",
+    "problem": "Turns documents into Markdown that LLM pipelines can use.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "beautifulrem/tdl-next": {
+    "summary": "A fast, resumable Telegram downloader, uploader and exporter written in Rust, with a CLI and a TUI.",
+    "problem": "Gives users reliable bulk file transfers and exports for Telegram.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "devtools",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "nginx/nginx": {
+    "summary": "The official repository for the open-source NGINX web server.",
+    "problem": "Gives teams a high-performance web server, load balancer, reverse proxy, API gateway and content cache.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "web",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "Hut-hzf/ung220z-tool": {
+    "summary": "A tool that extracts admin credentials from UNG220Z and other ISP modems.",
+    "problem": "Helps owners recover forgotten admin passwords on their own modems, migrate broadband settings or check device security.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "FrigadeHQ/yogurt": {
+    "summary": "A free, local AI meeting-notes app for Mac, Windows and Linux.",
+    "problem": "Gives users private meeting notes without a meeting bot or cloud service.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "phone-harness/phone-harness": {
+    "summary": "A tool that lets AI agents such as Claude Code and Codex control a real iPhone or Android phone.",
+    "problem": "Lets agents tap, type, scroll and read a phone without a jailbreak or installing anything on it.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "Imbad0202/academic-research-skills": {
+    "summary": "A set of Claude Code skills for academic research and writing.",
+    "problem": "Supports researchers through each step: research, writing, review, revision and final draft.",
+    "audience": "both",
+    "student_angle": "Helps students organize literature reviews and academic writing.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "Folkbench/folkbench": {
+    "summary": "A site that ranks and tests AI API relay services for Claude, GPT and Gemini.",
+    "problem": "Helps developers compare relays and switch between them for coding CLIs.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "superdesigndev/treg": {
+    "summary": "A service that works like an OpenRouter for agent tools.",
+    "problem": "Gives agents one place to access tools and manage their API keys and credentials.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "sol1560/Captae": {
+    "summary": "A local media downloader and library app with a browser extension and an MCP server.",
+    "problem": "Lets users and AI assistants download and organize media locally.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "mcp",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "opensetlabs/openset-llm": {
+    "summary": "A local LLM inference engine that runs on plain CPUs and provides an OpenAI-compatible server.",
+    "problem": "Lets users run LLMs with no GPU and 8 GB of RAM.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "local-inference",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "Eynnzerr/TelemetryCleaner": {
+    "summary": "An Android app that uses Shizuku to remove preinstalled data-collection modules without root.",
+    "problem": "Helps users of Chinese Android phones remove system telemetry such as SystemHelper and RegService.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "huami1314/GestaltX": {
+    "summary": "A MobileGestalt editor for iOS 27.x.",
+    "problem": "Lets iOS users change region codes and apply device presets, with backups.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-01T13:05:02+00:00"
   }
 }
