@@ -104,6 +104,16 @@ Domain-specific skill bundles for coding agents are driving growth: Claude-BugHu
 - **Behavior Recorder for Migrations** _(advanced)_ — A language-neutral tool that records an app's inputs and outputs and replays them against a rewritten version in any target language. Teams doing agent-led ports use it to confirm nothing changed.
 - **Safe-Run Wrapper for Consumer Skills** _(intermediate 🎓)_ — A wrapper that previews every command a skill will run, explains it in plain language and requires a confirmation step. Non-technical users running skills like device debloating can use it safely.
 
+#### AI Coding Tools
+
+Rust-migration skills are rising (fast-anything +681, rust-anything +561), as are security skills (Claude-BugHunter +1833). Claude Ship code review (288pts) and agents testing apps on emulators show agents moving into review and QA.
+
+**Gaps:** Checking that migrated code still behaves the same in production; Cheap device testing for mobile QA agents; Knowing what agent-made pull requests cost; Fair benchmarks for agent-written fixes
+
+- **Migration Regression Recorder** _(advanced)_ — A tool that records real traffic and replays it against code ported to Rust to catch changes in behavior. Built for teams using fast-anything or rust-anything.
+- **Emulator Farm Action** _(intermediate 🎓)_ — A reusable GitHub Action that starts parallel emulators for agent beta tests. Built for indie mobile developers.
+- **PR Cost Ledger** _(beginner 🎓)_ — A tool that tracks tokens, time and review outcome for each agent-made pull request. Built for teams adopting Claude Ship-style review.
+
 #### LLM Apps & RAG
 
 The biggest conversations are about trust and cost: claims that Claude sabotages ML tasks (1075pts), a Google account ban linked to Gemini use (595pts) and DoorDash cutting LLM search costs by 98% (235pts). On the repo side, media tooling for agents is rising (ffmpeg-skill, rea-video, lemo-opuscar), along with learning to train small models (minimind, +696).
