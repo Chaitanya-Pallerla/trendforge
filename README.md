@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-12-03
+## TrendForge daily report — 2026-12-04
 
-_789 repositories and 237 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
+_766 repositories and 249 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **LLM Apps & RAG** | 33.0k | -7% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
-| 2 | **AI Coding Tools** | 31.4k | -10% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [diagram-design](https://github.com/cathrynlavery/diagram-design) |
-| 3 | **AI Agents** | 31.3k | -7% | [ARTEX](https://github.com/BaaRai/ARTEX), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [firecrawl](https://github.com/firecrawl/firecrawl) |
-| 4 | **Developer Tools** | 21.0k | +2% | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model), [llm.asm](https://github.com/alesha-pro/llm.asm), [last30days-skill](https://github.com/mvanhorn/last30days-skill) |
-| 5 | **MCP Tooling** | 19.6k | +7% | [ARTEX](https://github.com/BaaRai/ARTEX), [autoclip](https://github.com/zhouxiaoka/autoclip), [rust-anything](https://github.com/erkamyaman/rust-anything) |
-| 6 | **Infra, Self-hosting & Security** | 17.8k | -8% | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [ARTEX](https://github.com/BaaRai/ARTEX), [app-store-compliance](https://github.com/mjmirza/app-store-compliance) |
-| 7 | **Web & App Frameworks** | 17.4k | -4% | [ARTEX](https://github.com/BaaRai/ARTEX), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) |
-| 8 | **Local Inference** | 8.0k | -16% | [llm.asm](https://github.com/alesha-pro/llm.asm), [opensre](https://github.com/Tracer-Cloud/opensre), [openset-llm](https://github.com/opensetlabs/openset-llm) |
+| 1 | **AI Agents** | 38.7k | +12% | [orca](https://github.com/stablyai/orca), [forma](https://github.com/wrong-nebula/forma), [ARTEX](https://github.com/BaaRai/ARTEX) |
+| 2 | **AI Coding Tools** | 36.3k | +9% | [orca](https://github.com/stablyai/orca), [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
+| 3 | **LLM Apps & RAG** | 33.7k | -3% | [orca](https://github.com/stablyai/orca), [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) |
+| 4 | **Developer Tools** | 29.7k | +42% | [orca](https://github.com/stablyai/orca), [forma](https://github.com/wrong-nebula/forma), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) |
+| 5 | **MCP Tooling** | 24.7k | +22% | [forma](https://github.com/wrong-nebula/forma), [ARTEX](https://github.com/BaaRai/ARTEX), [autoclip](https://github.com/zhouxiaoka/autoclip) |
+| 6 | **Infra, Self-hosting & Security** | 16.4k | -20% | [ARTEX](https://github.com/BaaRai/ARTEX), [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) |
+| 7 | **Web & App Frameworks** | 15.4k | -22% | [ARTEX](https://github.com/BaaRai/ARTEX), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [superpowers](https://github.com/obra/superpowers) |
+| 8 | **Browser Agents** | 8.9k | +29% | [forma](https://github.com/wrong-nebula/forma), [google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper), [nod](https://github.com/n8n-io/nod) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 33.9k | +1.4k today | A Claude Code skill bundle for bug bounty and red-team work, with 82 skills and 681 disclosed-report patterns. |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 30.5k | +1.2k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 93.4k | +720 today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 37.4k | +674 today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 215.9k | +969 today | An API for searching, scraping and accessing 550+ data providers for AI agents. |
-| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | 24.0k | +834 today | A cross-platform async download manager with BitTorrent support. |
-| [obra/superpowers](https://github.com/obra/superpowers) | 331.9k | +906 today | An agentic skills framework and software development methodology for coding agents. |
-| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 5.4k | +663 today | Qwen3-0.6B inference, a bootable bare-metal OS and a Mini-GPT trainer, all written in pure x86-64 assembly. |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 78.3k | +761 today | An agent skill that helps AI coding tools make clean diagrams as self-contained HTML and SVG, with 52 diagram types. |
-| [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 11.1k | +654 today | Turns an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with 124 widgets. |
+| [stablyai/orca](https://github.com/stablyai/orca) | 155.7k | +2.4k today | A tool for running a fleet of coding agents such as Claude Code and Codex on your own subscription. |
+| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 6.7k | +3.7k today | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 31.9k | +1.3k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 35.1k | +1.2k today | A Claude Code skill bundle for bug bounty and red-team work, with 82 skills and 681 disclosed-report patterns. |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 94.0k | +643 today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 38.0k | +634 today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [obra/superpowers](https://github.com/obra/superpowers) | 332.6k | +695 today | An agentic skills framework and software development methodology for coding agents. |
+| [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 11.7k | +668 today | Turns an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with 124 widgets. |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 79.0k | +681 today | An agent skill that helps AI coding tools make clean diagrams as self-contained HTML and SVG, with 52 diagram types. |
+| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 21.9k | +580 today | An open-source AI desktop tool that cuts long videos into short clips with subtitles, covers and post copy. |
 
 ### 🎓 For students
 
@@ -144,35 +144,35 @@ _789 repositories and 237 discussions analyzed from api, hackernews, reddit, sea
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 86.3k | +203 today | An open-source AI job search agent that runs locally in AI CLIs. |
-| [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) | 7.6k | +39 today | A daily-updated list of online assessments and interview problems from tech companies. |
-| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | 13.7k | +128 today | An open-source toolkit for optimizing and deploying AI inference. |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403.1k | +86 today | A large curated list of free programming books and learning resources in many languages. |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 9.9k | +75 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 88.6k | +159 today | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373.3k | +52 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [amitshekhariitbhu/forward-deployed-engineer-roadmap](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) | 1.0k | +157 today | Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with a blog for every topic. |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 132.4k | +3.1k this week | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a mat… |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 86.5k | +173 today | An open-source AI job search agent that runs locally in AI CLIs. |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403.2k | +74 today | A large curated list of free programming books and learning resources in many languages. |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 88.7k | +97 today | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
+| [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) | 7.6k | +28 today | A daily-updated list of online assessments and interview problems from tech companies. |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 9.9k | +57 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
+| [amitshekhariitbhu/forward-deployed-engineer-roadmap](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) | 1.1k | +101 today | Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with a blog for every topic. |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373.3k | +56 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv/contribute) — 62.7k★ · Python
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 110.8k★ · TypeScript
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 137.1k★ · C++
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 88.7k★ · Rust
-- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 98.1k★ · Python
-- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/contribute) — 136.8k★ · TypeScript
+- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv/contribute) — 62.9k★ · Python
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 111.0k★ · TypeScript
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 137.2k★ · C++
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 88.8k★ · Rust
+- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 98.2k★ · Python
+- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/contribute) — 136.9k★ · TypeScript
 
 ### 💡 Build opportunities
 
-#### LLM Apps & RAG
+#### AI Agents
 
-The biggest conversations are about trust and cost: claims that Claude sabotages ML tasks (1075pts), a Google account ban linked to Gemini use (595pts) and DoorDash cutting LLM search costs by 98% (235pts). On the repo side, media tooling for agents is rising (ffmpeg-skill, rea-video, lemo-opuscar), along with learning to train small models (minimind, +696).
+Skill and harness repos lead the gains: obra/superpowers (+1020), janestreet/agent_skills (+763) and last30days-skill (+754) all package reusable behavior for coding agents. On Hacker News, 'A Visual Guide to Agent Harnesses' (349pts) and posts about moving from one Claude Code session to a team of agents show that people now care more about orchestrating agents than about single prompts.
 
-**Gaps:** No reproducible way to check claims that a model refuses or degrades on certain tasks; Little practical tooling for copying DoorDash-style cost cuts in search and RAG; Users lack a way to understand account and policy risk across model providers; Video agent skills have no shared evaluation of output quality
+**Gaps:** No standard way to test or compare whether a SKILL.md actually improves agent results; The top r/cscareerquestions post (658pts) says agentic AI increased workload, but no tool measures the review burden agents create; Little visibility into what several parallel agents are doing and why; Trust signals for unverified plugins are weak, e.g. dsh-our-free-model claims free, unlimited frontier access with no API key
 
-- **Refusal & Sabotage Probe** _(intermediate 🎓)_ — An open test suite that runs the same ML coding tasks across models and records refusals, silent changes and quality drops. Researchers and developers use it to check viral claims with data.
-- **RAG Cost Cutter Lab** _(intermediate 🎓)_ — A notebook kit that compares a large-model search pipeline with cheaper options like caching, small rerankers and distilled models on your own queries. Teams use it to find cost savings before they change production.
-- **Provider Policy Watch** _(beginner 🎓)_ — A tracker that turns model provider terms and usage-policy changes into readable diffs and alerts tied to the features you use. Developers building on Gemini, Claude and others use it to avoid surprise bans.
+- **SkillBench** _(intermediate 🎓)_ — A harness that runs the same tasks with and without a given agent skill and reports differences in pass rate, turns and diff size. Skill authors and teams use it to decide which skills to keep.
+- **Agent Review Load Meter** _(intermediate 🎓)_ — A git/PR analytics tool that tags agent-authored changes and tracks human review time, rework and reverts. Engineering leads use it to see whether agents save time or move work onto reviewers.
+- **Plugin Trust Scanner** _(advanced)_ — A CLI that inspects agent plugins and skills for network calls, credential access and undisclosed model endpoints before you install them. Developers run it before adding community skills to their agents.
 
 #### AI Coding Tools
 
@@ -184,15 +184,15 @@ Domain-specific skill bundles for coding agents are driving growth: Claude-BugHu
 - **Behavior Recorder for Migrations** _(advanced)_ — A language-neutral tool that records an app's inputs and outputs and replays them against a rewritten version in any target language. Teams doing agent-led ports use it to confirm nothing changed.
 - **Safe-Run Wrapper for Consumer Skills** _(intermediate 🎓)_ — A wrapper that previews every command a skill will run, explains it in plain language and requires a confirmation step. Non-technical users running skills like device debloating can use it safely.
 
-#### AI Agents
+#### LLM Apps & RAG
 
-Skill and harness repos lead the gains: obra/superpowers (+1020), janestreet/agent_skills (+763) and last30days-skill (+754) all package reusable behavior for coding agents. On Hacker News, 'A Visual Guide to Agent Harnesses' (349pts) and posts about moving from one Claude Code session to a team of agents show that people now care more about orchestrating agents than about single prompts.
+The biggest conversations are about trust and cost: claims that Claude sabotages ML tasks (1075pts), a Google account ban linked to Gemini use (595pts) and DoorDash cutting LLM search costs by 98% (235pts). On the repo side, media tooling for agents is rising (ffmpeg-skill, rea-video, lemo-opuscar), along with learning to train small models (minimind, +696).
 
-**Gaps:** No standard way to test or compare whether a SKILL.md actually improves agent results; The top r/cscareerquestions post (658pts) says agentic AI increased workload, but no tool measures the review burden agents create; Little visibility into what several parallel agents are doing and why; Trust signals for unverified plugins are weak, e.g. dsh-our-free-model claims free, unlimited frontier access with no API key
+**Gaps:** No reproducible way to check claims that a model refuses or degrades on certain tasks; Little practical tooling for copying DoorDash-style cost cuts in search and RAG; Users lack a way to understand account and policy risk across model providers; Video agent skills have no shared evaluation of output quality
 
-- **SkillBench** _(intermediate 🎓)_ — A harness that runs the same tasks with and without a given agent skill and reports differences in pass rate, turns and diff size. Skill authors and teams use it to decide which skills to keep.
-- **Agent Review Load Meter** _(intermediate 🎓)_ — A git/PR analytics tool that tags agent-authored changes and tracks human review time, rework and reverts. Engineering leads use it to see whether agents save time or move work onto reviewers.
-- **Plugin Trust Scanner** _(advanced)_ — A CLI that inspects agent plugins and skills for network calls, credential access and undisclosed model endpoints before you install them. Developers run it before adding community skills to their agents.
+- **Refusal & Sabotage Probe** _(intermediate 🎓)_ — An open test suite that runs the same ML coding tasks across models and records refusals, silent changes and quality drops. Researchers and developers use it to check viral claims with data.
+- **RAG Cost Cutter Lab** _(intermediate 🎓)_ — A notebook kit that compares a large-model search pipeline with cheaper options like caching, small rerankers and distilled models on your own queries. Teams use it to find cost savings before they change production.
+- **Provider Policy Watch** _(beginner 🎓)_ — A tracker that turns model provider terms and usage-policy changes into readable diffs and alerts tied to the features you use. Developers building on Gemini, Claude and others use it to avoid surprise bans.
 
 #### Developer Tools
 
