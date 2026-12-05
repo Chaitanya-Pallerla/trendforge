@@ -164,16 +164,6 @@ _755 repositories and 247 discussions analyzed from api, hackernews, reddit, sea
 
 ### 💡 Build opportunities
 
-#### AI Agents
-
-Skill and harness repos lead the gains: obra/superpowers (+1020), janestreet/agent_skills (+763) and last30days-skill (+754) all package reusable behavior for coding agents. On Hacker News, 'A Visual Guide to Agent Harnesses' (349pts) and posts about moving from one Claude Code session to a team of agents show that people now care more about orchestrating agents than about single prompts.
-
-**Gaps:** No standard way to test or compare whether a SKILL.md actually improves agent results; The top r/cscareerquestions post (658pts) says agentic AI increased workload, but no tool measures the review burden agents create; Little visibility into what several parallel agents are doing and why; Trust signals for unverified plugins are weak, e.g. dsh-our-free-model claims free, unlimited frontier access with no API key
-
-- **SkillBench** _(intermediate 🎓)_ — A harness that runs the same tasks with and without a given agent skill and reports differences in pass rate, turns and diff size. Skill authors and teams use it to decide which skills to keep.
-- **Agent Review Load Meter** _(intermediate 🎓)_ — A git/PR analytics tool that tags agent-authored changes and tracks human review time, rework and reverts. Engineering leads use it to see whether agents save time or move work onto reviewers.
-- **Plugin Trust Scanner** _(advanced)_ — A CLI that inspects agent plugins and skills for network calls, credential access and undisclosed model endpoints before you install them. Developers run it before adding community skills to their agents.
-
 #### AI Coding Tools
 
 Domain-specific skill bundles for coding agents are driving growth: Claude-BugHunter (+1590), diagram-design (+893) and rust-anything (+523). People are also bringing agents to new surfaces, such as the dsh-Go Android client (+929) and a Claude Code status board on a bar screen (r/ClaudeAI).
@@ -183,6 +173,16 @@ Domain-specific skill bundles for coding agents are driving growth: Claude-BugHu
 - **Agent Session Dashboard** _(beginner 🎓)_ — A small web or e-ink dashboard that shows live status, cost and blocked prompts across local coding-agent sessions. Solo developers running several agents use it to see at a glance which one needs attention.
 - **Behavior Recorder for Migrations** _(advanced)_ — A language-neutral tool that records an app's inputs and outputs and replays them against a rewritten version in any target language. Teams doing agent-led ports use it to confirm nothing changed.
 - **Safe-Run Wrapper for Consumer Skills** _(intermediate 🎓)_ — A wrapper that previews every command a skill will run, explains it in plain language and requires a confirmation step. Non-technical users running skills like device debloating can use it safely.
+
+#### AI Agents
+
+Skill and harness repos lead the gains: obra/superpowers (+1020), janestreet/agent_skills (+763) and last30days-skill (+754) all package reusable behavior for coding agents. On Hacker News, 'A Visual Guide to Agent Harnesses' (349pts) and posts about moving from one Claude Code session to a team of agents show that people now care more about orchestrating agents than about single prompts.
+
+**Gaps:** No standard way to test or compare whether a SKILL.md actually improves agent results; The top r/cscareerquestions post (658pts) says agentic AI increased workload, but no tool measures the review burden agents create; Little visibility into what several parallel agents are doing and why; Trust signals for unverified plugins are weak, e.g. dsh-our-free-model claims free, unlimited frontier access with no API key
+
+- **SkillBench** _(intermediate 🎓)_ — A harness that runs the same tasks with and without a given agent skill and reports differences in pass rate, turns and diff size. Skill authors and teams use it to decide which skills to keep.
+- **Agent Review Load Meter** _(intermediate 🎓)_ — A git/PR analytics tool that tags agent-authored changes and tracks human review time, rework and reverts. Engineering leads use it to see whether agents save time or move work onto reviewers.
+- **Plugin Trust Scanner** _(advanced)_ — A CLI that inspects agent plugins and skills for network calls, credential access and undisclosed model endpoints before you install them. Developers run it before adding community skills to their agents.
 
 #### LLM Apps & RAG
 

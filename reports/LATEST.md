@@ -84,16 +84,6 @@ _755 repositories and 247 discussions analyzed from api, hackernews, reddit, sea
 
 ### 💡 Build opportunities
 
-#### AI Agents
-
-Skill and harness repos lead the gains: obra/superpowers (+1020), janestreet/agent_skills (+763) and last30days-skill (+754) all package reusable behavior for coding agents. On Hacker News, 'A Visual Guide to Agent Harnesses' (349pts) and posts about moving from one Claude Code session to a team of agents show that people now care more about orchestrating agents than about single prompts.
-
-**Gaps:** No standard way to test or compare whether a SKILL.md actually improves agent results; The top r/cscareerquestions post (658pts) says agentic AI increased workload, but no tool measures the review burden agents create; Little visibility into what several parallel agents are doing and why; Trust signals for unverified plugins are weak, e.g. dsh-our-free-model claims free, unlimited frontier access with no API key
-
-- **SkillBench** _(intermediate 🎓)_ — A harness that runs the same tasks with and without a given agent skill and reports differences in pass rate, turns and diff size. Skill authors and teams use it to decide which skills to keep.
-- **Agent Review Load Meter** _(intermediate 🎓)_ — A git/PR analytics tool that tags agent-authored changes and tracks human review time, rework and reverts. Engineering leads use it to see whether agents save time or move work onto reviewers.
-- **Plugin Trust Scanner** _(advanced)_ — A CLI that inspects agent plugins and skills for network calls, credential access and undisclosed model endpoints before you install them. Developers run it before adding community skills to their agents.
-
 #### AI Coding Tools
 
 Domain-specific skill bundles for coding agents are driving growth: Claude-BugHunter (+1590), diagram-design (+893) and rust-anything (+523). People are also bringing agents to new surfaces, such as the dsh-Go Android client (+929) and a Claude Code status board on a bar screen (r/ClaudeAI).
@@ -103,6 +93,16 @@ Domain-specific skill bundles for coding agents are driving growth: Claude-BugHu
 - **Agent Session Dashboard** _(beginner 🎓)_ — A small web or e-ink dashboard that shows live status, cost and blocked prompts across local coding-agent sessions. Solo developers running several agents use it to see at a glance which one needs attention.
 - **Behavior Recorder for Migrations** _(advanced)_ — A language-neutral tool that records an app's inputs and outputs and replays them against a rewritten version in any target language. Teams doing agent-led ports use it to confirm nothing changed.
 - **Safe-Run Wrapper for Consumer Skills** _(intermediate 🎓)_ — A wrapper that previews every command a skill will run, explains it in plain language and requires a confirmation step. Non-technical users running skills like device debloating can use it safely.
+
+#### AI Agents
+
+Skill and harness repos lead the gains: obra/superpowers (+1020), janestreet/agent_skills (+763) and last30days-skill (+754) all package reusable behavior for coding agents. On Hacker News, 'A Visual Guide to Agent Harnesses' (349pts) and posts about moving from one Claude Code session to a team of agents show that people now care more about orchestrating agents than about single prompts.
+
+**Gaps:** No standard way to test or compare whether a SKILL.md actually improves agent results; The top r/cscareerquestions post (658pts) says agentic AI increased workload, but no tool measures the review burden agents create; Little visibility into what several parallel agents are doing and why; Trust signals for unverified plugins are weak, e.g. dsh-our-free-model claims free, unlimited frontier access with no API key
+
+- **SkillBench** _(intermediate 🎓)_ — A harness that runs the same tasks with and without a given agent skill and reports differences in pass rate, turns and diff size. Skill authors and teams use it to decide which skills to keep.
+- **Agent Review Load Meter** _(intermediate 🎓)_ — A git/PR analytics tool that tags agent-authored changes and tracks human review time, rework and reverts. Engineering leads use it to see whether agents save time or move work onto reviewers.
+- **Plugin Trust Scanner** _(advanced)_ — A CLI that inspects agent plugins and skills for network calls, credential access and undisclosed model endpoints before you install them. Developers run it before adding community skills to their agents.
 
 #### LLM Apps & RAG
 
@@ -153,6 +153,16 @@ Offensive security powered by AI is leading: Claude-BugHunter (+1590) and ARTEX 
 - **AI Report Triage Bot** _(intermediate 🎓)_ — A tool that dedupes, reproduces and scores incoming bug reports, and flags likely AI-generated low-quality submissions. Open-source maintainers and bug bounty teams use it to manage report volume.
 - **Agent Action Audit Log** _(intermediate 🎓)_ — A self-hosted service that records every action an agent proposes or approves, including who approved it and what changed, with rollback hints. Self-hosters running nod or SoduWork use it for accountability.
 - **Pentest Scope Guard** _(advanced)_ — A policy layer for autonomous pentest agents that enforces authorized targets, rate limits and stop conditions. Security teams use it to run tools like ARTEX within scope.
+
+#### Browser Agents
+
+Scrapling (+8226) leads this category, and accessibility-tree browsing (agent-browser +916) is maturing. New projects give each agent its own browser or computer with audit trails, such as OpenBot, lcu and BrowserKitten.
+
+**Gaps:** Agent browsing traces aren't reusable as deterministic scripts; Sites can't easily tell which agents are visiting them; No shared benchmark across agent browsers
+
+- **Trace to Script** _(intermediate 🎓)_ — A tool that turns a recorded agent-browser session into a repeatable Playwright or Scrapling script. Teams automating recurring tasks would use it.
+- **Agent Browser Bench** _(intermediate 🎓)_ — A suite of local test sites for comparing headless agent browsers on accuracy and speed. Tool authors and researchers would use it.
+- **Agent Visitor Policy** _(advanced)_ — Middleware that detects agent traffic and applies site rules, building on GEOInflow-style analytics. Site owners would use it.
 
 #### Local Inference
 
