@@ -1438,5 +1438,405 @@
     "student_angle": "",
     "category": "other",
     "analyzed_at": "2026-12-01T13:05:02+00:00"
+  },
+  "microsoft/FreeHand": {
+    "summary": "A minimal agent harness with one bash tool, a short prompt, and model-managed context.",
+    "problem": "Gives developers a cheaper, faster harness that lets frontier models make their own decisions.",
+    "audience": "developers",
+    "student_angle": "Shows how simple an agent loop can be and how context, cost and time get tracked.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "VoltAgent/awesome-design-md": {
+    "summary": "A collection of DESIGN.md files based on popular brand design systems.",
+    "problem": "Helps developers get coding agents to generate UI that matches a known design style.",
+    "audience": "both",
+    "student_angle": "Shows how design systems and tokens are written down for tools to use.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "magnitudedev/magnitude": {
+    "summary": "An open-source inference engine that splits models across GPU, RAM and SSD.",
+    "problem": "Lets people run large models on everyday Macs and PCs.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "local-inference",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "mxhm11cr/WSM": {
+    "summary": "A tool for running macOS applications on a Windows desktop.",
+    "problem": "Lets Windows users run macOS apps in integrated windows.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "RinDig/icm-architect": {
+    "summary": "An agent skill that turns a process or idea into an ICM workspace, using folder structure as agent architecture.",
+    "problem": "Helps developers organize agent workspaces, or restructure existing folders.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "xikhar/pixelcore": {
+    "summary": "An agent skill for making pixel art games, animations and stills from general primitives.",
+    "problem": "Lets creators produce layered, lit pixel art from text, images or sketches without sprite sheets.",
+    "audience": "both",
+    "student_angle": "Teaches pixel art ideas like depth planes, materials and lighting.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "kunkundi/crossdesk": {
+    "summary": "A lightweight, cross-platform remote desktop app that can be used from a web client.",
+    "problem": "Gives users simple remote control of machines, including from a browser.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "devtools",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "Minglink/dsh-jailbreak-workflow": {
+    "summary": "A visual workflow plugin that builds jailbreak prompts for LLM red-teaming.",
+    "problem": "Targets safety researchers who red-team LLMs through agent harnesses.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "thesysdev/openui": {
+    "summary": "A framework-agnostic, streaming-first generative UI standard with runtimes for many UI frameworks and chat platforms.",
+    "problem": "Lets developers render AI-generated interactive UI the same way across React, Vue, mobile and chat apps.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "bitcoin/bitcoin": {
+    "summary": "Bitcoin Core, the reference node that downloads and fully validates the Bitcoin network.",
+    "problem": "Lets users run a fully validating Bitcoin node with an optional wallet.",
+    "audience": "both",
+    "student_angle": "A real-world codebase for learning P2P networking and cryptography.",
+    "category": "other",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "wrong-nebula/sculta": {
+    "summary": "A small pure-Rust headless 3D B-rep modeling engine with a CLI and MCP server, inspired by Blender.",
+    "problem": "Gives AI agents a lightweight way to create and edit 3D models.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "mcp",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "larpcity/larp": {
+    "summary": "A GPL source release of a compatibility layer that maps Xbox Series D3D12 to Windows.",
+    "problem": "Aims to run Xbox Series software on Windows. No game files are included.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "jesdga95/basalt": {
+    "summary": "A local LLM inference engine optimized for NVIDIA Blackwell GPUs and DGX Spark.",
+    "problem": "Runs large MoE models locally by keeping experts that don't fit in VRAM in system RAM.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "local-inference",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "Infisical/infisical": {
+    "summary": "An open-source platform for managing secrets, certificates, access and AI agents.",
+    "problem": "Helps teams keep secrets and credentials secure across infrastructure.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "flectar/mail": {
+    "summary": "A native cross-platform mail app in Rust that starts fast and uses little memory.",
+    "problem": "Gives users a lightweight email, calendar and contacts client.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "google-deepmind/formal-papers": {
+    "summary": "An open collection of machine-checked math and computer science formalizations in Lean 4.",
+    "problem": "Gives researchers verified formal versions of published results.",
+    "audience": "both",
+    "student_angle": "Shows how real proofs are written and checked in Lean 4.",
+    "category": "ml-research",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "nvdriver/nvdriver": {
+    "summary": "A clean-room, open-source Rust Linux kernel driver for NVIDIA GPUs.",
+    "problem": "Aims to fully replace NVIDIA's proprietary kernel driver on Linux.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "Panniantong/Agent-Reach": {
+    "summary": "A CLI that lets AI agents read and search Twitter, Reddit, YouTube, GitHub and more.",
+    "problem": "Gives agents web and social access without paying API fees.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "datawhalechina/hello-agents": {
+    "summary": "A Chinese tutorial on building AI-native agents from scratch, from theory to practice.",
+    "problem": "Fills the gap in structured, hands-on agent tutorials for learners.",
+    "audience": "students",
+    "student_angle": "Teaches how agents work and how to build them step by step.",
+    "category": "students",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "andrewyng/openworker": {
+    "summary": "A desktop app for agentic everyday work, plus a harness SDK for building agent apps.",
+    "problem": "Lets users run agents across their tools with cloud or local models and approval controls.",
+    "audience": "both",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "RMvdesi/obsidian-prism": {
+    "summary": "A UI customization theme for Antigravity with spring animations and pixel mascots.",
+    "problem": "Gives Antigravity users a different visual style.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "jundot/omlx": {
+    "summary": "An LLM inference server for Apple Silicon with continuous batching and SSD caching, run from the macOS menu bar.",
+    "problem": "Lets Mac users serve local models through an OpenAI-compatible API.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "local-inference",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "BitterSecurity/Decepticon": {
+    "summary": "An autonomous AI agent for red-team hacking.",
+    "problem": "Helps security teams automate penetration testing.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "HKUDS/Game-Anything": {
+    "summary": "An agent-native platform that turns any learning topic into an interactive game with AI.",
+    "problem": "Helps learners study through games they generate or share.",
+    "audience": "both",
+    "student_angle": "Lets students learn topics by playing and building games.",
+    "category": "students",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "WhiteBr1ck/agy-powertools": {
+    "summary": "An Antigravity 2.0 plugin that adds Chinese localization, compact layout, context and cache monitoring, session branching and a usage panel.",
+    "problem": "Improves the Antigravity interface and shows usage for its users.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-08T13:06:11+00:00"
+  },
+  "ZiChuanLan/freebie-radar": {
+    "summary": "A tool that collects freebie and deal posts from 100+ sources, uses AI to filter out fake offers, and pushes results to Telegram.",
+    "problem": "Saves deal hunters from manually checking many sources and falling for fake giveaways.",
+    "audience": "developers",
+    "student_angle": "Shows how scheduled scraping, an LLM filtering step and Telegram notifications fit together in one pipeline.",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "jackwener/OpenCLI": {
+    "summary": "A tool that turns websites into CLI commands and lets AI agents drive your logged-in Chrome, with 170+ built-in site adapters.",
+    "problem": "Gives coding agents like Claude Code and Cursor a reliable way to act on websites where you are already logged in.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "browser-agents",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "unslothai/unsloth": {
+    "summary": "A local UI for running and fine-tuning LLMs and diffusion models, supporting formats like GGUF and MLX.",
+    "problem": "Lets developers fine-tune and run open models on their own hardware without complex setup.",
+    "audience": "both",
+    "student_angle": "A hands-on way to learn LLM fine-tuning on consumer hardware.",
+    "category": "local-inference",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "anthropics/formal-math": {
+    "summary": "Machine-checked Lean 4 formalizations from Anthropic, each packaged as a self-contained Lake project submitted to the Palomar registry.",
+    "problem": "Publishes math results as proofs a machine can verify, for researchers working on formal mathematics.",
+    "audience": "both",
+    "student_angle": "Real examples of how Lean 4 proof projects are structured and built.",
+    "category": "ml-research",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "croffasia/itsaplan": {
+    "summary": "A self-hosted, open-source project management and issue tracker, similar to Linear and Plane, where teams and AI agents work together.",
+    "problem": "Gives teams a self-hosted tracker where AI agents can take part in planning and shipping work.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "qianyiai/KuroCat": {
+    "summary": "A free, open-source 3D/2D desktop typing cat and AI companion that works as a Bongo Cat alternative, with MCP support.",
+    "problem": "Offers a fun cross-platform desktop companion that can connect to AI tools through MCP.",
+    "audience": "both",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "ThreatDefence/agentic-attack-detections": {
+    "summary": "Detection rules and IOCs for AI agent attack frameworks, in formats like KQL, Sigma, Suricata, YARA and STIX.",
+    "problem": "Helps security teams spot attacks carried out by AI-driven pentest and offensive agent frameworks.",
+    "audience": "developers",
+    "student_angle": "Shows how the same threat is written up as detection rules in many SIEM and IDS formats.",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "rtk-ai/rtk": {
+    "summary": "A single-binary Rust CLI proxy that reduces LLM token use on common dev commands.",
+    "problem": "Lowers token costs for developers using AI coding agents, by a claimed 60-90% on common commands.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "Henglie/Evihcra": {
+    "summary": "A C++ tool that creates standard archives larger than the original files without padding them with junk data, and they still extract normally.",
+    "problem": "A novelty 'anti-compression' tool for people curious about how archive formats work.",
+    "audience": "both",
+    "student_angle": "A playful way to learn how compression formats encode data.",
+    "category": "other",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "agentvivekkumar/dontbemichael": {
+    "summary": "A local multi-agent harness that runs an 'office' of agents using your existing Claude Code subscription.",
+    "problem": "Lets Claude Code users coordinate several agents locally without paying for separate API access.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "RX-003/g1-multiline-research": {
+    "summary": "Research notes and a tool for reproducing a Google One multi-item subscription swap flow.",
+    "problem": "Documents a way to manipulate subscription items to unlock higher tiers; its own disclaimer warns about terms-of-service risks.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "nano-muse/nanoMuse": {
+    "summary": "An open-source personal agent that runs on mobile, desktop and the browser, keeps working in the background, remembers the user, and can control phone and computer screens.",
+    "problem": "Gives individuals one persistent agent across all their devices that asks before taking actions it cannot undo.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "trycua/cua": {
+    "summary": "Open-source drivers, cross-OS sandboxes and benchmarks for computer-use agents.",
+    "problem": "Helps teams train, evaluate and generate data for computer-use agents at scale.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "sai2fast/zword": {
+    "summary": "A reverse engineering engine for AI agents that decompiles whole binaries and backs every answer with the original bytes.",
+    "problem": "Gives AI agents fast, verifiable binary analysis for reverse engineering work.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "langbot-app/LangBot": {
+    "summary": "A platform for building agentic chat bots across Discord, Slack, Telegram, WeChat, QQ and more, with knowledge bases and plugins.",
+    "problem": "Lets developers deploy LLM-powered bots on many messaging platforms from one system.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "ayghri/i-have-adhd": {
+    "summary": "A skill for coding agents that makes their answers ADHD-friendly by putting the answer up front.",
+    "problem": "Stops coding agents from burying the key answer in long output.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "luka0x12/Lyra": {
+    "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using one RTX 3060 Ti, with pretraining, SFT and inference code.",
+    "problem": "Shows that small LLMs can be pretrained end to end on a single consumer GPU.",
+    "audience": "students",
+    "student_angle": "A complete, small-scale walkthrough of pretraining, SFT and inference.",
+    "category": "ml-research",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "simplexai-labs/PolyStrata": {
+    "summary": "Engines for running large open models on your own PC, with one-click install and OpenAI/Anthropic-compatible APIs on localhost.",
+    "problem": "Makes running big open models locally easy on Windows and Linux.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "local-inference",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "MiniMax-AI/MFlashKV": {
+    "summary": "A system that lets accelerator kernels read and write 4 KiB blocks directly on NVMe SSDs.",
+    "problem": "Gives accelerators direct SSD storage access, for example to offload KV cache.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ml-research",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "Leonxlnx/earshot": {
+    "summary": "A tool that turns plain-language requests into sound effects generated in code, running on CPU with no audio model.",
+    "problem": "Lets coding agents create sound effects without audio models or a GPU.",
+    "audience": "developers",
+    "student_angle": "Shows how sounds can be made procedurally with code.",
+    "category": "mcp",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "cutetailbud/ff-ruyijs": {
+    "summary": "A lightweight, Firefox-based headless browser built for AI agents to automate browsing, including getting past web protection systems.",
+    "problem": "Lets agents like Codex or Claude Code automate sites that have anti-bot protection and logins.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "browser-agents",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "seeARMS/keystone": {
+    "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect that uses local models.",
+    "problem": "Adds plain-English search, event descriptions and third-party camera detections to UniFi Protect without extra hardware.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "DimitriFourny/vibeOS": {
+    "summary": "A from-scratch arm64 operating system in Rust with a desktop, written entirely by LLMs, with a 739 KiB kernel.",
+    "problem": "Tests how far LLMs can go in writing a full operating system.",
+    "audience": "both",
+    "student_angle": "A compact Rust OS to study kernel and desktop basics.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "shengshu-ai/Vidu-S3": {
+    "summary": "The open-source repository for Vidu S3, covering real-time interaction, editing and code-driven gaming.",
+    "problem": "Gives developers access to Vidu S3's interaction, editing and code-driven gaming features.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ml-research",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "Continuum-AI-Corp/Orca-AI-Incident-Archive": {
+    "summary": "An open database of 460 real-world AI agent security incidents, each with sources and an attack-chain diagram.",
+    "problem": "Helps security and governance teams study real AI agent failures and attacks.",
+    "audience": "both",
+    "student_angle": "Real case studies of AI agent security incidents.",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-08T13:06:50+00:00"
   }
 }
