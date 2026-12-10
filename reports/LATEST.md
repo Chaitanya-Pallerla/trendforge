@@ -144,6 +144,16 @@ Generative UI is the growth area: openui gained 1182 stars and vercel-labs/ui of
 - **Theme Pack Generator** _(beginner 🎓)_ — A tool that turns a DESIGN.md or a game aesthetic into theme tokens for agent-usable component libraries. Frontend developers would use it.
 - **Device Test Diff Viewer** _(intermediate 🎓)_ — A viewer that shows screenshots and findings from parallel emulator agents side by side. Mobile teams would use it.
 
+#### Local Inference
+
+Local AI is spreading to more uses: video generation in 8 GB of VRAM (FreeVideo +304), meeting notes (yogurt) and performance tuning (inference-optimisation-skill +378). r/LocalLLaMA users report CUDA out-of-memory errors when loading models on Windows.
+
+**Gaps:** Diagnosing out-of-memory errors on Windows; Knowing in advance what will run on your hardware; Sharing tuned configurations
+
+- **OOM Doctor** _(intermediate 🎓)_ — A tool that explains CUDA out-of-memory errors from llama.cpp and similar runtimes and suggests settings that fit. Built for Windows users running local models.
+- **Will It Run** _(beginner 🎓)_ — A tool that scans your hardware and predicts whether local models and apps like FreeVideo will fit. Built for newcomers.
+- **Tuned Config Registry** _(intermediate 🎓)_ — A shared registry of hardware-specific results from the inference-optimisation skill. Built for people who serve models locally.
+
 #### Infra, Self-hosting & Security
 
 Autonomous offensive agents (ARTEX +1439, Decepticon +713) are growing alongside detection rules for agent attacks. Major vulnerability threads on TeamViewer (560 points) and a Linux IPv6 flaw (304 points) keep security in focus. Self-hosted agent platforms such as nod, SoduWork and linger are also growing.
