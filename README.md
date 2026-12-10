@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-12-08
+## TrendForge daily report — 2026-12-10
 
-_770 repositories and 229 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
+_759 repositories and 225 discussions analyzed from api, hackernews, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **AI Agents** | 47.3k | +41% | [orca](https://github.com/stablyai/orca), [FreeHand](https://github.com/microsoft/FreeHand), [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
-| 2 | **AI Coding Tools** | 46.6k | +41% | [orca](https://github.com/stablyai/orca), [FreeHand](https://github.com/microsoft/FreeHand), [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
-| 3 | **LLM Apps & RAG** | 43.0k | +32% | [orca](https://github.com/stablyai/orca), [FreeHand](https://github.com/microsoft/FreeHand), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
-| 4 | **Developer Tools** | 35.0k | +58% | [orca](https://github.com/stablyai/orca), [FreeHand](https://github.com/microsoft/FreeHand), [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) |
-| 5 | **MCP Tooling** | 21.1k | +4% | [ARTEX](https://github.com/BaaRai/ARTEX), [autoclip](https://github.com/zhouxiaoka/autoclip), [rust-anything](https://github.com/erkamyaman/rust-anything) |
-| 6 | **Web & App Frameworks** | 15.3k | -21% | [ARTEX](https://github.com/BaaRai/ARTEX), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [rust-anything](https://github.com/erkamyaman/rust-anything) |
-| 7 | **Infra, Self-hosting & Security** | 13.2k | -33% | [ARTEX](https://github.com/BaaRai/ARTEX), [cleanyourtv](https://github.com/Gathin23/cleanyourtv), [infisical](https://github.com/Infisical/infisical) |
-| 8 | **Local Inference** | 9.0k | +29% | [magnitude](https://github.com/magnitudedev/magnitude), [basalt](https://github.com/jesdga95/basalt), [omlx](https://github.com/jundot/omlx) |
+| 1 | **AI Agents** | 51.6k | +65% | [orca](https://github.com/stablyai/orca), [FreeHand](https://github.com/microsoft/FreeHand), [sculta](https://github.com/wrong-nebula/sculta) |
+| 2 | **LLM Apps & RAG** | 45.1k | +37% | [orca](https://github.com/stablyai/orca), [FreeHand](https://github.com/microsoft/FreeHand), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
+| 3 | **AI Coding Tools** | 42.2k | +34% | [orca](https://github.com/stablyai/orca), [FreeHand](https://github.com/microsoft/FreeHand), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
+| 4 | **Developer Tools** | 31.4k | +49% | [orca](https://github.com/stablyai/orca), [FreeHand](https://github.com/microsoft/FreeHand), [sculta](https://github.com/wrong-nebula/sculta) |
+| 5 | **MCP Tooling** | 22.4k | +14% | [sculta](https://github.com/wrong-nebula/sculta), [ARTEX](https://github.com/BaaRai/ARTEX), [rust-anything](https://github.com/erkamyaman/rust-anything) |
+| 6 | **Web & App Frameworks** | 19.7k | +13% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [openui](https://github.com/thesysdev/openui) |
+| 7 | **Infra, Self-hosting & Security** | 14.7k | -17% | [ARTEX](https://github.com/BaaRai/ARTEX), [Decepticon](https://github.com/BitterSecurity/Decepticon), [cleanyourtv](https://github.com/Gathin23/cleanyourtv) |
+| 8 | **Local Inference** | 14.2k | +77% | [magnitude](https://github.com/magnitudedev/magnitude), [Strata](https://github.com/Niko1221/Strata), [basalt](https://github.com/jesdga95/basalt) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | 165.5k | +6.1k today | A tool for running a fleet of coding agents such as Claude Code and Codex on your own subscription. |
-| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 7.2k | +4.3k today | A minimal agent harness with one bash tool, a short prompt, and model-managed context. |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 137.2k | +1.8k today | A collection of DESIGN.md files based on popular brand design systems. |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 34.6k | +1.4k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 40.7k | +1.3k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 14.0k | +1.2k today | Turns an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with 124 widgets. |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 95.9k | +829 today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 80.7k | +902 today | An agent skill that helps AI coding tools make clean diagrams as self-contained HTML and SVG, with 52 diagram types. |
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 12.5k | +1.4k today | An open-source inference engine that splits models across GPU, RAM and SSD. |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 82.2k | +936 today | An agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web. |
+| [stablyai/orca](https://github.com/stablyai/orca) | 171.6k | +3.0k today | A tool for running a fleet of coding agents such as Claude Code and Codex on your own subscription. |
+| [larpcity/larp](https://github.com/larpcity/larp) | 15.1k | +4.4k today | A GPL source release of a compatibility layer that maps Xbox Series D3D12 to Windows. |
+| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 9.6k | +2.3k today | A minimal agent harness with one bash tool, a short prompt, and model-managed context. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 43.2k | +2.6k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 16.7k | +3.2k today | A small pure-Rust headless 3D B-rep modeling engine with a CLI and MCP server, inspired by Blender. |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 36.1k | +1.5k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 138.5k | +1.3k today | A collection of DESIGN.md files based on popular brand design systems. |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 5.6k | +2.3k today | An agent-native platform that turns any learning topic into an interactive game with AI. |
+| [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 6.8k | +1.3k today | A tool for running macOS applications on a Windows desktop. |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 15.8k | +1.8k today | An open-source inference engine that splits models across GPU, RAM and SSD. |
 
 ### 🎓 For students
 
@@ -144,23 +144,23 @@ _770 repositories and 229 discussions analyzed from api, hackernews, reddit, sea
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 137.2k | +1.8k today | A collection of DESIGN.md files based on popular brand design systems. |
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 87.3k | +623 today | An open-source AI job search agent that runs locally in AI CLIs. |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 89.4k | +548 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403.5k | +159 today | A large curated list of free programming books and learning resources in many languages. |
-| [amitshekhariitbhu/forward-deployed-engineer-roadmap](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) | 1.3k | +114 today | Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with a blog for every topic. |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 10.2k | +214 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
-| [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | 3.2k | +340 today | A self-hosted, open-source project management and issue tracker, similar to Linear and Plane, where teams and AI agents work together. |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291.2k | +102 today | Curated list of project-based tutorials |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 138.5k | +1.3k today | A collection of DESIGN.md files based on popular brand design systems. |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 87.8k | +447 today | An open-source AI job search agent that runs locally in AI CLIs. |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 89.6k | +257 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 10.8k | +521 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
+| [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 681 | +64 today | How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释 |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403.6k | +109 today | A large curated list of free programming books and learning resources in many languages. |
+| [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | 3.3k | +56 today | A self-hosted, open-source project management and issue tracker, similar to Linear and Plane, where teams and AI agents work together. |
+| [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | 46.4k | +223 today | Open source, composable payments platform \| PCI compliant \| SaaS and Self-host options \| Enables connectivity to multiple payment, pay… |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv/contribute) — 63.8k★ · Python
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 138.2k★ · C++
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 111.5k★ · TypeScript
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 89.1k★ · Rust
-- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 98.5k★ · Python
-- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 95.1k★ · TypeScript
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 138.6k★ · C++
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 111.8k★ · TypeScript
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 89.4k★ · Rust
+- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 98.6k★ · Python
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 95.3k★ · TypeScript
+- [elastic/elasticsearch](https://github.com/elastic/elasticsearch/contribute) — 79.3k★ · Java
 
 ### 💡 Build opportunities
 
@@ -174,16 +174,6 @@ Orca, which runs a fleet of coding agents, gained 6058 stars, and Microsoft's mi
 - **Fleet Flight Recorder** _(advanced)_ — A local timeline viewer that records each agent's commands, file changes and token use in orca-style fleets, with a kill switch for each agent. Teams running parallel coding agents would use it.
 - **Harness Benchmark Kit** _(intermediate 🎓)_ — A repeatable set of small tasks that compares minimal harnesses like FreeHand against heavier ones on success rate and cost. Researchers and tool builders would use it.
 
-#### AI Coding Tools
-
-Coding agents are spreading beyond code into diagrams, film, game characters and Blender shorts. Diagram-design (+902), lemo-opuscar (+805) and Reddit posts with 339 and 40 points show this. Fleet tools (orca) and mobile clients (dsh-Go, +1296) show developers want to run agents everywhere.
-
-**Gaps:** Phone-based review and approval of agent output is limited; No visual regression check for agent-generated designs against a DESIGN.md; Agent-made media assets are hard to review and iterate on; Cost comparison across models is missing from switchers
-
-- **DESIGN.md Linter** _(intermediate 🎓)_ — A tool that checks a generated UI's colors, type and spacing against a project's DESIGN.md and reports where they differ. Frontend developers using coding agents would use it.
-- **Agent Approvals on Mobile** _(intermediate 🎓)_ — A small PWA that shows pending diffs from local coding agents and lets you approve or reject them from your phone. Developers away from their desk would use it.
-- **Asset Review Board** _(beginner 🎓)_ — A gallery that collects the diagrams, clips and sprites agents produce, with versions and comments you can feed back to the agent. Creators using Claude Code for media would use it.
-
 #### LLM Apps & RAG
 
 Discussion centers on UX and trust. 'LLM UI smells' got 1119 HN points, and a thread about Claude spending user tokens on bug reports got 592. A 329-point r/LocalLLaMA post shows that AI routers can leak private data.
@@ -193,6 +183,16 @@ Discussion centers on UX and trust. 'LLM UI smells' got 1119 HN points, and a th
 - **LLM UI Smell Checker** _(beginner 🎓)_ — A browser extension or lint rule set that flags common LLM UI anti-patterns in chat apps. Product developers would use it.
 - **Token Ledger** _(intermediate 🎓)_ — A local proxy that labels every token spend by purpose and shows it on a dashboard. Heavy Claude and agent users would use it.
 - **Router Canary** _(advanced)_ — A tool that sends unique trackable secrets through AI routers and watches for leaks. Privacy-minded teams would use it.
+
+#### AI Coding Tools
+
+Coding agents are spreading beyond code into diagrams, film, game characters and Blender shorts. Diagram-design (+902), lemo-opuscar (+805) and Reddit posts with 339 and 40 points show this. Fleet tools (orca) and mobile clients (dsh-Go, +1296) show developers want to run agents everywhere.
+
+**Gaps:** Phone-based review and approval of agent output is limited; No visual regression check for agent-generated designs against a DESIGN.md; Agent-made media assets are hard to review and iterate on; Cost comparison across models is missing from switchers
+
+- **DESIGN.md Linter** _(intermediate 🎓)_ — A tool that checks a generated UI's colors, type and spacing against a project's DESIGN.md and reports where they differ. Frontend developers using coding agents would use it.
+- **Agent Approvals on Mobile** _(intermediate 🎓)_ — A small PWA that shows pending diffs from local coding agents and lets you approve or reject them from your phone. Developers away from their desk would use it.
+- **Asset Review Board** _(beginner 🎓)_ — A gallery that collects the diagrams, clips and sprites agents produce, with versions and comments you can feed back to the agent. Creators using Claude Code for media would use it.
 
 #### Developer Tools
 
