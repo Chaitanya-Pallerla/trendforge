@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-12-10
+## TrendForge daily report — 2026-12-11
 
-_759 repositories and 225 discussions analyzed from api, hackernews, search, trending-daily, trending-weekly._
+_770 repositories and 238 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **AI Agents** | 51.6k | +65% | [orca](https://github.com/stablyai/orca), [FreeHand](https://github.com/microsoft/FreeHand), [sculta](https://github.com/wrong-nebula/sculta) |
-| 2 | **LLM Apps & RAG** | 45.1k | +37% | [orca](https://github.com/stablyai/orca), [FreeHand](https://github.com/microsoft/FreeHand), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
-| 3 | **AI Coding Tools** | 42.2k | +34% | [orca](https://github.com/stablyai/orca), [FreeHand](https://github.com/microsoft/FreeHand), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
-| 4 | **Developer Tools** | 31.4k | +49% | [orca](https://github.com/stablyai/orca), [FreeHand](https://github.com/microsoft/FreeHand), [sculta](https://github.com/wrong-nebula/sculta) |
-| 5 | **MCP Tooling** | 22.4k | +14% | [sculta](https://github.com/wrong-nebula/sculta), [ARTEX](https://github.com/BaaRai/ARTEX), [rust-anything](https://github.com/erkamyaman/rust-anything) |
-| 6 | **Web & App Frameworks** | 19.7k | +13% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [openui](https://github.com/thesysdev/openui) |
-| 7 | **Infra, Self-hosting & Security** | 14.7k | -17% | [ARTEX](https://github.com/BaaRai/ARTEX), [Decepticon](https://github.com/BitterSecurity/Decepticon), [cleanyourtv](https://github.com/Gathin23/cleanyourtv) |
-| 8 | **Local Inference** | 14.2k | +77% | [magnitude](https://github.com/magnitudedev/magnitude), [Strata](https://github.com/Niko1221/Strata), [basalt](https://github.com/jesdga95/basalt) |
+| 1 | **AI Agents** | 41.5k | +7% | [orca](https://github.com/stablyai/orca), [ARTEX](https://github.com/BaaRai/ARTEX), [FreeHand](https://github.com/microsoft/FreeHand) |
+| 2 | **LLM Apps & RAG** | 40.2k | +19% | [orca](https://github.com/stablyai/orca), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [FreeHand](https://github.com/microsoft/FreeHand) |
+| 3 | **AI Coding Tools** | 35.2k | -3% | [orca](https://github.com/stablyai/orca), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [FreeHand](https://github.com/microsoft/FreeHand) |
+| 4 | **Developer Tools** | 27.3k | -8% | [orca](https://github.com/stablyai/orca), [FreeHand](https://github.com/microsoft/FreeHand), [sculta](https://github.com/wrong-nebula/sculta) |
+| 5 | **Web & App Frameworks** | 18.7k | +22% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [openui](https://github.com/thesysdev/openui) |
+| 6 | **Local Inference** | 16.5k | +158% | [Strata](https://github.com/Niko1221/Strata), [magnitude](https://github.com/magnitudedev/magnitude), [LangBot](https://github.com/langbot-app/LangBot) |
+| 7 | **Infra, Self-hosting & Security** | 16.1k | -2% | [ARTEX](https://github.com/BaaRai/ARTEX), [langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio), [Decepticon](https://github.com/BitterSecurity/Decepticon) |
+| 8 | **MCP Tooling** | 16.0k | -35% | [ARTEX](https://github.com/BaaRai/ARTEX), [sculta](https://github.com/wrong-nebula/sculta), [rust-anything](https://github.com/erkamyaman/rust-anything) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | 171.6k | +3.0k today | A tool for running a fleet of coding agents such as Claude Code and Codex on your own subscription. |
-| [larpcity/larp](https://github.com/larpcity/larp) | 15.1k | +4.4k today | A GPL source release of a compatibility layer that maps Xbox Series D3D12 to Windows. |
-| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 9.6k | +2.3k today | A minimal agent harness with one bash tool, a short prompt, and model-managed context. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 43.2k | +2.6k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 16.7k | +3.2k today | A small pure-Rust headless 3D B-rep modeling engine with a CLI and MCP server, inspired by Blender. |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 36.1k | +1.5k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 138.5k | +1.3k today | A collection of DESIGN.md files based on popular brand design systems. |
-| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 5.6k | +2.3k today | An agent-native platform that turns any learning topic into an interactive game with AI. |
-| [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | 6.8k | +1.3k today | A tool for running macOS applications on a Windows desktop. |
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 15.8k | +1.8k today | An open-source inference engine that splits models across GPU, RAM and SSD. |
+| [stablyai/orca](https://github.com/stablyai/orca) | 174.9k | +3.3k today | A tool for running a fleet of coding agents such as Claude Code and Codex on your own subscription. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 45.8k | +2.6k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | 6.8k | +3.2k today | Open an app. You're in iOS. |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 60.3k | +836 today | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvi… |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 37.5k | +1.4k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 17.2k | +1.5k today | An open-source inference engine that splits models across GPU, RAM and SSD. |
+| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 10.2k | +633 today | A minimal agent harness with one bash tool, a short prompt, and model-managed context. |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 18.0k | +1.3k today | A small pure-Rust headless 3D B-rep modeling engine with a CLI and MCP server, inspired by Blender. |
+| [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | 3.2k | +1.2k today | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions inclu… |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 139.0k | +479 today | A collection of DESIGN.md files based on popular brand design systems. |
 
 ### 🎓 For students
 
@@ -144,23 +144,23 @@ _759 repositories and 225 discussions analyzed from api, hackernews, search, tre
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 138.5k | +1.3k today | A collection of DESIGN.md files based on popular brand design systems. |
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 87.8k | +447 today | An open-source AI job search agent that runs locally in AI CLIs. |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 89.6k | +257 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 10.8k | +521 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
-| [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 681 | +64 today | How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释 |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403.6k | +109 today | A large curated list of free programming books and learning resources in many languages. |
-| [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | 3.3k | +56 today | A self-hosted, open-source project management and issue tracker, similar to Linear and Plane, where teams and AI agents work together. |
-| [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | 46.4k | +223 today | Open source, composable payments platform \| PCI compliant \| SaaS and Self-host options \| Enables connectivity to multiple payment, pay… |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 139.0k | +479 today | A collection of DESIGN.md files based on popular brand design systems. |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 87.9k | +151 today | An open-source AI job search agent that runs locally in AI CLIs. |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 89.7k | +99 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 10.8k | +64 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
+| [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | 3.3k | +19 today | A self-hosted, open-source project management and issue tracker, similar to Linear and Plane, where teams and AI agents work together. |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403.6k | +48 today | A large curated list of free programming books and learning resources in many languages. |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373.7k | +48 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291.4k | +35 today | Curated list of project-based tutorials |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 138.6k★ · C++
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 111.8k★ · TypeScript
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 89.4k★ · Rust
-- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 98.6k★ · Python
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 138.8k★ · C++
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 111.9k★ · TypeScript
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 89.5k★ · Rust
+- [elastic/elasticsearch](https://github.com/elastic/elasticsearch/contribute) — 79.5k★ · Java
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 95.3k★ · TypeScript
-- [elastic/elasticsearch](https://github.com/elastic/elasticsearch/contribute) — 79.3k★ · Java
+- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 98.7k★ · Python
 
 ### 💡 Build opportunities
 
