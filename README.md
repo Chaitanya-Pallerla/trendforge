@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-12-12
+## TrendForge daily report — 2026-12-13
 
-_765 repositories and 235 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
+_767 repositories and 97 discussions analyzed from api, hackernews, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **AI Agents** | 39.9k | +11% | [orca](https://github.com/stablyai/orca), [ARTEX](https://github.com/BaaRai/ARTEX), [FreeHand](https://github.com/microsoft/FreeHand) |
-| 2 | **LLM Apps & RAG** | 39.3k | +29% | [orca](https://github.com/stablyai/orca), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) |
-| 3 | **AI Coding Tools** | 34.6k | +4% | [orca](https://github.com/stablyai/orca), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [FreeHand](https://github.com/microsoft/FreeHand) |
-| 4 | **Developer Tools** | 28.6k | +12% | [orca](https://github.com/stablyai/orca), [all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai), [FreeHand](https://github.com/microsoft/FreeHand) |
-| 5 | **Infra, Self-hosting & Security** | 19.8k | +57% | [ARTEX](https://github.com/BaaRai/ARTEX), [all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai), [locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) |
-| 6 | **Web & App Frameworks** | 17.3k | +13% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [openui](https://github.com/thesysdev/openui) |
-| 7 | **Local Inference** | 17.1k | +123% | [Strata](https://github.com/Niko1221/Strata), [magnitude](https://github.com/magnitudedev/magnitude), [all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) |
-| 8 | **MCP Tooling** | 16.0k | -23% | [ARTEX](https://github.com/BaaRai/ARTEX), [sculta](https://github.com/wrong-nebula/sculta), [context-mode](https://github.com/mksglu/context-mode) |
+| 1 | **AI Agents** | 37.7k | -2% | [orca](https://github.com/stablyai/orca), [sculta](https://github.com/wrong-nebula/sculta), [ARTEX](https://github.com/BaaRai/ARTEX) |
+| 2 | **LLM Apps & RAG** | 34.9k | +4% | [orca](https://github.com/stablyai/orca), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [FreeHand](https://github.com/microsoft/FreeHand) |
+| 3 | **AI Coding Tools** | 31.0k | -10% | [orca](https://github.com/stablyai/orca), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [FreeHand](https://github.com/microsoft/FreeHand) |
+| 4 | **Developer Tools** | 24.5k | -8% | [orca](https://github.com/stablyai/orca), [sculta](https://github.com/wrong-nebula/sculta), [FreeHand](https://github.com/microsoft/FreeHand) |
+| 5 | **MCP Tooling** | 16.6k | -27% | [sculta](https://github.com/wrong-nebula/sculta), [ARTEX](https://github.com/BaaRai/ARTEX), [context-mode](https://github.com/mksglu/context-mode) |
+| 6 | **Infra, Self-hosting & Security** | 15.9k | +23% | [ARTEX](https://github.com/BaaRai/ARTEX), [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park), [all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) |
+| 7 | **Web & App Frameworks** | 15.5k | +2% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [openui](https://github.com/thesysdev/openui) |
+| 8 | **Local Inference** | 15.4k | +86% | [Strata](https://github.com/Niko1221/Strata), [magnitude](https://github.com/magnitudedev/magnitude), [LangBot](https://github.com/langbot-app/LangBot) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | 176.9k | +2.1k today | A tool for running a fleet of coding agents such as Claude Code and Codex on your own subscription. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 48.5k | +2.7k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 61.1k | +815 today | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvi… |
-| [tiann/iDroid](https://github.com/tiann/iDroid) | 9.3k | +2.5k today | Open an app. You're in iOS. |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 38.6k | +1.5k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 18.0k | +1.4k today | An open-source inference engine that splits models across GPU, RAM and SSD. |
-| [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 5.5k | +2.1k today | Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in O… |
-| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 10.7k | +528 today | A minimal agent harness with one bash tool, a short prompt, and model-managed context. |
-| [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | 4.5k | +2.1k today | VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9 |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 139.4k | +446 today | A collection of DESIGN.md files based on popular brand design systems. |
+| [stablyai/orca](https://github.com/stablyai/orca) | 178.3k | +1.3k today | A tool for running a fleet of coding agents such as Claude Code and Codex on your own subscription. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 50.2k | +1.7k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 61.8k | +732 today | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvi… |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 21.0k | +2.1k today | A small pure-Rust headless 3D B-rep modeling engine with a CLI and MCP server, inspired by Blender. |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 39.5k | +1.1k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 18.6k | +837 today | An open-source inference engine that splits models across GPU, RAM and SSD. |
+| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 11.1k | +321 today | A minimal agent harness with one bash tool, a short prompt, and model-managed context. |
+| [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | 6.4k | +1.9k today | VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9 |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | 10.5k | +1.3k today | Open an app. You're in iOS. |
+| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 24.1k | +927 today | A platform for building agentic chat bots across Discord, Slack, Telegram, WeChat, QQ and more, with knowledge bases and plugins. |
 
 ### 🎓 For students
 
@@ -144,35 +144,25 @@ _765 repositories and 235 discussions analyzed from api, hackernews, reddit, sea
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 139.4k | +446 today | A collection of DESIGN.md files based on popular brand design systems. |
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 88.1k | +146 today | An open-source AI job search agent that runs locally in AI CLIs. |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 89.8k | +53 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 10.9k | +49 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
-| [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | 3.3k | +15 today | A self-hosted, open-source project management and issue tracker, similar to Linear and Plane, where teams and AI agents work together. |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403.7k | +55 today | A large curated list of free programming books and learning resources in many languages. |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373.7k | +58 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [DozenTwelve/Papermorph](https://github.com/DozenTwelve/Papermorph) | 3.1k | +136 today | An AI skill that turns books into animated, narrated, interactive web experiences |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 139.8k | +382 today | A collection of DESIGN.md files based on popular brand design systems. |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 88.2k | +106 today | An open-source AI job search agent that runs locally in AI CLIs. |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 89.8k | +32 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 10.9k | +21 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
+| [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | 3.4k | +13 today | A self-hosted, open-source project management and issue tracker, similar to Linear and Plane, where teams and AI agents work together. |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403.7k | +38 today | A large curated list of free programming books and learning resources in many languages. |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373.8k | +33 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291.5k | +36 today | Curated list of project-based tutorials |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 138.9k★ · C++
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 112.0k★ · TypeScript
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 89.6k★ · Rust
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 139.0k★ · C++
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 112.1k★ · TypeScript
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 89.7k★ · Rust
 - [elastic/elasticsearch](https://github.com/elastic/elasticsearch/contribute) — 79.5k★ · Java
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 95.4k★ · TypeScript
-- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 98.7k★ · Python
+- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 98.8k★ · Python
 
 ### 💡 Build opportunities
-
-#### LLM Apps & RAG
-
-Discussion centers on UX and trust. 'LLM UI smells' got 1119 HN points, and a thread about Claude spending user tokens on bug reports got 592. A 329-point r/LocalLLaMA post shows that AI routers can leak private data.
-
-**Gaps:** No checklist tool for LLM UI anti-patterns; Users can't see where their tokens go; Routers give no proof that data stays private; Free-model plugins have no verification
-
-- **LLM UI Smell Checker** _(beginner 🎓)_ — A browser extension or lint rule set that flags common LLM UI anti-patterns in chat apps. Product developers would use it.
-- **Token Ledger** _(intermediate 🎓)_ — A local proxy that labels every token spend by purpose and shows it on a dashboard. Heavy Claude and agent users would use it.
-- **Router Canary** _(advanced)_ — A tool that sends unique trackable secrets through AI routers and watches for leaks. Privacy-minded teams would use it.
 
 #### AI Agents
 
@@ -183,6 +173,16 @@ Orca, which runs a fleet of coding agents, gained 6058 stars, and Microsoft's mi
 - **Skill Auditor** _(intermediate 🎓)_ — A CLI that statically scans agent skills for risky shell commands, network calls and prompt injection before you install them. Developers who install community skills would use it.
 - **Fleet Flight Recorder** _(advanced)_ — A local timeline viewer that records each agent's commands, file changes and token use in orca-style fleets, with a kill switch for each agent. Teams running parallel coding agents would use it.
 - **Harness Benchmark Kit** _(intermediate 🎓)_ — A repeatable set of small tasks that compares minimal harnesses like FreeHand against heavier ones on success rate and cost. Researchers and tool builders would use it.
+
+#### LLM Apps & RAG
+
+Discussion centers on UX and trust. 'LLM UI smells' got 1119 HN points, and a thread about Claude spending user tokens on bug reports got 592. A 329-point r/LocalLLaMA post shows that AI routers can leak private data.
+
+**Gaps:** No checklist tool for LLM UI anti-patterns; Users can't see where their tokens go; Routers give no proof that data stays private; Free-model plugins have no verification
+
+- **LLM UI Smell Checker** _(beginner 🎓)_ — A browser extension or lint rule set that flags common LLM UI anti-patterns in chat apps. Product developers would use it.
+- **Token Ledger** _(intermediate 🎓)_ — A local proxy that labels every token spend by purpose and shows it on a dashboard. Heavy Claude and agent users would use it.
+- **Router Canary** _(advanced)_ — A tool that sends unique trackable secrets through AI routers and watches for leaks. Privacy-minded teams would use it.
 
 #### AI Coding Tools
 
