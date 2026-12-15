@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-12-14
+## TrendForge daily report — 2026-12-15
 
-_767 repositories and 205 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
+_766 repositories and 223 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **AI Agents** | 49.1k | +28% | [orca](https://github.com/stablyai/orca), [sculta](https://github.com/wrong-nebula/sculta), [ARTEX](https://github.com/BaaRai/ARTEX) |
-| 2 | **LLM Apps & RAG** | 43.4k | +30% | [orca](https://github.com/stablyai/orca), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [FreeHand](https://github.com/microsoft/FreeHand) |
-| 3 | **AI Coding Tools** | 41.3k | +20% | [orca](https://github.com/stablyai/orca), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [FreeHand](https://github.com/microsoft/FreeHand) |
-| 4 | **Developer Tools** | 31.1k | +16% | [orca](https://github.com/stablyai/orca), [sculta](https://github.com/wrong-nebula/sculta), [FreeHand](https://github.com/microsoft/FreeHand) |
-| 5 | **MCP Tooling** | 25.0k | +10% | [sculta](https://github.com/wrong-nebula/sculta), [ARTEX](https://github.com/BaaRai/ARTEX), [hyperframes](https://github.com/heygen-com/hyperframes) |
-| 6 | **Infra, Self-hosting & Security** | 23.8k | +85% | [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park), [ARTEX](https://github.com/BaaRai/ARTEX), [tailremote](https://github.com/LewisOrton/tailremote) |
-| 7 | **Web & App Frameworks** | 18.8k | +24% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [openui](https://github.com/thesysdev/openui) |
-| 8 | **Local Inference** | 15.8k | +91% | [Strata](https://github.com/Niko1221/Strata), [magnitude](https://github.com/magnitudedev/magnitude), [LangBot](https://github.com/langbot-app/LangBot) |
+| 1 | **AI Agents** | 52.8k | +12% | [orca](https://github.com/stablyai/orca), [sculta](https://github.com/wrong-nebula/sculta), [ARTEX](https://github.com/BaaRai/ARTEX) |
+| 2 | **LLM Apps & RAG** | 44.4k | +3% | [orca](https://github.com/stablyai/orca), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [Decepticon](https://github.com/BitterSecurity/Decepticon) |
+| 3 | **AI Coding Tools** | 42.9k | -8% | [orca](https://github.com/stablyai/orca), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [hyperframes](https://github.com/heygen-com/hyperframes) |
+| 4 | **Developer Tools** | 33.3k | -5% | [orca](https://github.com/stablyai/orca), [sculta](https://github.com/wrong-nebula/sculta), [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) |
+| 5 | **MCP Tooling** | 28.3k | +34% | [sculta](https://github.com/wrong-nebula/sculta), [ARTEX](https://github.com/BaaRai/ARTEX), [hyperframes](https://github.com/heygen-com/hyperframes) |
+| 6 | **Infra, Self-hosting & Security** | 23.2k | +76% | [tailremote](https://github.com/LewisOrton/tailremote), [ARTEX](https://github.com/BaaRai/ARTEX), [Decepticon](https://github.com/BitterSecurity/Decepticon) |
+| 7 | **Web & App Frameworks** | 17.2k | +13% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [clipy](https://github.com/clipy-recorder/clipy) |
+| 8 | **Local Inference** | 15.0k | +66% | [Strata](https://github.com/Niko1221/Strata), [magnitude](https://github.com/magnitudedev/magnitude), [LangBot](https://github.com/langbot-app/LangBot) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [stablyai/orca](https://github.com/stablyai/orca) | 181.9k | +3.1k today | A tool for running a fleet of coding agents such as Claude Code and Codex on your own subscription. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 53.1k | +2.3k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 25.3k | +3.2k today | A small pure-Rust headless 3D B-rep modeling engine with a CLI and MCP server, inspired by Blender. |
-| [rokartur/rscode](https://github.com/rokartur/rscode) | 6.7k | +3.9k today | Visual Studio Code, rebuilt in Rust |
-| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 63.1k | +1.0k today | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvi… |
-| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 14.1k | +3.4k today | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and … |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 41.0k | +1.2k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
-| [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | 3.7k | +2.9k today | 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale. |
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 19.4k | +648 today | An open-source inference engine that splits models across GPU, RAM and SSD. |
-| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 11.6k | +435 today | A minimal agent harness with one bash tool, a short prompt, and model-managed context. |
+| [stablyai/orca](https://github.com/stablyai/orca) | 185.0k | +3.0k today | A tool for running a fleet of coding agents such as Claude Code and Codex on your own subscription. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 55.9k | +2.8k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 27.5k | +2.2k today | A small pure-Rust headless 3D B-rep modeling engine with a CLI and MCP server, inspired by Blender. |
+| [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | 6.2k | +2.6k today | A tiny native remote desktop host for macOS, Windows and Omarchy that runs over Tailscale or LAN. |
+| [rokartur/rscode](https://github.com/rokartur/rscode) | 10.1k | +3.4k today | VS Code 1.150.0 rebuilt as a native Rust app on GPUI, and it still runs the regular extensions. |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 42.3k | +1.3k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 105.9k | +3.2k today | An open-source AI video editor from HeyGen. You write HTML and it renders MP4, using Claude Code, Codex or a Studio app. |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 64.0k | +825 today | An inference engine with one-click install for running big AI models on consumer hardware. |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 20.1k | +786 today | An open-source inference engine that splits models across GPU, RAM and SSD. |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 14.8k | +1.7k today | An autonomous AI agent for red-team hacking. |
 
 ### 🎓 For students
 
@@ -144,65 +144,65 @@ _767 repositories and 205 discussions analyzed from api, hackernews, reddit, sea
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 88.4k | +183 today | An open-source AI job search agent that runs locally in AI CLIs. |
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 89.9k | +71 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 11.0k | +111 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403.8k | +48 today | A large curated list of free programming books and learning resources in many languages. |
-| [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | 3.4k | +12 today | A self-hosted, open-source project management and issue tracker, similar to Linear and Plane, where teams and AI agents work together. |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373.8k | +42 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291.5k | +48 today | Curated list of project-based tutorials |
-| [DozenTwelve/Papermorph](https://github.com/DozenTwelve/Papermorph) | 3.2k | +28 today | An AI skill that turns books into animated, narrated, interactive web experiences |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 88.7k | +297 today | An open-source AI job search agent that runs locally in AI CLIs. |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 11.1k | +73 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 90.0k | +69 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291.6k | +42 today | Curated list of project-based tutorials |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403.8k | +46 today | A large curated list of free programming books and learning resources in many languages. |
+| [DozenTwelve/Papermorph](https://github.com/DozenTwelve/Papermorph) | 3.2k | +24 today | An AI skill that turns books into animated, narrated, interactive web experiences |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373.9k | +43 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | 110.0k | +55 today | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 139.2k★ · C++
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 112.2k★ · TypeScript
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 89.8k★ · Rust
-- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 98.9k★ · Python
-- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 95.5k★ · TypeScript
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 139.3k★ · C++
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 89.9k★ · Rust
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 112.3k★ · TypeScript
 - [elastic/elasticsearch](https://github.com/elastic/elasticsearch/contribute) — 79.5k★ · Java
+- [langgenius/dify](https://github.com/langgenius/dify/contribute) — 163.1k★ · Python
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 95.6k★ · TypeScript
 
 ### 💡 Build opportunities
 
 #### AI Agents
 
-Orca, which runs a fleet of coding agents, gained 6058 stars, and Microsoft's minimal FreeHand harness gained 4296. Skills like icm-architect (+1704) and last30days-skill (+936) show that people are packaging agent behavior as reusable skills. A 154-point HN thread on sovereign agents shows people are also worried about losing control of them.
+Running coding agents at scale (orca +3039) and agents that do specialized work (hyperframes for video, sculta for 3D, Decepticon and ARTEX for offensive security) are pulling the most new stars. Agent memory (hindsight) and context management (context-mode) are also gaining. On Hacker News, Gemini Agent drew 572 points, and a live malicious campaign targeting AI agents drew 107.
 
-**Gaps:** No standard way to see what a fleet of agents is doing and when it should be stopped; Skills have no quality or safety vetting before people install them; Plugins that claim free model access have no trust signals; No way to share structured context between harnesses
+**Gaps:** Nothing in the data defends agents against attacks like the AI Hulud campaign; No shared way to measure whether agent memory actually helps across different frameworks; Fleet runners don't show cost and outcome together; Autonomous red-team agents lack audit trails and scope guardrails
 
-- **Skill Auditor** _(intermediate 🎓)_ — A CLI that statically scans agent skills for risky shell commands, network calls and prompt injection before you install them. Developers who install community skills would use it.
-- **Fleet Flight Recorder** _(advanced)_ — A local timeline viewer that records each agent's commands, file changes and token use in orca-style fleets, with a kill switch for each agent. Teams running parallel coding agents would use it.
-- **Harness Benchmark Kit** _(intermediate 🎓)_ — A repeatable set of small tasks that compares minimal harnesses like FreeHand against heavier ones on success rate and cost. Researchers and tool builders would use it.
+- **Agent Supply-Chain Scanner** _(intermediate 🎓)_ — A CLI that checks installed agent skills, plugins and MCP servers for malicious instructions or suspicious network calls. It is for developers running Claude Code, Codex or fleets of agents.
+- **Memory Bench Harness** _(intermediate 🎓)_ — A small test suite that plugs in different memory backends and scores how well an agent recalls past tasks. It is for teams deciding whether to adopt a memory layer like hindsight.
+- **Red-Team Scope Guard** _(advanced)_ — A proxy that sits in front of pentest agents, enforces the allowed targets and records every action for reporting. It is for security teams trying tools like Decepticon or ARTEX.
 
 #### LLM Apps & RAG
 
-Discussion centers on UX and trust. 'LLM UI smells' got 1119 HN points, and a thread about Claude spending user tokens on bug reports got 592. A 329-point r/LocalLLaMA post shows that AI routers can leak private data.
+Agent skills and harnesses lead this category: ponytail gained 6790 stars and orca 3039, and a mobile client for DeepSeek Harness (dsh-Go) gained 2787. On r/ClaudeAI, posts about giving Claude access to personal tools reached 2066 and 732 points. An LLM Memory Calculator reached 132 points on Hacker News.
 
-**Gaps:** No checklist tool for LLM UI anti-patterns; Users can't see where their tokens go; Routers give no proof that data stays private; Free-model plugins have no verification
+**Gaps:** Unclear safety for personal-data integrations like calendar access; No way to verify whether 'free model' plugins are legitimate or safe; Hard to know what a long agent session actually costs in tokens; Knowledge-base quality in chat bots is rarely checked
 
-- **LLM UI Smell Checker** _(beginner 🎓)_ — A browser extension or lint rule set that flags common LLM UI anti-patterns in chat apps. Product developers would use it.
-- **Token Ledger** _(intermediate 🎓)_ — A local proxy that labels every token spend by purpose and shows it on a dashboard. Heavy Claude and agent users would use it.
-- **Router Canary** _(advanced)_ — A tool that sends unique trackable secrets through AI routers and watches for leaks. Privacy-minded teams would use it.
+- **Personal Integration Permission Layer** _(intermediate 🎓)_ — A local broker that gives assistants limited, revocable access to calendar, email and files, with an action log. It is for people connecting Claude to their personal life.
+- **Plugin Trust Checker** _(intermediate 🎓)_ — A tool that inspects LLM plugins for where they send data and what credentials they handle before you install them. It is for users of dsh and similar plugin ecosystems.
+- **Session Cost Visualizer** _(beginner 🎓)_ — A tool that reads agent session logs and shows where tokens and money go, turn by turn. It is for heavy users of chat and coding agents.
 
 #### AI Coding Tools
 
-Coding agents are spreading beyond code into diagrams, film, game characters and Blender shorts. Diagram-design (+902), lemo-opuscar (+805) and Reddit posts with 339 and 40 points show this. Fleet tools (orca) and mobile clients (dsh-Go, +1296) show developers want to run agents everywhere.
+Skills that steer coding agents (ponytail +6790) and orchestrators (orca +3039) are leading. Token waste is a visible concern: one user's logs showed 97.6% of tokens went to re-reading the chat, which is the problem context-mode targets. Plugin ecosystems like cursor/plugins (+780) and self-improving agents like hermes-agent are also growing.
 
-**Gaps:** Phone-based review and approval of agent output is limited; No visual regression check for agent-generated designs against a DESIGN.md; Agent-made media assets are hard to review and iterate on; Cost comparison across models is missing from switchers
+**Gaps:** No standard way to measure how much a skill actually changes agent output; Skills and plugins don't carry over between Claude Code, Codex and Cursor; Hard to review changes produced by a fleet of agents; Self-improving agents give little visibility into which learned skills are reliable
 
-- **DESIGN.md Linter** _(intermediate 🎓)_ — A tool that checks a generated UI's colors, type and spacing against a project's DESIGN.md and reports where they differ. Frontend developers using coding agents would use it.
-- **Agent Approvals on Mobile** _(intermediate 🎓)_ — A small PWA that shows pending diffs from local coding agents and lets you approve or reject them from your phone. Developers away from their desk would use it.
-- **Asset Review Board** _(beginner 🎓)_ — A gallery that collects the diagrams, clips and sprites agents produce, with versions and comments you can feed back to the agent. Creators using Claude Code for media would use it.
+- **Skill A/B Tester** _(intermediate 🎓)_ — A tool that runs the same tasks with and without a skill and compares diff size, tests passed and tokens used. It is for skill authors and teams choosing skills.
+- **Cross-Agent Skill Converter** _(intermediate 🎓)_ — A converter that ports skills and plugins between Claude Code, Codex and the Cursor plugin spec. It is for developers who use several agents.
+- **Fleet Diff Reviewer** _(advanced)_ — A review interface that groups, ranks and summarizes pull requests from many parallel agents. It is for developers running orca-style fleets.
 
 #### Developer Tools
 
-Developer tooling is now built around agents. Agent skills like rust-anything (+569) and MCP plugins like agy-fast (+527) are gaining stars. Pure-Rust tools like photocraft and sculta show Rust's appeal for standalone apps.
+Agent skills and harnesses dominate the developer tools list. Privacy utilities like f-ck_data_brokers (+1601) and Rust tools (sculta, photocraft, rust-anything) are also gaining. A Hacker News post about Google's Antigravity CLI writing 287 GB of logs drew 532 points.
 
-**Gaps:** No shared measure of token savings across plugins; Migrations lack progress dashboards; Beginners lack agent-era git guidance; Headless creative engines lack previews
+**Gaps:** Nothing guards against runaway disk or resource use by agent CLIs; No way to confirm data-broker opt-outs actually worked; Incremental Rust migrations lack progress dashboards; Hard to find and compare which skills are worth using
 
-- **Token Savings Bench** _(intermediate 🎓)_ — A harness that measures turns, tokens and traffic with and without plugins like agy-fast. Developers choosing which plugins to install would use it.
-- **Migration Progress Board** _(intermediate 🎓)_ — A dashboard that tracks which modules have been ported and which behavior tests pass during rust-anything-style migrations. Teams porting to Rust would use it.
-- **Git for Agent Users** _(beginner 🎓)_ — An interactive tutorial that teaches git through reviewing and reverting changes made by an agent. Beginners would use it.
+- **Agent Resource Watchdog** _(beginner 🎓)_ — A lightweight daemon that caps the disk, CPU and network an agent CLI can use and kills it when it goes out of bounds. It is for developers running agents unattended.
+- **Opt-Out Verifier** _(intermediate 🎓)_ — A companion tool that rechecks data broker sites on a schedule and reports which deletions actually happened. It is for users of f-ck_data_brokers.
+- **Migration Parity Dashboard** _(intermediate 🎓)_ — A dashboard that tracks which modules have been ported in a rust-anything migration and whether their behavior matches the original. It is for teams migrating apps step by step.
 
 <!-- TRENDFORGE:END -->
 

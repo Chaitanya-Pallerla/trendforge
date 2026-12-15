@@ -1838,5 +1838,405 @@
     "student_angle": "Real case studies of AI agent security incidents.",
     "category": "infra-security",
     "analyzed_at": "2026-12-08T13:06:50+00:00"
+  },
+  "LewisOrton/tailremote": {
+    "summary": "A tiny native remote desktop host for macOS, Windows and Omarchy that runs over Tailscale or LAN.",
+    "problem": "Gives users low-latency remote desktop access without a heavy client.",
+    "audience": "developers",
+    "student_angle": "Shows how low-latency video streaming with HEVC works in C.",
+    "category": "devtools",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "rokartur/rscode": {
+    "summary": "VS Code 1.150.0 rebuilt as a native Rust app on GPUI, and it still runs the regular extensions.",
+    "problem": "Gives developers a native VS Code with the same extension API.",
+    "audience": "developers",
+    "student_angle": "A large example of porting an editor's architecture to Rust.",
+    "category": "devtools",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "heygen-com/hyperframes": {
+    "summary": "An open-source AI video editor from HeyGen. You write HTML and it renders MP4, using Claude Code, Codex or a Studio app.",
+    "problem": "Lets creators edit or generate videos with coding agents.",
+    "audience": "both",
+    "student_angle": "Shows how HTML can serve as a format for rendering video.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "Niko1221/Strata": {
+    "summary": "An inference engine with one-click install for running big AI models on consumer hardware.",
+    "problem": "Lets users run large models on Intel, AMD, Nvidia or Apple hardware.",
+    "audience": "both",
+    "student_angle": "",
+    "category": "local-inference",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "twobirdsfly/Hentai-Park": {
+    "summary": "A cross-platform client that aggregates adult content.",
+    "problem": "Combines search, reading and downloads across adult content sources.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "hindsightai/hindsight": {
+    "summary": "A memory system for AI agents that learns over time, with a paper and benchmarks.",
+    "problem": "Gives agents long-term memory that persists across sessions.",
+    "audience": "developers",
+    "student_angle": "A research-backed look at how agent memory is designed.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "skuza-oss/vodka": {
+    "summary": "A D3D12 compatibility layer and launcher for running Xbox Series games on Windows.",
+    "problem": "Aims to run Xbox Series titles on Windows PCs.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "mksglu/context-mode": {
+    "summary": "A free, local plugin that keeps tool output out of a coding agent's context window, using a sandbox and SQLite FTS5 search.",
+    "problem": "Cuts the bytes in context by 99% for Claude Code, Codex and other agents.",
+    "audience": "developers",
+    "student_angle": "Shows practical context management for coding agents.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "tiann/iDroid": {
+    "summary": "Runs unmodified iOS natively on Android inside an ordinary app, with no root and no CPU emulation. It is a work in progress.",
+    "problem": "Lets Android users run iOS and its apps without flashing their phone.",
+    "audience": "developers",
+    "student_angle": "Shows kernel emulation by replacing XNU with a small stand-in kernel.",
+    "category": "other",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "tt-a1i/archify": {
+    "summary": "An agent skill that turns ideas, plans or codebases into interactive diagrams and one-page answers.",
+    "problem": "Helps developers understand architecture and review PRs visually.",
+    "audience": "both",
+    "student_angle": "Helps students see a codebase's structure as a diagram.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "DietrichGebert/ponytail": {
+    "summary": "An agent skill that pushes AI coding agents to write as little code as possible.",
+    "problem": "Cuts unnecessary code produced by coding agents.",
+    "audience": "developers",
+    "student_angle": "Teaches minimalist engineering habits.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "NousResearch/hermes-agent": {
+    "summary": "A self-improving AI agent from Nous Research that creates and refines skills from experience.",
+    "problem": "Gives users a persistent agent that learns across sessions and runs anywhere.",
+    "audience": "developers",
+    "student_angle": "Shows how an agent learning loop and memory are built.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "PurpleDoubleD/locally-uncensored": {
+    "summary": "A local desktop AI studio for chat, image and video generation, plus a coding agent, on Windows and Linux.",
+    "problem": "Lets users run local AI tools without Docker, a terminal or the cloud.",
+    "audience": "both",
+    "student_angle": "",
+    "category": "local-inference",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "koala73/worldmonitor": {
+    "summary": "A real-time global intelligence dashboard with a REST API and an MCP server.",
+    "problem": "Brings geopolitics, shipping, market and country risk data to users and agents.",
+    "audience": "developers",
+    "student_angle": "An example of a real-time data dashboard paired with an MCP server.",
+    "category": "mcp",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "51bodila/all-uncensored-ai": {
+    "summary": "A CLI that picks, installs and tunes an uncensored local model in Ollama for your device.",
+    "problem": "Automates offline, private LLM setup on computers and phones.",
+    "audience": "both",
+    "student_angle": "",
+    "category": "local-inference",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "openai/math": {
+    "summary": "Mathematical manuscripts and Lean proof artifacts produced by an internal OpenAI model.",
+    "problem": "Shares model-generated results on open research problems, at different stages of verification.",
+    "audience": "both",
+    "student_angle": "Shows Lean formalization of research mathematics.",
+    "category": "ml-research",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "walidboulanouar/freefall": {
+    "summary": "An open-source voice and screen agent for macOS that works with any model.",
+    "problem": "Lets users control their Mac by talking.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "browser-agents",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "clipy-recorder/clipy": {
+    "summary": "An AI-native screen recorder in Rust that gives agents the transcript, key moments and screenshots.",
+    "problem": "Lets developers explain issues to coding agents by recording their screen.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "Alishahryar1/free-claude-code": {
+    "summary": "A tool for using Claude Code, Codex and other harnesses with free tokens.",
+    "problem": "Offers free model access for coding agent harnesses.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "danieldaeschle/rusty-teams": {
+    "summary": "An unofficial native Microsoft Teams chat client written in Rust with GPUI.",
+    "problem": "Offers a fast alternative to the official Teams client.",
+    "audience": "developers",
+    "student_angle": "An example of a real desktop app built on GPUI.",
+    "category": "devtools",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "ACE-Music/ACE-Music-V1-Flash": {
+    "summary": "A local text-to-song model that combines a looped 2B language model, a DiT and an audio decoder.",
+    "problem": "Generates whole songs on your own computer, faster than they play.",
+    "audience": "both",
+    "student_angle": "Shows a looped-transformer and DiT architecture for music.",
+    "category": "local-inference",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "baidu/Unlimited-SVG": {
+    "summary": "A Baidu project for projecting visual content into SVG.",
+    "problem": "Turns images into SVG output.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ml-research",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "KeygraphHQ/shannon": {
+    "summary": "An AI pentester that analyzes source code and runs real exploits against web apps and APIs.",
+    "problem": "Proves vulnerabilities before they reach production.",
+    "audience": "developers",
+    "student_angle": "Teaches how application security attacks work.",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "petergpt/cpp-3d-styles": {
+    "summary": "A collection of 630 animation styles and 15 longer films written in C++.",
+    "problem": "Helps users find visual styles and reuse the code in new scenes.",
+    "audience": "both",
+    "student_angle": "Students can study C++ graphics code shot by shot.",
+    "category": "students",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "longbridge/gpui-kit": {
+    "summary": "A UI component library for building cross-platform desktop apps in Rust with GPUI.",
+    "problem": "Gives Rust developers ready-made desktop UI components.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "devtools",
+    "analyzed_at": "2026-12-15T13:25:21+00:00"
+  },
+  "anomalyco/blood": {
+    "summary": "A systems programming language with no unsafe code, typed effects, value semantics and a self-hosting compiler.",
+    "problem": "Gives systems programmers a memory-safe language without unsafe escape hatches.",
+    "audience": "both",
+    "student_angle": "Shows how algebraic effects, refinement types and a self-hosting compiler work.",
+    "category": "devtools",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "AlexsJones/llmfit": {
+    "summary": "A Rust CLI that checks which LLMs and providers will run on your hardware.",
+    "problem": "Lets people running models locally find which ones fit their machine with one command.",
+    "audience": "both",
+    "student_angle": "Teaches how hardware limits which models you can run locally.",
+    "category": "local-inference",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "google-research/harness2": {
+    "summary": "A framework for recursive agent harnessing that tunes prompts, tools, memory and orchestration while model weights stay fixed.",
+    "problem": "Helps researchers improve agent harnesses for tasks they did not see during design.",
+    "audience": "developers",
+    "student_angle": "Explains what an agent harness is and how it can be optimized.",
+    "category": "ml-research",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "openai/skills": {
+    "summary": "A deprecated catalog of Agent Skills for Codex, replaced by the OpenAI Plugins repository.",
+    "problem": "Gave Codex users example skill folders; new work should use OpenAI Plugins.",
+    "audience": "developers",
+    "student_angle": "Shows how agent skills are put together from instructions, scripts and resources.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "Misakago/langcore-live2d-studio": {
+    "summary": "An open-source WebGL2 Live2D animation and local face-capture workspace.",
+    "problem": "Lets creators animate a layered 2D avatar using their webcam.",
+    "audience": "both",
+    "student_angle": "Shows how face tracking can drive WebGL animation.",
+    "category": "web",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "NVlabs/nanolize": {
+    "summary": "A tool that uses coding agents to rewrite any repo into a smaller \"nano\" version.",
+    "problem": "Helps developers turn large codebases into small, readable versions.",
+    "audience": "both",
+    "student_angle": "Nano versions of big projects are easier to learn from.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "zhenbai123/GPT-code-video-skills": {
+    "summary": "A skill pack for making videos with code using LLMs, combining 662 open-source video skills and local scripts.",
+    "problem": "Helps creators get LLMs to generate videos with code and reverse-engineer video prompts.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "Lemxy/WinRust": {
+    "summary": "A Rust replacement for the Windows shell, with a taskbar, file manager, NTFS search, task manager and disk cleaner.",
+    "problem": "Gives Windows users a single-installer alternative to the built-in shell tools.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "51bodila/quant-trading-math": {
+    "summary": "Quant trading math across 10 levels, with 50 formulas, 148 tested Python functions and interview questions.",
+    "problem": "Helps learners and builders understand the math behind trading bots.",
+    "audience": "both",
+    "student_angle": "Covers quant formulas like Black-Scholes and includes interview prep.",
+    "category": "students",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "erkamyaman/sleepytoken": {
+    "summary": "A Rust CLI that spends leftover AI tokens overnight to turn ideas from your notes into projects.",
+    "problem": "Lets developers use unused coding-agent quota to build projects from their notes.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "openai/openai-cookbook": {
+    "summary": "Example code and guides for using the OpenAI API.",
+    "problem": "Shows developers how to do common tasks with the OpenAI API.",
+    "audience": "both",
+    "student_angle": "Hands-on notebooks for learning to build with LLM APIs.",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "RitOnchain/awesome-free-ai-apis": {
+    "summary": "A curated list of 89 verified free AI API providers and 458 free models.",
+    "problem": "Helps developers find free LLM APIs to build with.",
+    "audience": "both",
+    "student_angle": "Students can build AI projects without paying for APIs.",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "paperclipai/paperclip": {
+    "summary": "An open-source Node.js server and React UI for orchestrating teams of AI agents.",
+    "problem": "Lets teams assign goals to AI agents and manage them as they work toward business goals.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "RitOnchain/awesome-claude-trading": {
+    "summary": "A curated list of trading resources for Claude, including strategies, code, prompts and a learning map.",
+    "problem": "Helps traders use Claude for algorithmic trading.",
+    "audience": "both",
+    "student_angle": "Its learning map gives a structured path into algorithmic trading.",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "yzddmr6/onepluspad-2pro-macos": {
+    "summary": "A project to run macOS natively on the OnePlus Pad 2 Pro (Snapdragon 8 Elite).",
+    "problem": "Lets hardware hobbyists boot macOS on a Snapdragon tablet.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "xikhar/papercraft": {
+    "summary": "An agent skill for building games, interactive scenes, web pages and animations in a pop-up papercraft style.",
+    "problem": "Helps developers get coding agents to produce visuals in a consistent handcrafted style.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "mrnote-ai/MRNote": {
+    "summary": "An AI workspace that combines writing, drawing, planning and Word, Excel, PowerPoint and PDF editing, built on open-source editors.",
+    "problem": "Brings documents and planning into one collaborative app as an alternative to Notion, Miro and Office.",
+    "audience": "both",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "saadkamal/opensky": {
+    "summary": "An experimental open-source desktop agent that controls macOS, Windows and Linux by voice or text.",
+    "problem": "Lets users automate their desktop with natural-language commands.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "browser-agents",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "shiyu-coder/Kronos": {
+    "summary": "A foundation model for the language of financial markets.",
+    "problem": "Gives researchers a pretrained model for financial market data.",
+    "audience": "developers",
+    "student_angle": "Shows how foundation-model ideas are applied to financial data.",
+    "category": "ml-research",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "anomalyco/tear": {
+    "summary": "A TypeScript tool for deterministic simulation and model-based testing.",
+    "problem": "Helps developers check their code's correctness with reproducible simulations.",
+    "audience": "developers",
+    "student_angle": "Introduces deterministic simulation testing.",
+    "category": "devtools",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "huami1314/Facet": {
+    "summary": "An iOS tool for customizing Wallet card faces, the status bar and other system settings.",
+    "problem": "Lets iPhone users customize parts of iOS 16 to 27.3 RC.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "liebridunin1973/meshmuse": {
+    "summary": "An AI assistant and MCP bridge for Blender that builds objects, materials and lights from chat.",
+    "problem": "Lets 3D artists build Blender scenes by chatting with a local or cloud model, and lets outside AI clients connect.",
+    "audience": "both",
+    "student_angle": "",
+    "category": "mcp",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "EL4CTEO/rust-blender-mcp": {
+    "summary": "A Rust Blender MCP server with 21 typed tools, transactional changes and rendering.",
+    "problem": "Gives AI agents fast, safe Blender control, with every change undoable.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "mcp",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "MervinPraison/PraisonAI": {
+    "summary": "An open-source Python framework for AI agent teams that run in chat apps, on schedules or offline.",
+    "problem": "Helps developers deploy agent teams with spend caps on Telegram, Discord, Slack or WhatsApp.",
+    "audience": "both",
+    "student_angle": "An easy way into building multi-agent systems.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "openai/codex": {
+    "summary": "OpenAI's Codex CLI, a coding agent that runs locally in your terminal.",
+    "problem": "Gives developers an AI coding agent in the terminal, in IDEs and as a desktop app.",
+    "audience": "both",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-15T13:25:49+00:00"
   }
 }

@@ -1,217 +1,263 @@
 {
   "ai-agents": {
     "analysis": {
-      "why_trending": "Orca, which runs a fleet of coding agents, gained 6058 stars, and Microsoft's minimal FreeHand harness gained 4296. Skills like icm-architect (+1704) and last30days-skill (+936) show that people are packaging agent behavior as reusable skills. A 154-point HN thread on sovereign agents shows people are also worried about losing control of them.",
-      "what_exists": "There are fleet runners (orca), minimal harnesses (FreeHand), model switchers (magpie) and many single-purpose skills. Autonomous security agents like ARTEX are also gaining attention.",
+      "why_trending": "Running coding agents at scale (orca +3039) and agents that do specialized work (hyperframes for video, sculta for 3D, Decepticon and ARTEX for offensive security) are pulling the most new stars. Agent memory (hindsight) and context management (context-mode) are also gaining. On Hacker News, Gemini Agent drew 572 points, and a live malicious campaign targeting AI agents drew 107.",
+      "what_exists": "There are fleet runners, minimal harnesses like FreeHand, memory layers like hindsight, and domain agents for pentesting, video and 3D. Agent-to-agent communication is starting to appear with AgentJam, and companies like Nubank are offering MCP servers.",
       "gaps": [
-        "No standard way to see what a fleet of agents is doing and when it should be stopped",
-        "Skills have no quality or safety vetting before people install them",
-        "Plugins that claim free model access have no trust signals",
-        "No way to share structured context between harnesses"
+        "Nothing in the data defends agents against attacks like the AI Hulud campaign",
+        "No shared way to measure whether agent memory actually helps across different frameworks",
+        "Fleet runners don't show cost and outcome together",
+        "Autonomous red-team agents lack audit trails and scope guardrails"
       ],
       "ideas": [
         {
-          "title": "Skill Auditor",
-          "pitch": "A CLI that statically scans agent skills for risky shell commands, network calls and prompt injection before you install them. Developers who install community skills would use it.",
-          "why_now": "Skills such as icm-architect, 100x-engineer-skill and last30days are each gaining hundreds to over a thousand stars.",
+          "title": "Agent Supply-Chain Scanner",
+          "pitch": "A CLI that checks installed agent skills, plugins and MCP servers for malicious instructions or suspicious network calls. It is for developers running Claude Code, Codex or fleets of agents.",
+          "why_now": "A live campaign targeting AI agents reached 107 points on Hacker News while skills and plugins are spreading quickly.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Fleet Flight Recorder",
-          "pitch": "A local timeline viewer that records each agent's commands, file changes and token use in orca-style fleets, with a kill switch for each agent. Teams running parallel coding agents would use it.",
-          "why_now": "Orca gained 6058 stars, and the sovereign-agents loss-of-control thread drew 154 HN points.",
+          "title": "Memory Bench Harness",
+          "pitch": "A small test suite that plugs in different memory backends and scores how well an agent recalls past tasks. It is for teams deciding whether to adopt a memory layer like hindsight.",
+          "why_now": "hindsight added 619 stars and comes with benchmarks, but there's no neutral way to compare it against other options.",
+          "difficulty": "intermediate",
+          "good_for_students": true
+        },
+        {
+          "title": "Red-Team Scope Guard",
+          "pitch": "A proxy that sits in front of pentest agents, enforces the allowed targets and records every action for reporting. It is for security teams trying tools like Decepticon or ARTEX.",
+          "why_now": "Decepticon (+1689) and ARTEX (+1276) are growing fast as autonomous offensive agents.",
           "difficulty": "advanced",
           "good_for_students": false
-        },
-        {
-          "title": "Harness Benchmark Kit",
-          "pitch": "A repeatable set of small tasks that compares minimal harnesses like FreeHand against heavier ones on success rate and cost. Researchers and tool builders would use it.",
-          "why_now": "FreeHand's one-tool approach gained 4296 stars.",
-          "difficulty": "intermediate",
-          "good_for_students": true
         }
       ]
     },
     "repos": [
       "stablyai/orca",
-      "microsoft/FreeHand",
-      "VoltAgent/awesome-design-md",
+      "wrong-nebula/sculta",
       "BaaRai/ARTEX",
-      "Ebony-Vinyl/dsh-our-free-model",
-      "mvanhorn/last30days-skill",
-      "lemomo-ai/lemo-opuscar",
-      "yetone/magpie"
+      "heygen-com/hyperframes",
+      "BitterSecurity/Decepticon",
+      "hindsightai/hindsight",
+      "mksglu/context-mode",
+      "tt-a1i/archify"
     ],
-    "analyzed_at": "2026-12-08T13:07:48+00:00"
+    "analyzed_at": "2026-12-15T13:26:42+00:00"
   },
   "devtools": {
     "analysis": {
-      "why_trending": "Developer tooling is now built around agents. Agent skills like rust-anything (+569) and MCP plugins like agy-fast (+527) are gaining stars. Pure-Rust tools like photocraft and sculta show Rust's appeal for standalone apps.",
-      "what_exists": "There are agent fleet tools, incremental Rust migration skills, token-reduction plugins and remote desktop apps like crossdesk. Learners are still asking basic questions, such as whether to learn git.",
+      "why_trending": "Agent skills and harnesses dominate the developer tools list. Privacy utilities like f-ck_data_brokers (+1601) and Rust tools (sculta, photocraft, rust-anything) are also gaining. A Hacker News post about Google's Antigravity CLI writing 287 GB of logs drew 532 points.",
+      "what_exists": "There are skills for minimal code, diagrams and incremental Rust migration, along with CLIs for local models and data-broker opt-outs. Headless engines with CLI and MCP interfaces are spreading.",
       "gaps": [
-        "No shared measure of token savings across plugins",
-        "Migrations lack progress dashboards",
-        "Beginners lack agent-era git guidance",
-        "Headless creative engines lack previews"
+        "Nothing guards against runaway disk or resource use by agent CLIs",
+        "No way to confirm data-broker opt-outs actually worked",
+        "Incremental Rust migrations lack progress dashboards",
+        "Hard to find and compare which skills are worth using"
       ],
       "ideas": [
         {
-          "title": "Token Savings Bench",
-          "pitch": "A harness that measures turns, tokens and traffic with and without plugins like agy-fast. Developers choosing which plugins to install would use it.",
-          "why_now": "agy-fast (+527) reports fewer turns and tokens but has no neutral benchmark.",
-          "difficulty": "intermediate",
-          "good_for_students": true
-        },
-        {
-          "title": "Migration Progress Board",
-          "pitch": "A dashboard that tracks which modules have been ported and which behavior tests pass during rust-anything-style migrations. Teams porting to Rust would use it.",
-          "why_now": "rust-anything gained 569 stars.",
-          "difficulty": "intermediate",
-          "good_for_students": true
-        },
-        {
-          "title": "Git for Agent Users",
-          "pitch": "An interactive tutorial that teaches git through reviewing and reverting changes made by an agent. Beginners would use it.",
-          "why_now": "'Should I learn git?' got 68 points.",
+          "title": "Agent Resource Watchdog",
+          "pitch": "A lightweight daemon that caps the disk, CPU and network an agent CLI can use and kills it when it goes out of bounds. It is for developers running agents unattended.",
+          "why_now": "The 287 GB Antigravity log incident reached 532 points on Hacker News.",
           "difficulty": "beginner",
+          "good_for_students": true
+        },
+        {
+          "title": "Opt-Out Verifier",
+          "pitch": "A companion tool that rechecks data broker sites on a schedule and reports which deletions actually happened. It is for users of f-ck_data_brokers.",
+          "why_now": "f-ck_data_brokers gained 1601 stars, but sending a request doesn't prove the data was deleted.",
+          "difficulty": "intermediate",
+          "good_for_students": true
+        },
+        {
+          "title": "Migration Parity Dashboard",
+          "pitch": "A dashboard that tracks which modules have been ported in a rust-anything migration and whether their behavior matches the original. It is for teams migrating apps step by step.",
+          "why_now": "rust-anything (+194) checks behavior one step at a time but doesn't show overall progress.",
+          "difficulty": "intermediate",
           "good_for_students": true
         }
       ]
     },
     "repos": [
       "stablyai/orca",
+      "wrong-nebula/sculta",
+      "gary23w/f-ck_data_brokers",
+      "tt-a1i/archify",
       "microsoft/FreeHand",
+      "DietrichGebert/ponytail",
       "Ebony-Vinyl/dsh-our-free-model",
-      "mvanhorn/last30days-skill",
-      "erkamyaman/rust-anything",
-      "kunkundi/crossdesk",
-      "storytold/photocraft",
-      "google/elephant-goldfish-model"
+      "51bodila/all-uncensored-ai"
     ],
-    "analyzed_at": "2026-12-08T13:07:48+00:00"
+    "analyzed_at": "2026-12-15T13:26:42+00:00"
   },
   "web": {
     "analysis": {
-      "why_trending": "Generative UI is the growth area: openui gained 1182 stars and vercel-labs/ui offers UI behaviors that agents can use. Agent-driven mobile testing is also growing, and a 749-point HN post on a themed UI kit shows strong interest in distinctive UI styles.",
-      "what_exists": "There are streaming generative UI standards, agent-usable UI behavior libraries and parallel mobile test agents. There are also prompt-to-React video engines like raea.",
+      "why_trending": "This category is mostly agent tooling applied to app development. obra/superpowers is a skills methodology with 338184 stars, and mobile-agent-testers runs parallel Claude Code testers on simulators and emulators. Discussion of traditional frameworks is quiet; the two posts listed have 0 points.",
+      "what_exists": "There are agent skill frameworks, parallel mobile testing on free CI runners, Rust migration skills, and WebGL tools like a Live2D studio. Agent-team frameworks like PraisonAI also target app workflows.",
       "gaps": [
-        "Hard to check generated UI for accessibility",
-        "No easy way to theme generated components",
-        "Agent test results are hard to compare across devices",
-        "Frontend developers lack clear guidance on where to pivot"
+        "Agent-written UI lacks visual regression checks",
+        "Beginners lack clear guidance on payments between users",
+        "Results from parallel mobile tests are hard to combine and read",
+        "Agent workflows aren't tied to existing web framework conventions"
       ],
       "ideas": [
         {
-          "title": "GenUI A11y Checker",
-          "pitch": "A tool that streams openui output into an accessibility audit and suggests fixes. Teams shipping generative UI would use it.",
-          "why_now": "openui gained 1182 stars.",
+          "title": "Agent UI Diff Checker",
+          "pitch": "A CI tool that takes screenshots before and after an agent's change and flags unexpected visual differences. It is for web teams using coding agents.",
+          "why_now": "Agent methodologies like superpowers are being widely adopted for app development.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Theme Pack Generator",
-          "pitch": "A tool that turns a DESIGN.md or a game aesthetic into theme tokens for agent-usable component libraries. Frontend developers would use it.",
-          "why_now": "Materia-UI reached 749 HN points.",
+          "title": "Mobile Test Report Hub",
+          "pitch": "A dashboard that collects screenshots, logs and failures from parallel simulator agents into one report. It is for users of mobile-agent-testers.",
+          "why_now": "mobile-agent-testers runs 20 agents in parallel, which produces a lot of scattered output.",
           "difficulty": "beginner",
           "good_for_students": true
         },
         {
-          "title": "Device Test Diff Viewer",
-          "pitch": "A viewer that shows screenshots and findings from parallel emulator agents side by side. Mobile teams would use it.",
-          "why_now": "mobile-agent-testers gained 256 stars.",
-          "difficulty": "intermediate",
+          "title": "Marketplace Payments Starter",
+          "pitch": "A minimal template with a guide for sending payments from one user to another using an existing payment provider. It is for first-time web app builders.",
+          "why_now": "Beginners on r/webdev are asking how to handle payments between users.",
+          "difficulty": "beginner",
           "good_for_students": true
         }
       ]
     },
     "repos": [
-      "BaaRai/ARTEX",
       "ccch1mneyyy/dsh-Go",
+      "BaaRai/ARTEX",
+      "clipy-recorder/clipy",
       "erkamyaman/rust-anything",
-      "Minglink/dsh-jailbreak-workflow",
-      "thesysdev/openui",
-      "rustdesk/rustdesk",
+      "obra/superpowers",
+      "Misakago/langcore-live2d-studio",
       "pierridotite/mobile-agent-testers",
       "ai-job-search-dev/ai-job-search"
     ],
-    "analyzed_at": "2026-12-08T13:07:48+00:00"
+    "analyzed_at": "2026-12-15T13:26:42+00:00"
   },
   "infra-security": {
     "analysis": {
-      "why_trending": "Autonomous offensive agents (ARTEX +1439, Decepticon +713) are growing alongside detection rules for agent attacks. Major vulnerability threads on TeamViewer (560 points) and a Linux IPv6 flaw (304 points) keep security in focus. Self-hosted agent platforms such as nod, SoduWork and linger are also growing.",
-      "what_exists": "Infisical manages secrets, including for AI agents, and agentic-attack-detections provides rules. Self-hosted trackers and agent orchestrators are also available.",
+      "why_trending": "Remote access tools (tailremote +2579) and AI-driven offensive security (Decepticon, ARTEX, shannon) are growing fast. Local and uncensored AI stacks are also rising. A Hacker News post about getting hacked and taking local security more seriously drew 349 points.",
+      "what_exists": "Options include AI pentesters, Tailscale-based remote desktops, local AI studios, privacy opt-out scripts and Android TV debloaters. Self-hosters already use dashboards for Docker and Proxmox.",
       "gaps": [
-        "Self-hosted agents have no secrets scoping per agent",
-        "Agentic attack rules are hard to test against real traffic",
-        "No audit trail for actions taken by personal agents",
-        "Home users lack exposure checks for remote desktop tools"
+        "Little hardening guidance for local machines that run agents",
+        "Docker tools mark in-use volumes as safe to prune",
+        "Lightweight file-based wikis for homelabs are hard to find",
+        "AI pentest results are hard to triage"
       ],
       "ideas": [
         {
-          "title": "Agent Attack Replay Lab",
-          "pitch": "A sandbox that runs red-team agents against a test environment and checks whether detection rules fire. Blue teams would use it.",
-          "why_now": "Decepticon and ARTEX are growing alongside agentic-attack-detections (+265).",
-          "difficulty": "advanced",
-          "good_for_students": false
-        },
-        {
-          "title": "Per-Agent Secret Broker",
-          "pitch": "A tool that issues short-lived secrets with limited scope to each self-hosted agent and logs how they are used. Self-hosters would use it.",
-          "why_now": "Infisical (+458) now manages AI agents, and self-hosted agents like nod are growing.",
-          "difficulty": "intermediate",
-          "good_for_students": true
-        },
-        {
-          "title": "Remote Access Exposure Check",
-          "pitch": "A local scanner that finds remote desktop apps and reports their versions and exposed ports. Home and small IT users would use it.",
-          "why_now": "The TeamViewer vulnerability chain thread reached 560 HN points.",
+          "title": "Local Dev Security Audit",
+          "pitch": "A CLI that checks a developer machine for exposed tokens, risky agent permissions and open ports, then gives fixes. It is for developers running agents and self-hosted tools locally.",
+          "why_now": "The 'I got hacked' post reached 349 points on Hacker News.",
           "difficulty": "beginner",
           "good_for_students": true
+        },
+        {
+          "title": "Safe Docker Prune",
+          "pitch": "A tool that cross-checks compose files and stopped containers before suggesting which volumes to delete. It is for self-hosters.",
+          "why_now": "r/selfhosted users report Arcane showing in-use volumes as prunable.",
+          "difficulty": "beginner",
+          "good_for_students": true
+        },
+        {
+          "title": "Pentest Findings Triage",
+          "pitch": "A tool that merges output from shannon, Decepticon and similar tools, removes duplicates and ranks issues by how exploitable they are. It is for small security teams.",
+          "why_now": "Several AI pentesters are trending at once, including shannon (+608) and Decepticon (+1689).",
+          "difficulty": "intermediate",
+          "good_for_students": false
         }
       ]
     },
     "repos": [
+      "LewisOrton/tailremote",
       "BaaRai/ARTEX",
-      "Gathin23/cleanyourtv",
-      "Infisical/infisical",
-      "gary23w/f-ck_data_brokers",
       "BitterSecurity/Decepticon",
-      "n8n-io/nod",
-      "mdiri-ai/SoduWork",
-      "croffasia/itsaplan"
+      "twobirdsfly/Hentai-Park",
+      "gary23w/f-ck_data_brokers",
+      "PurpleDoubleD/locally-uncensored",
+      "51bodila/all-uncensored-ai",
+      "Gathin23/cleanyourtv"
     ],
-    "analyzed_at": "2026-12-08T13:07:48+00:00"
+    "analyzed_at": "2026-12-15T13:26:42+00:00"
   },
   "llm-apps": {
     "analysis": {
-      "why_trending": "Discussion centers on UX and trust. 'LLM UI smells' got 1119 HN points, and a thread about Claude spending user tokens on bug reports got 592. A 329-point r/LocalLLaMA post shows that AI routers can leak private data.",
-      "what_exists": "Harnesses, plugins and design-review tools like elephant-goldfish-model are trending. Very small inference experiments like llm.asm are also drawing interest.",
+      "why_trending": "Agent skills and harnesses lead this category: ponytail gained 6790 stars and orca 3039, and a mobile client for DeepSeek Harness (dsh-Go) gained 2787. On r/ClaudeAI, posts about giving Claude access to personal tools reached 2066 and 732 points. An LLM Memory Calculator reached 132 points on Hacker News.",
+      "what_exists": "Options include multi-platform chat-bot builders like LangBot, harness clients on phones, and skills that shape output, such as archify and ponytail. Some plugins, like dsh-our-free-model, claim free access to frontier models.",
       "gaps": [
-        "No checklist tool for LLM UI anti-patterns",
-        "Users can't see where their tokens go",
-        "Routers give no proof that data stays private",
-        "Free-model plugins have no verification"
+        "Unclear safety for personal-data integrations like calendar access",
+        "No way to verify whether 'free model' plugins are legitimate or safe",
+        "Hard to know what a long agent session actually costs in tokens",
+        "Knowledge-base quality in chat bots is rarely checked"
       ],
       "ideas": [
         {
-          "title": "LLM UI Smell Checker",
-          "pitch": "A browser extension or lint rule set that flags common LLM UI anti-patterns in chat apps. Product developers would use it.",
-          "why_now": "The UI smells post reached 1119 HN points.",
-          "difficulty": "beginner",
-          "good_for_students": true
-        },
-        {
-          "title": "Token Ledger",
-          "pitch": "A local proxy that labels every token spend by purpose and shows it on a dashboard. Heavy Claude and agent users would use it.",
-          "why_now": "The token-burning bug report thread drew 592 points.",
+          "title": "Personal Integration Permission Layer",
+          "pitch": "A local broker that gives assistants limited, revocable access to calendar, email and files, with an action log. It is for people connecting Claude to their personal life.",
+          "why_now": "The r/ClaudeAI post about giving Claude calendar access hit 2066 points.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Router Canary",
-          "pitch": "A tool that sends unique trackable secrets through AI routers and watches for leaks. Privacy-minded teams would use it.",
-          "why_now": "The AI routers privacy post scored 329 points on r/LocalLLaMA.",
+          "title": "Plugin Trust Checker",
+          "pitch": "A tool that inspects LLM plugins for where they send data and what credentials they handle before you install them. It is for users of dsh and similar plugin ecosystems.",
+          "why_now": "A plugin claiming free, unlimited frontier models with no API key has 98609 stars.",
+          "difficulty": "intermediate",
+          "good_for_students": true
+        },
+        {
+          "title": "Session Cost Visualizer",
+          "pitch": "A tool that reads agent session logs and shows where tokens and money go, turn by turn. It is for heavy users of chat and coding agents.",
+          "why_now": "The LLM Memory Calculator reached 132 points, and logs show most tokens go to re-reading the chat.",
+          "difficulty": "beginner",
+          "good_for_students": true
+        }
+      ]
+    },
+    "repos": [
+      "stablyai/orca",
+      "ccch1mneyyy/dsh-Go",
+      "BitterSecurity/Decepticon",
+      "mksglu/context-mode",
+      "tt-a1i/archify",
+      "microsoft/FreeHand",
+      "HKUDS/Game-Anything",
+      "DietrichGebert/ponytail"
+    ],
+    "analyzed_at": "2026-12-15T13:26:42+00:00"
+  },
+  "ai-coding": {
+    "analysis": {
+      "why_trending": "Skills that steer coding agents (ponytail +6790) and orchestrators (orca +3039) are leading. Token waste is a visible concern: one user's logs showed 97.6% of tokens went to re-reading the chat, which is the problem context-mode targets. Plugin ecosystems like cursor/plugins (+780) and self-improving agents like hermes-agent are also growing.",
+      "what_exists": "Coding agents can now be run in fleets, extended with skills and plugins, run through minimal harnesses, and controlled from a phone. Context-saving plugins and diagram skills like archify help agents and developers understand codebases.",
+      "gaps": [
+        "No standard way to measure how much a skill actually changes agent output",
+        "Skills and plugins don't carry over between Claude Code, Codex and Cursor",
+        "Hard to review changes produced by a fleet of agents",
+        "Self-improving agents give little visibility into which learned skills are reliable"
+      ],
+      "ideas": [
+        {
+          "title": "Skill A/B Tester",
+          "pitch": "A tool that runs the same tasks with and without a skill and compares diff size, tests passed and tokens used. It is for skill authors and teams choosing skills.",
+          "why_now": "ponytail gained 6790 stars on a claim about code size that nobody has measured.",
+          "difficulty": "intermediate",
+          "good_for_students": true
+        },
+        {
+          "title": "Cross-Agent Skill Converter",
+          "pitch": "A converter that ports skills and plugins between Claude Code, Codex and the Cursor plugin spec. It is for developers who use several agents.",
+          "why_now": "Cursor published its plugin specification (+780) while skill repos are surging.",
+          "difficulty": "intermediate",
+          "good_for_students": true
+        },
+        {
+          "title": "Fleet Diff Reviewer",
+          "pitch": "A review interface that groups, ranks and summarizes pull requests from many parallel agents. It is for developers running orca-style fleets.",
+          "why_now": "orca has 184957 stars, so many developers are producing more agent diffs than they can review.",
           "difficulty": "advanced",
           "good_for_students": false
         }
@@ -219,107 +265,61 @@
     },
     "repos": [
       "stablyai/orca",
-      "microsoft/FreeHand",
       "ccch1mneyyy/dsh-Go",
-      "Ebony-Vinyl/dsh-our-free-model",
-      "cathrynlavery/diagram-design",
-      "lemomo-ai/lemo-opuscar",
-      "yetone/magpie",
-      "DeadInternetStudios/100x-engineer-skill"
-    ],
-    "analyzed_at": "2026-12-08T13:07:48+00:00"
-  },
-  "ai-coding": {
-    "analysis": {
-      "why_trending": "Coding agents are spreading beyond code into diagrams, film, game characters and Blender shorts. Diagram-design (+902), lemo-opuscar (+805) and Reddit posts with 339 and 40 points show this. Fleet tools (orca) and mobile clients (dsh-Go, +1296) show developers want to run agents everywhere.",
-      "what_exists": "Orca and magpie handle orchestration and model switching, and awesome-design-md and diagram-design guide agent output. Frostbyte offers lightweight issue tracking built for Claude Code.",
-      "gaps": [
-        "Phone-based review and approval of agent output is limited",
-        "No visual regression check for agent-generated designs against a DESIGN.md",
-        "Agent-made media assets are hard to review and iterate on",
-        "Cost comparison across models is missing from switchers"
-      ],
-      "ideas": [
-        {
-          "title": "DESIGN.md Linter",
-          "pitch": "A tool that checks a generated UI's colors, type and spacing against a project's DESIGN.md and reports where they differ. Frontend developers using coding agents would use it.",
-          "why_now": "awesome-design-md gained 1783 stars.",
-          "difficulty": "intermediate",
-          "good_for_students": true
-        },
-        {
-          "title": "Agent Approvals on Mobile",
-          "pitch": "A small PWA that shows pending diffs from local coding agents and lets you approve or reject them from your phone. Developers away from their desk would use it.",
-          "why_now": "dsh-Go gained 1296 stars for mobile agent control, and phonebox gained 1239.",
-          "difficulty": "intermediate",
-          "good_for_students": true
-        },
-        {
-          "title": "Asset Review Board",
-          "pitch": "A gallery that collects the diagrams, clips and sprites agents produce, with versions and comments you can feed back to the agent. Creators using Claude Code for media would use it.",
-          "why_now": "Media skills like lemo-opuscar and diagram-design are trending alongside a 339-point game-character plugin post.",
-          "difficulty": "beginner",
-          "good_for_students": true
-        }
-      ]
-    },
-    "repos": [
-      "stablyai/orca",
+      "heygen-com/hyperframes",
+      "mksglu/context-mode",
+      "tt-a1i/archify",
       "microsoft/FreeHand",
-      "VoltAgent/awesome-design-md",
-      "ccch1mneyyy/dsh-Go",
-      "ersinkoc/phonebox",
-      "cathrynlavery/diagram-design",
-      "lemomo-ai/lemo-opuscar",
-      "yetone/magpie"
+      "DietrichGebert/ponytail",
+      "NousResearch/hermes-agent"
     ],
-    "analyzed_at": "2026-12-08T13:07:48+00:00"
+    "analyzed_at": "2026-12-15T13:26:42+00:00"
   },
   "mcp": {
     "analysis": {
-      "why_trending": "MCP is spreading to creative and system domains, including 3D modeling (sculta), game engines (opengame, +447) and browser control (chrome-devtools-mcp, +400). Performance skills like fast-anything also connect agents to profiling.",
-      "what_exists": "There are MCP servers for Chrome, 3D modeling, Unity/Unreal, and token optimization. Security agents like ARTEX use the same agent tooling.",
+      "why_trending": "MCP servers are becoming the default interface for specialized engines, such as sculta for 3D and worldmonitor for global intelligence data, and for recorders and skill packs. Companies are starting to ship them too: Nubank's MCP server announcement drew 88 points on Hacker News. Tools that feed agents richer context, like clipy and context-mode, are also growing.",
+      "what_exists": "There are MCP servers for 3D modeling, data dashboards, screen recording and finance, plus skill packs for Blender. Voice and screen agents like freefall add more ways for agents to interact.",
       "gaps": [
-        "No permission sandbox for powerful MCP servers",
-        "Hard to test MCP servers",
-        "No MCP registry with trust ratings",
-        "No MCP for privacy tasks like data-broker opt-outs"
+        "No security review process for third-party MCP servers, especially in finance",
+        "Few tools for testing MCP servers against different clients",
+        "MCP calls lack permission prompts that match how risky the action is",
+        "Hard to discover which MCP server fits a task"
       ],
       "ideas": [
         {
-          "title": "MCP Permission Gate",
-          "pitch": "A proxy that sits in front of MCP servers and enforces per-tool allow and deny rules, with logs. Teams connecting agents to browsers or engines would use it.",
-          "why_now": "High-impact servers like chrome-devtools-mcp and ARTEX are gaining stars.",
+          "title": "MCP Conformance Tester",
+          "pitch": "A CLI that checks an MCP server's tool schemas and error handling and how well it works across clients. It is for MCP server authors.",
+          "why_now": "New MCP servers are shipping from 3D engines like sculta and from companies like Nubank.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "MCP Contract Tester",
-          "pitch": "A CLI that records MCP tool calls and replays them as regression tests. MCP server authors would use it.",
-          "why_now": "New servers like sculta and opengame are shipping quickly.",
-          "difficulty": "intermediate",
-          "good_for_students": true
+          "title": "MCP Policy Gateway",
+          "pitch": "A proxy that labels MCP tools as read or write and requires approval for risky calls such as payments. It is for users connecting agents to financial or personal services.",
+          "why_now": "Nubank's MCP server (88 points) puts financial actions within reach of agents.",
+          "difficulty": "advanced",
+          "good_for_students": false
         },
         {
-          "title": "Privacy Opt-out MCP",
-          "pitch": "An MCP server that wraps data-broker opt-out workflows so an agent can track requests and follow-ups. Privacy-conscious users would use it.",
-          "why_now": "f-ck_data_brokers gained 236 stars.",
+          "title": "MCP Server Finder",
+          "pitch": "A searchable directory that indexes MCP servers by capability and shows their trust signals. It is for developers choosing which tools to connect.",
+          "why_now": "MCP servers now show up across 3D, intelligence data, recording and finance projects in this data.",
           "difficulty": "beginner",
           "good_for_students": true
         }
       ]
     },
     "repos": [
-      "BaaRai/ARTEX",
-      "zhouxiaoka/autoclip",
-      "erkamyaman/rust-anything",
-      "kunkundi/crossdesk",
-      "nexu-io/opengame",
-      "INK-Q/agy-fast",
       "wrong-nebula/sculta",
-      "EL4CTEO/fast-anything"
+      "BaaRai/ARTEX",
+      "heygen-com/hyperframes",
+      "gary23w/f-ck_data_brokers",
+      "mksglu/context-mode",
+      "koala73/worldmonitor",
+      "walidboulanouar/freefall",
+      "clipy-recorder/clipy"
     ],
-    "analyzed_at": "2026-12-08T13:07:48+00:00"
+    "analyzed_at": "2026-12-15T13:26:42+00:00"
   },
   "browser-agents": {
     "analysis": {
@@ -414,47 +414,48 @@
   },
   "local-inference": {
     "analysis": {
-      "why_trending": "Local AI is spreading to more uses: video generation in 8 GB of VRAM (FreeVideo +304), meeting notes (yogurt) and performance tuning (inference-optimisation-skill +378). r/LocalLLaMA users report CUDA out-of-memory errors when loading models on Windows.",
-      "what_exists": "airllm runs large models on GPUs with little memory, and there are local agents for desktop and Android plus local apps for clips and notes. A tuning skill optimizes serving speed.",
+      "why_trending": "Engines that run large models on consumer hardware are growing: Strata gained 825 stars and magnitude, which splits models across GPU, RAM and SSD, gained 786. Local alternatives to cloud media services are also popular, with VoiceStudio gaining 826 stars. On r/LocalLLaMA, people are discussing GGUF releases of DeepSeek-V4.1-Flash and new ternary quantization in llama.cpp.",
+      "what_exists": "Options include llama.cpp, engines tuned for specific hardware like basalt for Blackwell GPUs, hardware-fit checkers like llmfit, and local voice and music models. One-click installers lower the barrier to getting started.",
       "gaps": [
-        "Diagnosing out-of-memory errors on Windows",
-        "Knowing in advance what will run on your hardware",
-        "Sharing tuned configurations"
+        "No shared way to compare these engines on the same machine",
+        "Hard to tell how much quality is lost at each quantization level",
+        "Hard to predict how fast GPU/RAM/SSD offloading will run",
+        "Beginners lack small, hands-on engine tutorials"
       ],
       "ideas": [
         {
-          "title": "OOM Doctor",
-          "pitch": "A tool that explains CUDA out-of-memory errors from llama.cpp and similar runtimes and suggests settings that fit. Built for Windows users running local models.",
-          "why_now": "r/LocalLLaMA users report new cudamalloc out-of-memory errors.",
+          "title": "Local Engine Bench",
+          "pitch": "A tool that runs one prompt set through llama.cpp, Strata and magnitude and reports speed and memory use on your machine. It is for local LLM users choosing an engine.",
+          "why_now": "Several new inference engines are gaining stars at the same time.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Will It Run",
-          "pitch": "A tool that scans your hardware and predicts whether local models and apps like FreeVideo will fit. Built for newcomers.",
-          "why_now": "FreeVideo lists hardware minimums of 8 GB VRAM and 16 GB RAM.",
-          "difficulty": "beginner",
+          "title": "Quant Quality Probe",
+          "pitch": "A tool that compares outputs across GGUF quantization levels on small task sets. It is for people downloading new GGUF releases.",
+          "why_now": "New ternary quantization in llama.cpp and DeepSeek GGUF releases are being discussed on r/LocalLLaMA.",
+          "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Tuned Config Registry",
-          "pitch": "A shared registry of hardware-specific results from the inference-optimisation skill. Built for people who serve models locally.",
-          "why_now": "inference-optimisation-skill gained +378 stars.",
-          "difficulty": "intermediate",
-          "good_for_students": true
+          "title": "Offload Planner",
+          "pitch": "A tool that builds on llmfit-style hardware checks to recommend how to split a model across GPU, RAM and SSD and estimate the resulting speed. It is for users with limited VRAM.",
+          "why_now": "magnitude (+786) made multi-tier offloading popular, and llmfit (+529) shows people want to know what will fit on their hardware.",
+          "difficulty": "advanced",
+          "good_for_students": false
         }
       ]
     },
     "repos": [
-      "simplexai-labs/linger",
-      "sybil-solutions/inference-optimisation-skill",
-      "wangzan101/Mika",
-      "qybaihe/bla",
-      "lyogavin/airllm",
-      "Tracer-Cloud/opensre",
-      "iamajmeena/neonclipping",
-      "FlashML-org/FreeVideo"
+      "Niko1221/Strata",
+      "magnitudedev/magnitude",
+      "langbot-app/LangBot",
+      "jesdga95/basalt",
+      "51bodila/all-uncensored-ai",
+      "debpalash/VoiceStudio",
+      "ACE-Music/ACE-Music-V1-Flash",
+      "AlexsJones/llmfit"
     ],
-    "analyzed_at": "2026-11-24T14:05:25+00:00"
+    "analyzed_at": "2026-12-15T13:26:42+00:00"
   }
 }
