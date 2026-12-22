@@ -104,7 +104,7 @@ Talk is dominated by friction with model providers: refusals on XSS audits (893p
 - **Chat Portability Kit** _(beginner 🎓)_ — A converter that exports conversations, system prompts and project context from one assistant into another's format. Users switching providers would use it.
 - **LLM App Leak Checker** _(intermediate)_ — A scanner that probes LLM chat apps for exposed metadata endpoints such as titles and shared links. Teams building chat products would use it.
 
-#### MCP Tooling
+#### Infra, Self-hosting & Security
 
 MCP is being added to many kinds of projects: 3D modeling (sculta +918), trading (Vibe-Trading +829) and desktop control (DeskDive +373). Skill catalogs like agentic-awesome-skills (3,899+ skills, +826) show demand for reusable tool integrations.
 
