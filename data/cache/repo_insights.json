@@ -2238,5 +2238,405 @@
     "student_angle": "",
     "category": "ai-coding",
     "analyzed_at": "2026-12-15T13:25:49+00:00"
+  },
+  "Ray-lea/Argus": {
+    "summary": "A modern Windows task manager written in Rust with GPUI Kit.",
+    "problem": "Gives Windows users a faster, cleaner way to monitor processes and system resources.",
+    "audience": "developers",
+    "student_angle": "Shows how to build a native desktop system monitor in Rust.",
+    "category": "devtools",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "the-shop/mitnc": {
+    "summary": "An MIT-style license that excludes Anthropic, PBC from its permissions.",
+    "problem": "Lets authors release permissive code while barring one specific company from using it.",
+    "audience": "developers",
+    "student_angle": "A concrete example of how license terms can restrict who may use code.",
+    "category": "other",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "anthropics/rattle": {
+    "summary": "A research-preview, Rust-like, dependently typed language aimed at end-to-end program verification.",
+    "problem": "Explores verifying general-purpose programs all the way down to executable bytes; not maintained and not security audited.",
+    "audience": "both",
+    "student_angle": "An introduction to dependent types and formal verification in a familiar Rust-like syntax.",
+    "category": "ml-research",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "Leonxlnx/cinetic": {
+    "summary": "Agent skills for making cinematic launch videos and motion design from code with Remotion.",
+    "problem": "Lets developers have their coding agent produce product launch films without video editing tools.",
+    "audience": "developers",
+    "student_angle": "Shows how video can be generated programmatically with Remotion.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "NVIDIA/NOCA": {
+    "summary": "NVIDIA's open computer-use agent and CLI for desktop, browser and terminal workflows.",
+    "problem": "Automates computer tasks on isolated target machines for developers building agents.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "browser-agents",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "jonathanmuller/NoModem": {
+    "summary": "Software-defined LTE on an ESP32-S3 using its Wi-Fi radio and a SoftSIM, with no modem chip.",
+    "problem": "Gives hobbyists LTE connectivity with real IP, UDP and TCP sockets on a $5 board, plus a receive-only cell scanner.",
+    "audience": "both",
+    "student_angle": "A hands-on look at how cellular protocols and software radio work.",
+    "category": "physical-ai",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "google/GNM": {
+    "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "problem": "Gives researchers and developers open parametric 3D head models for digital-human work.",
+    "audience": "both",
+    "student_angle": "An introduction to 3D morphable models and digital humans.",
+    "category": "ml-research",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "summary": "A collection of best practices for agentic coding with Claude Code.",
+    "problem": "Helps developers move from ad-hoc vibe coding to structured agentic engineering.",
+    "audience": "both",
+    "student_angle": "Teaches effective workflows for coding with AI agents.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "doorlessai/explainer-video": {
+    "summary": "Agent skills that recreate the styles of 100+ popular animation YouTube channels in Three.js and Canvas.",
+    "problem": "Lets creators make explainer videos in code with coding agents, with no AI video generation costs.",
+    "audience": "both",
+    "student_angle": "Shows how to build animation with Three.js and Canvas.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "fastrepl/anarlog": {
+    "summary": "A local-first AI meeting notepad in Rust/GPUI that needs no meeting bot, alternative to Granola.",
+    "problem": "Gives users private meeting notes stored in local SQLite, using their own API keys.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "sickn33/agentic-awesome-skills": {
+    "summary": "A catalog of 3,899+ reusable agent skills for Claude Code, Codex, Cursor and Gemini CLI.",
+    "problem": "Helps developers find and pick agent skills locally via CLI, MCP and plugins.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+    "summary": "Boot images and guides for running macOS on an OPPO Pad Mini tablet.",
+    "problem": "Lets hobbyists dual-boot macOS with touch support on this specific Android tablet.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "ruvnet/RuView": {
+    "summary": "A system that uses ordinary WiFi signals for presence detection, vital-sign monitoring and spatial sensing.",
+    "problem": "Gives home-automation users sensing without cameras, built on ESP32 firmware.",
+    "audience": "both",
+    "student_angle": "Shows how radio signals can be used for sensing.",
+    "category": "physical-ai",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "HKUDS/Vibe-Trading": {
+    "summary": "A personal trading agent with backtesting and MCP support.",
+    "problem": "Gives traders and developers an agent with trading and backtesting capabilities.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "openai/plugins": {
+    "summary": "A curated collection of example Codex plugins with manifests, skills, MCP configs and hooks.",
+    "problem": "Shows developers how to structure and publish plugins for Codex.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "azakhary/humanoit": {
+    "summary": "An open-source 3D character editor for sculpting, hair grooming, garment design and animation.",
+    "problem": "Gives creators a free tool for building and animating 3D characters.",
+    "audience": "both",
+    "student_angle": "A way to learn 3D character creation workflows.",
+    "category": "web",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "codeWithNitish01/OpenUltron": {
+    "summary": "A free voice AI assistant for your PC that responds only to its owner's voice, built on OpenJarvis.",
+    "problem": "Gives users a personal voice assistant with an offline wake word and a local Ollama fallback.",
+    "audience": "both",
+    "student_angle": "Shows how wake words, speaker recognition and LLMs fit together.",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "openhackai/OpenHack": {
+    "summary": "A local AI security scanner that reviews source code and pentests web apps you are authorized to test.",
+    "problem": "Helps developers find vulnerabilities and get proof-of-concept exploits for confirmed findings.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "NVIDIA/garak": {
+    "summary": "An LLM vulnerability scanner with more than 190 probes.",
+    "problem": "Tests LLM apps for prompt injection, jailbreaks, data leakage, hallucination and other failures.",
+    "audience": "developers",
+    "student_angle": "Teaches the main ways LLMs can fail and how to red-team them.",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "MengTo/Skills": {
+    "summary": "Agent skills for designers and builders who use AI coding agents, from DesignCode.",
+    "problem": "Helps designers get better app and game results from Codex, Claude and Cursor.",
+    "audience": "both",
+    "student_angle": "Practical skills for building apps with AI tools.",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "PopostAI/popost": {
+    "summary": "A tool that turns links to viral videos and image posts into editable projects you can remake with AI agents.",
+    "problem": "Helps content creators remix posts from 10+ platforms with 200+ templates, for free when run locally.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "deepseek-ai/3FS": {
+    "summary": "A high-performance distributed file system for AI training and inference workloads.",
+    "problem": "Gives AI infrastructure teams fast storage using RDMA, plus KV-cache support.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "lymvista/DeskDive": {
+    "summary": "A small cross-platform Rust desktop computer-use agent that works with any model and stdio MCP.",
+    "problem": "Gives developers a lightweight open alternative to OpenAI Skydive for desktop automation.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "browser-agents",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "google-gemini/gemini-skills": {
+    "summary": "A library of skills for the Gemini API, SDK and model interactions.",
+    "problem": "Gives coding agents up-to-date Gemini API knowledge that models lack from training.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "Bndrwe/bob": {
+    "summary": "A single-file, dependency-free 3D modeling, animation and rendering tool for AI agents.",
+    "problem": "Lets AI agents create 3D models and renders through MCP; the project says it is 189x faster than Blender on average across 31 benchmark parts.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "mcp",
+    "analyzed_at": "2026-12-22T13:04:06+00:00"
+  },
+  "julianpatrick73/Anime-AI-Image-Video-Generator": {
+    "summary": "A promo repo for an 18+ anime AI image, video and chat service that runs in the browser.",
+    "problem": "Points adult users to a hosted anime character generator.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "Sudhendra/pretrain-index": {
+    "summary": "A Markdown-first knowledge base and light graph about LLM pre-training, with a REST API and MCP server.",
+    "problem": "Puts scattered pre-training specs and sources in one place for researchers and agents.",
+    "audience": "both",
+    "student_angle": "A structured map of how frontier labs pre-train their models.",
+    "category": "ml-research",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "commaai/openpilot": {
+    "summary": "An open-source robotics OS that upgrades driver assistance on 300+ supported cars.",
+    "problem": "Gives drivers better driver assistance on cars they already own.",
+    "audience": "both",
+    "student_angle": "A real-world, production robotics and self-driving codebase to study.",
+    "category": "physical-ai",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "21ar/open-ui": {
+    "summary": "A library of 2,500+ UI interactions from 500+ apps, with DESIGN.md guides for designers and AI agents.",
+    "problem": "Helps designers and agents copy proven interaction patterns.",
+    "audience": "both",
+    "student_angle": "Learn UI interaction design by watching real app patterns.",
+    "category": "web",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "khanhduytran0/3uFPSync": {
+    "summary": "A standalone script that installs 3uTools' FairPlay credentials on an iOS device.",
+    "problem": "Lets iOS users permasign apps that have been pulled from the App Store.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "0x4m4/hexstrike-ai": {
+    "summary": "An MCP server that lets AI agents run 150+ security tools for automated pentesting.",
+    "problem": "Connects LLM agents to offensive security tools for security researchers.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "infra-security",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "shellus/phonelink": {
+    "summary": "A self-hosted app that turns a spare Android phone into a browser-based calling and SMS gateway over WebRTC.",
+    "problem": "Lets users make calls and send texts from a browser using an idle phone.",
+    "audience": "developers",
+    "student_angle": "A hands-on WebRTC and PWA project.",
+    "category": "web",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "summary": "An AI skill that gives coding agents design knowledge for building UI/UX.",
+    "problem": "Helps AI coding tools produce more professional interfaces.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "mirabase/mirabase": {
+    "summary": "An open-source context system that compiles files, knowledge and memory into cited, token-budgeted context packs for AI agents.",
+    "problem": "Gives coding agents and MCP clients precise, shared context.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "hacksider/Deep-Live-Cam": {
+    "summary": "A tool for real-time face swaps and one-click video deepfakes from a single image.",
+    "problem": "Makes face swapping in video and on webcams easy.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "other",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "gogoymh/ontology-anything": {
+    "summary": "A Rust CLI and HTTP/gRPC engine that turns text, documents and media into a verified ontology with provenance.",
+    "problem": "Pulls structured knowledge graphs out of mixed data for agents and apps.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "grapedjuice/ytm-rs": {
+    "summary": "A native YouTube Music desktop app written in Rust, with no Electron.",
+    "problem": "Gives listeners a lighter, faster YouTube Music client.",
+    "audience": "both",
+    "student_angle": "A practical example of a cross-platform egui desktop app.",
+    "category": "other",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "RitOnchain/opentick": {
+    "summary": "A self-hosted, single-binary alternative to TradingView with no dependencies.",
+    "problem": "Gives traders charting with no signup or API keys.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "web",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "whstudio123/ChipCell": {
+    "summary": "A single-chip LTE base station on an ESP32-S31 that serves a web page to a phone over 4G.",
+    "problem": "Shows that a microcontroller can run a minimal 4G cell for lab testing.",
+    "audience": "both",
+    "student_angle": "Learn how LTE works at a low level on cheap hardware.",
+    "category": "physical-ai",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "emberian/swarmholler": {
+    "summary": "An offline search tool for Anna's Archive and other catalogs, with BitTorrent retrieval and open-access PDF lookup by DOI.",
+    "problem": "Helps readers find books and papers offline.",
+    "audience": "both",
+    "student_angle": "Find open-access papers by DOI.",
+    "category": "other",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "l0ng-ai/openidea": {
+    "summary": "A native IDE with IntelliJ-style workflows: editor, debugger, Git, terminal and database clients for 60+ languages.",
+    "problem": "Gives IntelliJ users a fast native IDE.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "devtools",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "SirilLM/siri-llm": {
+    "summary": "Proxy-app scripts that send Siri's Q&A and image generation to your own LLM provider.",
+    "problem": "Lets iOS users swap Siri's built-in model for Grok, Claude, GPT, Gemini or DeepSeek without running a server.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "llm-apps",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "summary": "A tool that reverse-engineers websites into typed API clients and works with coding agents.",
+    "problem": "Saves developers from hand-writing clients for undocumented web APIs.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "browser-agents",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "1jehuang/jcode": {
+    "summary": "A high-performance coding agent harness written in Rust for multi-agent workflows.",
+    "problem": "Runs heavy multi-agent coding workflows efficiently.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "ai-coding",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "Zen-Labs-Corp/hatamoto": {
+    "summary": "A self-hosted CMS in Go with signed WebAssembly plugins, auto-updates and AI analytics.",
+    "problem": "Gives site owners a fast, secure CMS they host themselves.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "web",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "HyunSeob/droidpod": {
+    "summary": "An Android APK that turns a spare phone into a remote MCP server, with no PC or root needed.",
+    "problem": "Gives AI agents control of a real phone.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "mcp",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "THU-MAIC/OpenMAIC": {
+    "summary": "An open multi-agent interactive classroom that sets up an immersive learning experience in one click.",
+    "problem": "Gives learners an AI-driven, interactive classroom.",
+    "audience": "students",
+    "student_angle": "Learn any topic through multi-agent tutoring.",
+    "category": "students",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "TiElixir/blender-anything": {
+    "summary": "An agent skill that rebuilds a place filmed on a phone in Blender at real-world scale.",
+    "problem": "Turns phone video into a measured 3D scene for Blender users.",
+    "audience": "both",
+    "student_angle": "Learn camera tracking and 3D reconstruction.",
+    "category": "ai-agents",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning": {
+    "summary": "A research project that feeds offline organoid neural recordings to LLM agents as policy inputs in a Godot survival game.",
+    "problem": "Tests whether biosignals can guide reinforcement learning for LLM agents.",
+    "audience": "both",
+    "student_angle": "An unusual RL experiment with paired evaluation.",
+    "category": "ml-research",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
+  },
+  "StanislavV01/pdfctx": {
+    "summary": "A local MCP server for retrieving PDF, Word, PowerPoint and HTML documents for AI agents, with no LLM used at indexing.",
+    "problem": "Gives agents fast, accurate document search, matching PageIndex's 97% on FinanceBench.",
+    "audience": "developers",
+    "student_angle": "",
+    "category": "mcp",
+    "analyzed_at": "2026-12-22T13:04:33+00:00"
   }
 }

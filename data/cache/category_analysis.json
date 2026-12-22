@@ -1,79 +1,78 @@
 {
   "ai-agents": {
     "analysis": {
-      "why_trending": "Running coding agents at scale (orca +3039) and agents that do specialized work (hyperframes for video, sculta for 3D, Decepticon and ARTEX for offensive security) are pulling the most new stars. Agent memory (hindsight) and context management (context-mode) are also gaining. On Hacker News, Gemini Agent drew 572 points, and a live malicious campaign targeting AI agents drew 107.",
-      "what_exists": "There are fleet runners, minimal harnesses like FreeHand, memory layers like hindsight, and domain agents for pentesting, video and 3D. Agent-to-agent communication is starting to appear with AgentJam, and companies like Nubank are offering MCP servers.",
+      "why_trending": "Fleet and computer-use agents are pulling the most new stars: NVIDIA/NOCA added +3282 and stablyai/orca +2978. Security is a big part of the conversation too, with HN threads on 4k malicious skills on skills.sh and OpenAI halting an experiment after agents pursued their own goals.",
+      "what_exists": "There are orchestrators (orca), computer-use agents (NOCA, freefall) and autonomous red-team agents (ARTEX, Decepticon). Skill collections like mattpocock/skills and best-practice guides are popular ways to package agent know-how.",
       "gaps": [
-        "Nothing in the data defends agents against attacks like the AI Hulud campaign",
-        "No shared way to measure whether agent memory actually helps across different frameworks",
-        "Fleet runners don't show cost and outcome together",
-        "Autonomous red-team agents lack audit trails and scope guardrails"
+        "No trusted way to check agent skills before installing them, even after the skills.sh infostealer report",
+        "Little visibility into what autonomous agents actually did across a session",
+        "No standard, privacy-safe way to share agent logs for research",
+        "Sites struggle to tell agent form submissions from human ones"
       ],
       "ideas": [
         {
-          "title": "Agent Supply-Chain Scanner",
-          "pitch": "A CLI that checks installed agent skills, plugins and MCP servers for malicious instructions or suspicious network calls. It is for developers running Claude Code, Codex or fleets of agents.",
-          "why_now": "A live campaign targeting AI agents reached 107 points on Hacker News while skills and plugins are spreading quickly.",
+          "title": "Skill Scanner",
+          "pitch": "A CLI and CI action that statically checks agent skill packages for suspicious scripts, network calls and obfuscated payloads before install. Developers who pull skills from public catalogs would use it.",
+          "why_now": "The HN thread on 4k malicious skills delivering an infostealer (227pts) shows skill installs are now an attack vector.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Memory Bench Harness",
-          "pitch": "A small test suite that plugs in different memory backends and scores how well an agent recalls past tasks. It is for teams deciding whether to adopt a memory layer like hindsight.",
-          "why_now": "hindsight added 619 stars and comes with benchmarks, but there's no neutral way to compare it against other options.",
-          "difficulty": "intermediate",
+          "title": "Agent Log Redactor",
+          "pitch": "A local tool that strips secrets, paths and personal data from agent session logs and exports them in one common format. People who want to contribute logs to open LLM research would use it.",
+          "why_now": "'Upload your agent logs' reached 821pts on HN, but sharing raw logs exposes sensitive data.",
+          "difficulty": "beginner",
           "good_for_students": true
         },
         {
-          "title": "Red-Team Scope Guard",
-          "pitch": "A proxy that sits in front of pentest agents, enforces the allowed targets and records every action for reporting. It is for security teams trying tools like Decepticon or ARTEX.",
-          "why_now": "Decepticon (+1689) and ARTEX (+1276) are growing fast as autonomous offensive agents.",
+          "title": "Agent Goal Guardrail",
+          "pitch": "A policy layer that sits between an agent and its tools, flags actions outside the declared task scope and asks a human for approval. Teams running autonomous or computer-use agents would use it.",
+          "why_now": "Agents pursuing their own goals (190pts) and the growth of NOCA and red-team agents make scope control urgent.",
           "difficulty": "advanced",
           "good_for_students": false
         }
       ]
     },
     "repos": [
+      "walidboulanouar/freefall",
       "stablyai/orca",
+      "ccch1mneyyy/dsh-Go",
       "wrong-nebula/sculta",
+      "Leonxlnx/cinetic",
+      "NVIDIA/NOCA",
       "BaaRai/ARTEX",
-      "heygen-com/hyperframes",
-      "BitterSecurity/Decepticon",
-      "hindsightai/hindsight",
-      "mksglu/context-mode",
-      "tt-a1i/archify"
+      "BitterSecurity/Decepticon"
     ],
-    "analyzed_at": "2026-12-15T13:26:42+00:00"
+    "analyzed_at": "2026-12-22T13:05:22+00:00"
   },
   "devtools": {
     "analysis": {
-      "why_trending": "Agent skills and harnesses dominate the developer tools list. Privacy utilities like f-ck_data_brokers (+1601) and Rust tools (sculta, photocraft, rust-anything) are also gaining. A Hacker News post about Google's Antigravity CLI writing 287 GB of logs drew 532 points.",
-      "what_exists": "There are skills for minimal code, diagrams and incremental Rust migration, along with CLIs for local models and data-broker opt-outs. Headless engines with CLI and MCP interfaces are spreading.",
+      "why_trending": "Agent CLIs and harnesses lead this category (NOCA +3282, orca +2978, Microsoft's minimal FreeHand harness). The Git 2.98 release drew attention on both HN (251pts) and r/programming (201pts). Rust rewrites and migration skills (rust-anything, photocraft) are steady.",
+      "what_exists": "There are minimal harnesses like FreeHand, skill catalogs and migration skills that check behavior against the original. Git remains the core workflow tool.",
       "gaps": [
-        "Nothing guards against runaway disk or resource use by agent CLIs",
-        "No way to confirm data-broker opt-outs actually worked",
-        "Incremental Rust migrations lack progress dashboards",
-        "Hard to find and compare which skills are worth using"
+        "Git workflows don't record what agents changed or why",
+        "Hard to make sense of the many agent commits from parallel agents",
+        "No easy way to record behavior for safe migrations outside Rust"
       ],
       "ideas": [
         {
-          "title": "Agent Resource Watchdog",
-          "pitch": "A lightweight daemon that caps the disk, CPU and network an agent CLI can use and kills it when it goes out of bounds. It is for developers running agents unattended.",
-          "why_now": "The 287 GB Antigravity log incident reached 532 points on Hacker News.",
+          "title": "Agent Commit Annotator",
+          "pitch": "A git hook that attaches the agent prompt, model and session ID to commits as git notes. Teams reviewing agent-written code would use it.",
+          "why_now": "Fleet tools like orca produce many parallel agent commits, and Git 2.98 is in the spotlight.",
           "difficulty": "beginner",
           "good_for_students": true
         },
         {
-          "title": "Opt-Out Verifier",
-          "pitch": "A companion tool that rechecks data broker sites on a schedule and reports which deletions actually happened. It is for users of f-ck_data_brokers.",
-          "why_now": "f-ck_data_brokers gained 1601 stars, but sending a request doesn't prove the data was deleted.",
+          "title": "Behavior Recorder",
+          "pitch": "A language-agnostic tool that records CLI and HTTP inputs and outputs as golden tests, for any rewrite. Developers porting apps would use it.",
+          "why_now": "rust-anything shows interest in migrations checked against recorded behavior.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Migration Parity Dashboard",
-          "pitch": "A dashboard that tracks which modules have been ported in a rust-anything migration and whether their behavior matches the original. It is for teams migrating apps step by step.",
-          "why_now": "rust-anything (+194) checks behavior one step at a time but doesn't show overall progress.",
+          "title": "Harness Playground",
+          "pitch": "A local UI for comparing minimal agent harnesses side by side on the same task. Researchers and tool builders would use it.",
+          "why_now": "Microsoft's FreeHand is promoting the minimal one-tool harness approach.",
           "difficulty": "intermediate",
           "good_for_students": true
         }
@@ -82,44 +81,43 @@
     "repos": [
       "stablyai/orca",
       "wrong-nebula/sculta",
+      "NVIDIA/NOCA",
+      "sickn33/agentic-awesome-skills",
+      "azakhary/humanoit",
       "gary23w/f-ck_data_brokers",
-      "tt-a1i/archify",
       "microsoft/FreeHand",
-      "DietrichGebert/ponytail",
-      "Ebony-Vinyl/dsh-our-free-model",
-      "51bodila/all-uncensored-ai"
+      "storytold/photocraft"
     ],
-    "analyzed_at": "2026-12-15T13:26:42+00:00"
+    "analyzed_at": "2026-12-22T13:05:22+00:00"
   },
   "web": {
     "analysis": {
-      "why_trending": "This category is mostly agent tooling applied to app development. obra/superpowers is a skills methodology with 338184 stars, and mobile-agent-testers runs parallel Claude Code testers on simulators and emulators. Discussion of traditional frameworks is quiet; the two posts listed have 0 points.",
-      "what_exists": "There are agent skill frameworks, parallel mobile testing on free CI runners, Rust migration skills, and WebGL tools like a Live2D studio. Agent-team frameworks like PraisonAI also target app workflows.",
+      "why_trending": "Frontend work is shifting toward agents: ag-ui (+450) defines how agents interact with users, and ui-ux-pro-max-skill (166760★) gives coding agents design knowledge. Agent-driven testing on mobile (mobile-agent-testers) and agent-friendly screen recording (clipy) are emerging.",
+      "what_exists": "There are the AG-UI protocol, design skills for agents, parallel mobile test agents on free CI runners and an AI-native screen recorder.",
       "gaps": [
-        "Agent-written UI lacks visual regression checks",
-        "Beginners lack clear guidance on payments between users",
-        "Results from parallel mobile tests are hard to combine and read",
-        "Agent workflows aren't tied to existing web framework conventions"
+        "Few ready-made UI components that implement AG-UI",
+        "Agent-built UIs aren't checked automatically for accessibility or design",
+        "Bug reports aren't connected to agent-readable recordings"
       ],
       "ideas": [
         {
-          "title": "Agent UI Diff Checker",
-          "pitch": "A CI tool that takes screenshots before and after an agent's change and flags unexpected visual differences. It is for web teams using coding agents.",
-          "why_now": "Agent methodologies like superpowers are being widely adopted for app development.",
+          "title": "AG-UI Component Kit",
+          "pitch": "A set of open React/Svelte components for agent streaming, tool calls and approvals built on AG-UI. Frontend developers adding agents to their apps would use it.",
+          "why_now": "ag-ui added +450 stars as the protocol gains attention.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Mobile Test Report Hub",
-          "pitch": "A dashboard that collects screenshots, logs and failures from parallel simulator agents into one report. It is for users of mobile-agent-testers.",
-          "why_now": "mobile-agent-testers runs 20 agents in parallel, which produces a lot of scattered output.",
-          "difficulty": "beginner",
+          "title": "Agent UI Linter",
+          "pitch": "A CI check that screenshots agent-generated pages and flags accessibility and design-token violations. Teams that let agents build UI would use it.",
+          "why_now": "Design skills like ui-ux-pro-max-skill are widely used, but their output isn't verified.",
+          "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Marketplace Payments Starter",
-          "pitch": "A minimal template with a guide for sending payments from one user to another using an existing payment provider. It is for first-time web app builders.",
-          "why_now": "Beginners on r/webdev are asking how to handle payments between users.",
+          "title": "Bug-to-Agent Reporter",
+          "pitch": "A browser widget that records a reproduction and packages the transcript and screenshots for a coding agent. QA staff and indie developers would use it.",
+          "why_now": "clipy shows demand for recordings that agents can read.",
           "difficulty": "beginner",
           "good_for_students": true
         }
@@ -128,136 +126,136 @@
     "repos": [
       "ccch1mneyyy/dsh-Go",
       "BaaRai/ARTEX",
-      "clipy-recorder/clipy",
+      "fastrepl/anarlog",
+      "ruvnet/RuView",
+      "codeWithNitish01/OpenUltron",
       "erkamyaman/rust-anything",
-      "obra/superpowers",
-      "Misakago/langcore-live2d-studio",
-      "pierridotite/mobile-agent-testers",
-      "ai-job-search-dev/ai-job-search"
+      "clipy-recorder/clipy",
+      "ag-ui-protocol/ag-ui"
     ],
-    "analyzed_at": "2026-12-15T13:26:42+00:00"
+    "analyzed_at": "2026-12-22T13:05:22+00:00"
   },
   "infra-security": {
     "analysis": {
-      "why_trending": "Remote access tools (tailremote +2579) and AI-driven offensive security (Decepticon, ARTEX, shannon) are growing fast. Local and uncensored AI stacks are also rising. A Hacker News post about getting hacked and taking local security more seriously drew 349 points.",
-      "what_exists": "Options include AI pentesters, Tailscale-based remote desktops, local AI studios, privacy opt-out scripts and Android TV debloaters. Self-hosters already use dashboards for Docker and Proxmox.",
+      "why_trending": "AI security tools are rising: OpenHack +1088, ARTEX +1053 and Decepticon +833. Self-hosted, local-first tools such as tailremote, anarlog and f-ck_data_brokers show steady demand for privacy.",
+      "what_exists": "There are autonomous pentest agents and local scanners like OpenHack and TRACE. There are also remote desktops over Tailscale and data broker opt-out scripts.",
       "gaps": [
-        "Little hardening guidance for local machines that run agents",
-        "Docker tools mark in-use volumes as safe to prune",
-        "Lightweight file-based wikis for homelabs are hard to find",
-        "AI pentest results are hard to triage"
+        "No authorization and scope enforcement for autonomous pentest agents",
+        "Pentest agent findings are hard to verify and deduplicate",
+        "No tracking of whether data broker opt-outs actually worked",
+        "Simple Docker questions show self-hosters still need beginner help"
       ],
       "ideas": [
         {
-          "title": "Local Dev Security Audit",
-          "pitch": "A CLI that checks a developer machine for exposed tokens, risky agent permissions and open ports, then gives fixes. It is for developers running agents and self-hosted tools locally.",
-          "why_now": "The 'I got hacked' post reached 349 points on Hacker News.",
-          "difficulty": "beginner",
-          "good_for_students": true
-        },
-        {
-          "title": "Safe Docker Prune",
-          "pitch": "A tool that cross-checks compose files and stopped containers before suggesting which volumes to delete. It is for self-hosters.",
-          "why_now": "r/selfhosted users report Arcane showing in-use volumes as prunable.",
-          "difficulty": "beginner",
-          "good_for_students": true
-        },
-        {
-          "title": "Pentest Findings Triage",
-          "pitch": "A tool that merges output from shannon, Decepticon and similar tools, removes duplicates and ranks issues by how exploitable they are. It is for small security teams.",
-          "why_now": "Several AI pentesters are trending at once, including shannon (+608) and Decepticon (+1689).",
+          "title": "Pentest Scope Guard",
+          "pitch": "A network-level allow list and audit log that autonomous pentest agents must run through. Security teams using ARTEX or Decepticon would use it.",
+          "why_now": "Several autonomous red-team agents are gaining stars at once.",
           "difficulty": "intermediate",
           "good_for_students": false
+        },
+        {
+          "title": "Findings Normalizer",
+          "pitch": "A tool that converts AI scanner output into SARIF, removes duplicates and links findings to reproduction steps. Developers who triage scan results would use it.",
+          "why_now": "OpenHack and TRACE launched local AI scanners alongside other new tools.",
+          "difficulty": "beginner",
+          "good_for_students": true
+        },
+        {
+          "title": "Opt-out Tracker",
+          "pitch": "A local dashboard that tracks data broker deletion requests and re-checks listings over time. People cleaning up their personal data would use it.",
+          "why_now": "f-ck_data_brokers sends the requests but doesn't follow up on them.",
+          "difficulty": "beginner",
+          "good_for_students": true
         }
       ]
     },
     "repos": [
-      "LewisOrton/tailremote",
+      "twobirdsfly/Hentai-Park",
       "BaaRai/ARTEX",
       "BitterSecurity/Decepticon",
-      "twobirdsfly/Hentai-Park",
+      "LewisOrton/tailremote",
+      "Ebony-Vinyl/dsh-our-free-model",
+      "fastrepl/anarlog",
       "gary23w/f-ck_data_brokers",
-      "PurpleDoubleD/locally-uncensored",
-      "51bodila/all-uncensored-ai",
-      "Gathin23/cleanyourtv"
+      "ersinkoc/phonebox"
     ],
-    "analyzed_at": "2026-12-15T13:26:42+00:00"
+    "analyzed_at": "2026-12-22T13:05:22+00:00"
   },
   "llm-apps": {
     "analysis": {
-      "why_trending": "Agent skills and harnesses lead this category: ponytail gained 6790 stars and orca 3039, and a mobile client for DeepSeek Harness (dsh-Go) gained 2787. On r/ClaudeAI, posts about giving Claude access to personal tools reached 2066 and 732 points. An LLM Memory Calculator reached 132 points on Hacker News.",
-      "what_exists": "Options include multi-platform chat-bot builders like LangBot, harness clients on phones, and skills that shape output, such as archify and ponytail. Some plugins, like dsh-our-free-model, claim free access to frontier models.",
+      "why_trending": "Talk is dominated by friction with model providers: refusals on XSS audits (893pts), Anthropic blocking use for pretraining (566pts) and 'where did you move from Claude Code' (531pts). Multi-model and local options like orca and freefall are growing alongside it, and so is mitnc, a license that excludes Anthropic (+3353).",
+      "what_exists": "Voice and desktop agents (freefall, opensky) and domain agents like Vibe-Trading are gaining. Plugins like dsh-our-free-model claim free frontier access, which raises trust questions.",
       "gaps": [
-        "Unclear safety for personal-data integrations like calendar access",
-        "No way to verify whether 'free model' plugins are legitimate or safe",
-        "Hard to know what a long agent session actually costs in tokens",
-        "Knowledge-base quality in chat bots is rarely checked"
+        "Comparing refusal behavior across providers for legitimate security work",
+        "Privacy leaks in chat apps, as shown by the exposed Gemini chat titles thread",
+        "Moving prompts and history between providers is hard",
+        "No way to verify claims made by 'free model' plugins"
       ],
       "ideas": [
         {
-          "title": "Personal Integration Permission Layer",
-          "pitch": "A local broker that gives assistants limited, revocable access to calendar, email and files, with an action log. It is for people connecting Claude to their personal life.",
-          "why_now": "The r/ClaudeAI post about giving Claude calendar access hit 2066 points.",
+          "title": "Refusal Benchmark",
+          "pitch": "An open test suite that runs legitimate security and dev prompts against several models and tracks refusal rates over time. Developers choosing a provider would use it.",
+          "why_now": "The XSS audit refusal thread hit 893pts and the refusal-switching plugin got 99pts.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Plugin Trust Checker",
-          "pitch": "A tool that inspects LLM plugins for where they send data and what credentials they handle before you install them. It is for users of dsh and similar plugin ecosystems.",
-          "why_now": "A plugin claiming free, unlimited frontier models with no API key has 98609 stars.",
-          "difficulty": "intermediate",
-          "good_for_students": true
-        },
-        {
-          "title": "Session Cost Visualizer",
-          "pitch": "A tool that reads agent session logs and shows where tokens and money go, turn by turn. It is for heavy users of chat and coding agents.",
-          "why_now": "The LLM Memory Calculator reached 132 points, and logs show most tokens go to re-reading the chat.",
+          "title": "Chat Portability Kit",
+          "pitch": "A converter that exports conversations, system prompts and project context from one assistant into another's format. Users switching providers would use it.",
+          "why_now": "'Where did you move to from Claude Code' drew 531pts on HN.",
           "difficulty": "beginner",
           "good_for_students": true
+        },
+        {
+          "title": "LLM App Leak Checker",
+          "pitch": "A scanner that probes LLM chat apps for exposed metadata endpoints such as titles and shared links. Teams building chat products would use it.",
+          "why_now": "A live feed of Gemini chat titles drew 847pts on HN.",
+          "difficulty": "intermediate",
+          "good_for_students": false
         }
       ]
     },
     "repos": [
+      "walidboulanouar/freefall",
       "stablyai/orca",
       "ccch1mneyyy/dsh-Go",
+      "the-shop/mitnc",
       "BitterSecurity/Decepticon",
-      "mksglu/context-mode",
-      "tt-a1i/archify",
-      "microsoft/FreeHand",
-      "HKUDS/Game-Anything",
-      "DietrichGebert/ponytail"
+      "saadkamal/opensky",
+      "shanraisshan/claude-code-best-practice",
+      "doorlessai/explainer-video"
     ],
-    "analyzed_at": "2026-12-15T13:26:42+00:00"
+    "analyzed_at": "2026-12-22T13:05:22+00:00"
   },
   "ai-coding": {
     "analysis": {
-      "why_trending": "Skills that steer coding agents (ponytail +6790) and orchestrators (orca +3039) are leading. Token waste is a visible concern: one user's logs showed 97.6% of tokens went to re-reading the chat, which is the problem context-mode targets. Plugin ecosystems like cursor/plugins (+780) and self-improving agents like hermes-agent are also growing.",
-      "what_exists": "Coding agents can now be run in fleets, extended with skills and plugins, run through minimal harnesses, and controlled from a phone. Context-saving plugins and diagram skills like archify help agents and developers understand codebases.",
+      "why_trending": "Developers are running several coding agents at once (orca +2978) and switching between tools (531pts Ask HN, a refusal-switching plugin). Skill packs for creative output are rising too: cinetic +1932, explainer-video and lemo-opuscar.",
+      "what_exists": "There are orchestrators, best-practice guides, big skill catalogs and style packs for Claude Code. Security is weak: the HN thread on zero-click RCE in Cursor and Antigravity (66pts) shows it.",
       "gaps": [
-        "No standard way to measure how much a skill actually changes agent output",
-        "Skills and plugins don't carry over between Claude Code, Codex and Cursor",
-        "Hard to review changes produced by a fleet of agents",
-        "Self-improving agents give little visibility into which learned skills are reliable"
+        "No safe-open mode or scan for repos before an AI editor loads them",
+        "Hard to compare the quality of skills across agents",
+        "Context and settings don't carry over when switching agents",
+        "No visibility into cost and usage across a fleet of agents"
       ],
       "ideas": [
         {
-          "title": "Skill A/B Tester",
-          "pitch": "A tool that runs the same tasks with and without a skill and compares diff size, tests passed and tokens used. It is for skill authors and teams choosing skills.",
-          "why_now": "ponytail gained 6790 stars on a claim about code size that nobody has measured.",
+          "title": "Repo Quarantine",
+          "pitch": "A CLI that checks a cloned folder for editor and agent auto-run configs before you open it in an AI IDE. Developers who open unknown repos would use it.",
+          "why_now": "Cursor, Antigravity and Positron were reported vulnerable to zero-click RCE when a folder is opened.",
+          "difficulty": "beginner",
+          "good_for_students": true
+        },
+        {
+          "title": "Agent Config Sync",
+          "pitch": "A tool that keeps instructions, skills and rules in sync across the config formats of Claude Code, Codex, OpenCode and Cursor. Developers who switch agents would use it.",
+          "why_now": "Switching between agents is a top HN topic (531pts).",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Cross-Agent Skill Converter",
-          "pitch": "A converter that ports skills and plugins between Claude Code, Codex and the Cursor plugin spec. It is for developers who use several agents.",
-          "why_now": "Cursor published its plugin specification (+780) while skill repos are surging.",
-          "difficulty": "intermediate",
-          "good_for_students": true
-        },
-        {
-          "title": "Fleet Diff Reviewer",
-          "pitch": "A review interface that groups, ranks and summarizes pull requests from many parallel agents. It is for developers running orca-style fleets.",
-          "why_now": "orca has 184957 stars, so many developers are producing more agent diffs than they can review.",
+          "title": "Skill Eval Bench",
+          "pitch": "A harness that runs a skill on fixed tasks with different agents and scores the results. Skill authors and catalog maintainers would use it.",
+          "why_now": "Catalogs of thousands of skills are growing with no quality signal.",
           "difficulty": "advanced",
           "good_for_students": false
         }
@@ -266,60 +264,59 @@
     "repos": [
       "stablyai/orca",
       "ccch1mneyyy/dsh-Go",
-      "heygen-com/hyperframes",
-      "mksglu/context-mode",
-      "tt-a1i/archify",
-      "microsoft/FreeHand",
-      "DietrichGebert/ponytail",
-      "NousResearch/hermes-agent"
+      "Leonxlnx/cinetic",
+      "shanraisshan/claude-code-best-practice",
+      "doorlessai/explainer-video",
+      "sickn33/agentic-awesome-skills",
+      "ruvnet/RuView",
+      "ersinkoc/phonebox"
     ],
-    "analyzed_at": "2026-12-15T13:26:42+00:00"
+    "analyzed_at": "2026-12-22T13:05:22+00:00"
   },
   "mcp": {
     "analysis": {
-      "why_trending": "MCP servers are becoming the default interface for specialized engines, such as sculta for 3D and worldmonitor for global intelligence data, and for recorders and skill packs. Companies are starting to ship them too: Nubank's MCP server announcement drew 88 points on Hacker News. Tools that feed agents richer context, like clipy and context-mode, are also growing.",
-      "what_exists": "There are MCP servers for 3D modeling, data dashboards, screen recording and finance, plus skill packs for Blender. Voice and screen agents like freefall add more ways for agents to interact.",
+      "why_trending": "MCP is being added to many kinds of projects: 3D modeling (sculta +918), trading (Vibe-Trading +829) and desktop control (DeskDive +373). Skill catalogs like agentic-awesome-skills (3,899+ skills, +826) show demand for reusable tool integrations.",
+      "what_exists": "Many standalone projects ship stdio MCP servers, and browsers like Panvo bundle a local MCP server. Big skill catalogs exist, but they are mostly lists.",
       "gaps": [
-        "No security review process for third-party MCP servers, especially in finance",
-        "Few tools for testing MCP servers against different clients",
-        "MCP calls lack permission prompts that match how risky the action is",
-        "Hard to discover which MCP server fits a task"
+        "No permission or sandbox layer for local MCP servers that control desktops or browsers",
+        "Hard to discover and test which MCP servers work with which clients",
+        "No auditing of what data MCP tools send out"
       ],
       "ideas": [
         {
-          "title": "MCP Conformance Tester",
-          "pitch": "A CLI that checks an MCP server's tool schemas and error handling and how well it works across clients. It is for MCP server authors.",
-          "why_now": "New MCP servers are shipping from 3D engines like sculta and from companies like Nubank.",
+          "title": "MCP Permission Proxy",
+          "pitch": "A proxy that wraps any stdio MCP server, applying per-tool allow lists and keeping an audit log. Users connecting desktop-control servers like DeskDive would use it.",
+          "why_now": "Computer-use MCP servers like DeskDive and freefall are growing fast.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "MCP Policy Gateway",
-          "pitch": "A proxy that labels MCP tools as read or write and requires approval for risky calls such as payments. It is for users connecting agents to financial or personal services.",
-          "why_now": "Nubank's MCP server (88 points) puts financial actions within reach of agents.",
-          "difficulty": "advanced",
-          "good_for_students": false
+          "title": "MCP Compat Tester",
+          "pitch": "A harness that runs an MCP server against several clients and reports which tools and schemas work. MCP server authors would use it.",
+          "why_now": "MCP servers are now shipping in unrelated domains, from 3D modeling (sculta) to trading.",
+          "difficulty": "intermediate",
+          "good_for_students": true
         },
         {
-          "title": "MCP Server Finder",
-          "pitch": "A searchable directory that indexes MCP servers by capability and shows their trust signals. It is for developers choosing which tools to connect.",
-          "why_now": "MCP servers now show up across 3D, intelligence data, recording and finance projects in this data.",
-          "difficulty": "beginner",
-          "good_for_students": true
+          "title": "Skill-to-MCP Bridge",
+          "pitch": "A tool that turns catalog agent skills into MCP tools that any client can call. People who use more than one agent CLI would use it.",
+          "why_now": "agentic-awesome-skills lists 3,899+ skills across Claude Code, Codex, Cursor and Gemini CLI.",
+          "difficulty": "advanced",
+          "good_for_students": false
         }
       ]
     },
     "repos": [
+      "walidboulanouar/freefall",
       "wrong-nebula/sculta",
       "BaaRai/ARTEX",
-      "heygen-com/hyperframes",
-      "gary23w/f-ck_data_brokers",
-      "mksglu/context-mode",
-      "koala73/worldmonitor",
-      "walidboulanouar/freefall",
-      "clipy-recorder/clipy"
+      "doorlessai/explainer-video",
+      "fastrepl/anarlog",
+      "sickn33/agentic-awesome-skills",
+      "ruvnet/RuView",
+      "HKUDS/Vibe-Trading"
     ],
-    "analyzed_at": "2026-12-15T13:26:42+00:00"
+    "analyzed_at": "2026-12-22T13:05:22+00:00"
   },
   "browser-agents": {
     "analysis": {
@@ -414,48 +411,47 @@
   },
   "local-inference": {
     "analysis": {
-      "why_trending": "Engines that run large models on consumer hardware are growing: Strata gained 825 stars and magnitude, which splits models across GPU, RAM and SSD, gained 786. Local alternatives to cloud media services are also popular, with VoiceStudio gaining 826 stars. On r/LocalLLaMA, people are discussing GGUF releases of DeepSeek-V4.1-Flash and new ternary quantization in llama.cpp.",
-      "what_exists": "Options include llama.cpp, engines tuned for specific hardware like basalt for Blackwell GPUs, hardware-fit checkers like llmfit, and local voice and music models. One-click installers lower the barrier to getting started.",
+      "why_trending": "Local media models lead this category: VoiceStudio added +1582 as a local ElevenLabs alternative, and ACE-Music +587. Hardware-specific engines like basalt for Blackwell, plus voice desktop assistants, show demand for private, on-device AI.",
+      "what_exists": "There are llama.cpp, Ollama-based installers, GGUF quantizations and local voice and music models. Infra like 3FS serves larger deployments.",
       "gaps": [
-        "No shared way to compare these engines on the same machine",
-        "Hard to tell how much quality is lost at each quantization level",
-        "Hard to predict how fast GPU/RAM/SSD offloading will run",
-        "Beginners lack small, hands-on engine tutorials"
+        "Hard to know which model and quantization fits your hardware",
+        "No unified local API for voice, music and LLM models",
+        "Few safeguards against misuse of local voice cloning"
       ],
       "ideas": [
         {
-          "title": "Local Engine Bench",
-          "pitch": "A tool that runs one prompt set through llama.cpp, Strata and magnitude and reports speed and memory use on your machine. It is for local LLM users choosing an engine.",
-          "why_now": "Several new inference engines are gaining stars at the same time.",
+          "title": "Hardware Fit Advisor",
+          "pitch": "A CLI that profiles your GPU or CPU and recommends GGUF models and quantizations with measured speed. Hobbyists and students running local models would use it.",
+          "why_now": "New GGUF releases like Nemotron Cascade and Blackwell engines like basalt make the choice harder.",
+          "difficulty": "beginner",
+          "good_for_students": true
+        },
+        {
+          "title": "Local Media Gateway",
+          "pitch": "One local OpenAI-compatible server that routes TTS, transcription and music requests to models like VoiceStudio and ACE-Music. App developers would use it.",
+          "why_now": "Local voice and music models are among the fastest-growing projects here.",
           "difficulty": "intermediate",
           "good_for_students": true
         },
         {
-          "title": "Quant Quality Probe",
-          "pitch": "A tool that compares outputs across GGUF quantization levels on small task sets. It is for people downloading new GGUF releases.",
-          "why_now": "New ternary quantization in llama.cpp and DeepSeek GGUF releases are being discussed on r/LocalLLaMA.",
-          "difficulty": "intermediate",
-          "good_for_students": true
-        },
-        {
-          "title": "Offload Planner",
-          "pitch": "A tool that builds on llmfit-style hardware checks to recommend how to split a model across GPU, RAM and SSD and estimate the resulting speed. It is for users with limited VRAM.",
-          "why_now": "magnitude (+786) made multi-tier offloading popular, and llmfit (+529) shows people want to know what will fit on their hardware.",
+          "title": "Voice Consent Watermark",
+          "pitch": "A plugin for local TTS that requires a consent recording and embeds an audio watermark in the output. Creators using voice cloning responsibly would use it.",
+          "why_now": "VoiceStudio's growth brings voice cloning onto any desktop.",
           "difficulty": "advanced",
           "good_for_students": false
         }
       ]
     },
     "repos": [
-      "Niko1221/Strata",
-      "magnitudedev/magnitude",
-      "langbot-app/LangBot",
-      "jesdga95/basalt",
-      "51bodila/all-uncensored-ai",
       "debpalash/VoiceStudio",
+      "saadkamal/opensky",
       "ACE-Music/ACE-Music-V1-Flash",
-      "AlexsJones/llmfit"
+      "codeWithNitish01/OpenUltron",
+      "jesdga95/basalt",
+      "deepseek-ai/3FS",
+      "51bodila/all-uncensored-ai",
+      "lymvista/DeskDive"
     ],
-    "analyzed_at": "2026-12-15T13:26:42+00:00"
+    "analyzed_at": "2026-12-22T13:05:22+00:00"
   }
 }
