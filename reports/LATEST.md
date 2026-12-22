@@ -1,49 +1,49 @@
-# TrendForge daily report — 2026-12-21
+# TrendForge daily report — 2026-12-22
 
-_775 repositories and 206 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
+_776 repositories and 92 discussions analyzed from api, hackernews, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **LLM Apps & RAG** | 44.9k | +3% | [mitnc](https://github.com/the-shop/mitnc), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [freefall](https://github.com/walidboulanouar/freefall) |
-| 2 | **AI Agents** | 39.9k | -19% | [sculta](https://github.com/wrong-nebula/sculta), [freefall](https://github.com/walidboulanouar/freefall), [ARTEX](https://github.com/BaaRai/ARTEX) |
-| 3 | **Infra, Self-hosting & Security** | 27.9k | +17% | [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park), [tailremote](https://github.com/LewisOrton/tailremote), [ARTEX](https://github.com/BaaRai/ARTEX) |
-| 4 | **AI Coding Tools** | 27.6k | -33% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [cinetic](https://github.com/Leonxlnx/cinetic), [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) |
-| 5 | **MCP Tooling** | 24.8k | -1% | [sculta](https://github.com/wrong-nebula/sculta), [freefall](https://github.com/walidboulanouar/freefall), [ARTEX](https://github.com/BaaRai/ARTEX) |
-| 6 | **Developer Tools** | 20.8k | -33% | [sculta](https://github.com/wrong-nebula/sculta), [NOCA](https://github.com/NVIDIA/NOCA), [humanoit](https://github.com/azakhary/humanoit) |
-| 7 | **Web & App Frameworks** | 18.1k | -4% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [immich](https://github.com/immich-app/immich) |
-| 8 | **Local Inference** | 12.2k | -23% | [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash), [magnitude](https://github.com/magnitudedev/magnitude), [opensky](https://github.com/saadkamal/opensky) |
+| 1 | **AI Agents** | 41.6k | -21% | [freefall](https://github.com/walidboulanouar/freefall), [cinetic](https://github.com/Leonxlnx/cinetic), [sculta](https://github.com/wrong-nebula/sculta) |
+| 2 | **LLM Apps & RAG** | 39.3k | -12% | [freefall](https://github.com/walidboulanouar/freefall), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [mitnc](https://github.com/the-shop/mitnc) |
+| 3 | **MCP Tooling** | 28.4k | +0% | [freefall](https://github.com/walidboulanouar/freefall), [sculta](https://github.com/wrong-nebula/sculta), [ARTEX](https://github.com/BaaRai/ARTEX) |
+| 4 | **AI Coding Tools** | 22.3k | -48% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [cinetic](https://github.com/Leonxlnx/cinetic), [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) |
+| 5 | **Infra, Self-hosting & Security** | 21.9k | -6% | [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park), [Decepticon](https://github.com/BitterSecurity/Decepticon), [ARTEX](https://github.com/BaaRai/ARTEX) |
+| 6 | **Developer Tools** | 16.2k | -52% | [sculta](https://github.com/wrong-nebula/sculta), [NOCA](https://github.com/NVIDIA/NOCA), [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) |
+| 7 | **Web & App Frameworks** | 14.9k | -14% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [anarlog](https://github.com/fastrepl/anarlog) |
+| 8 | **Local Inference** | 13.7k | -9% | [VoiceStudio](https://github.com/debpalash/VoiceStudio), [opensky](https://github.com/saadkamal/opensky), [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [the-shop/mitnc](https://github.com/the-shop/mitnc) | 17.8k | +10.2k today | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 68.2k | +1.7k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [anthropics/rattle](https://github.com/anthropics/rattle) | 28.1k | +4.5k today |  |
-| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 23.0k | +2.3k today | A cross-platform client that aggregates adult content. |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 30.4k | +1.9k today | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 34.8k | +1.2k today | A small pure-Rust headless 3D B-rep modeling engine with a CLI and MCP server, inspired by Blender. |
-| [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | 16.7k | +1.2k today | A D3D12 compatibility layer and launcher for running Xbox Series games on Windows. |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 37.6k | +2.5k today | An open-source voice and screen agent for macOS that works with any model. |
-| [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | 12.7k | +664 today | A tiny native remote desktop host for macOS, Windows and Omarchy that runs over Tailscale or LAN. |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 48.3k | +1.0k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
-| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 4.9k | +3.1k today | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 8.0k | +1.9k today | Cinematic launch films and motion design from code, directed by your coding agent. |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 21.5k | +642 today | An autonomous AI agent for red-team hacking. |
-| [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | 8.7k | +2.0k today | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and T… |
-| [tiann/iDroid](https://github.com/tiann/iDroid) | 18.1k | +631 today | Runs unmodified iOS natively on Android inside an ordinary app, with no root and no CPU emulation. It is a work in progress. |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 354.3k | +817 today | Matt Pocock's personal set of agent skills for engineering work. |
-| [rokartur/rscode](https://github.com/rokartur/rscode) | 14.4k | +372 today | VS Code 1.150.0 rebuilt as a native Rust app on GPUI, and it still runs the regular extensions. |
-| [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 7.0k | +831 today | A local text-to-song model that combines a looped 2B language model, a DiT and an audio decoder. |
-| [google/GNM](https://github.com/google/GNM) | 5.6k | +1.8k today | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
-| [LEXUGE/robotic](https://github.com/LEXUGE/robotic) | 785 | +775 today | Block known Anthropic source networks |
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 23.6k | +479 today | An open-source inference engine that splits models across GPU, RAM and SSD. |
-| [azakhary/humanoit](https://github.com/azakhary/humanoit) | 5.9k | +1.0k today | Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation. |
-| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 74.6k | +379 today | from vibe coding to agentic engineering - practice makes claude perfect |
-| [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 11.1k | +186 today | A Python script that sends opt-out and deletion requests to data brokers for you. |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 100.5k | +307 today | dsh plugin that claims free, unlimited access to frontier models with no API key. |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 38.5k | +873 today | An open-source voice and screen agent for macOS that works with any model. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 68.8k | +598 today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 31.0k | +589 today | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 8.8k | +1.9k today | Cinematic launch films and motion design from code, directed by your coding agent. |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 35.3k | +440 today | A small pure-Rust headless 3D B-rep modeling engine with a CLI and MCP server, inspired by Blender. |
+| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 6.3k | +3.3k today | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. |
+| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 23.6k | +635 today | A cross-platform client that aggregates adult content. |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 133.1k | +1.6k today | Fully local, open-source alternative to ElevenLabs for voice cloning, dubbing and transcription. |
+| [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | 17.3k | +545 today | A D3D12 compatibility layer and launcher for running Xbox Series games on Windows. |
+| [the-shop/mitnc](https://github.com/the-shop/mitnc) | 19.5k | +1.7k today | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC |
+| [anthropics/rattle](https://github.com/anthropics/rattle) | 29.7k | +1.6k today |  |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 21.9k | +418 today | An autonomous AI agent for red-team hacking. |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 48.8k | +463 today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
+| [saadkamal/opensky](https://github.com/saadkamal/opensky) | 7.1k | +189 today | An experimental open-source desktop agent that controls macOS, Windows and Linux by voice or text. |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 354.6k | +323 today | Matt Pocock's personal set of agent skills for engineering work. |
+| [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | 13.0k | +220 today | A tiny native remote desktop host for macOS, Windows and Omarchy that runs over Tailscale or LAN. |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | 18.2k | +189 today | Runs unmodified iOS natively on Android inside an ordinary app, with no root and no CPU emulation. It is a work in progress. |
+| [google-research/harness2](https://github.com/google-research/harness2) | 31.8k | +941 today | A framework for recursive agent harnessing that tunes prompts, tools, memory and orchestration while model weights stay fixed. |
+| [google/GNM](https://github.com/google/GNM) | 6.6k | +1.8k today | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
+| [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | 9.5k | +829 today | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and T… |
+| [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | 7.1k | +86 today | A local text-to-song model that combines a looped 2B language model, a DiT and an audio decoder. |
+| [rokartur/rscode](https://github.com/rokartur/rscode) | 14.5k | +152 today | VS Code 1.150.0 rebuilt as a native Rust app on GPUI, and it still runs the regular extensions. |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 74.8k | +211 today | from vibe coding to agentic engineering - practice makes claude perfect |
+| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 5.1k | +286 today | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & C… |
+| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 23.9k | +236 today | An open-source inference engine that splits models across GPU, RAM and SSD. |
 
 ### 🎓 For students
 
@@ -51,21 +51,21 @@ _775 repositories and 206 discussions analyzed from api, hackernews, reddit, sea
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 90.4k | +189 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 291.9k | +29 today | Curated list of project-based tutorials |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374.2k | +41 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 11.4k | +107 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
-| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | 110.3k | +70 today | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404.1k | +53 today | A large curated list of free programming books and learning resources in many languages. |
-| [opf/openproject](https://github.com/opf/openproject) | 18.5k | +37 today | OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alterna… |
-| [krahets/hello-algo](https://github.com/krahets/hello-algo) | 133.5k | +49 today | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460.4k | +23 today | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
-| [DozenTwelve/Papermorph](https://github.com/DozenTwelve/Papermorph) | 3.3k | +33 today | An AI skill that turns books into animated, narrated, interactive web experiences |
-| [amitshekhariitbhu/forward-deployed-engineer-roadmap](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) | 1.7k | +28 today | Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with a blog for every topic. |
-| [priyankavergadia/fde-cookbook](https://github.com/priyankavergadia/fde-cookbook) | 347 | +3 today | How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the cus… |
-| [byoungd/up](https://github.com/byoungd/up) | 71.6k | +16 today | 人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。 |
-| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 92.9k | +22 today | 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all |
-| [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design) | 47.5k | +5 today | Learn how to design systems at scale and prepare for system design interviews |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 90.5k | +68 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 292.0k | +25 today | Curated list of project-based tutorials |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374.2k | +29 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | 110.3k | +79 today | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 11.4k | +14 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404.1k | +38 today | A large curated list of free programming books and learning resources in many languages. |
+| [krahets/hello-algo](https://github.com/krahets/hello-algo) | 133.5k | +16 today | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 |
+| [opf/openproject](https://github.com/opf/openproject) | 18.5k | +14 today | OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alterna… |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460.4k | +6 today | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
+| [DozenTwelve/Papermorph](https://github.com/DozenTwelve/Papermorph) | 3.3k | +10 today | An AI skill that turns books into animated, narrated, interactive web experiences |
+| [amitshekhariitbhu/forward-deployed-engineer-roadmap](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) | 1.7k | +13 today | Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with a blog for every topic. |
+| [byoungd/up](https://github.com/byoungd/up) | 71.6k | +11 today | 人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。 |
+| [karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design) | 47.5k | +3 today | Learn how to design systems at scale and prepare for system design interviews |
+| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 93.0k | +10 today | 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all |
+| [bohr109/cs329z-learning-notes](https://github.com/bohr109/cs329z-learning-notes) | 787 | +33 today | Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field notes, and study paths for building, testing, and debugging… |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
@@ -73,26 +73,16 @@ _775 repositories and 206 discussions analyzed from api, hackernews, reddit, sea
 - [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 113.0k★ · TypeScript
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 90.6k★ · Rust
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 96.0k★ · TypeScript
-- [langgenius/dify](https://github.com/langgenius/dify/contribute) — 163.5k★ · Python
 - [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 99.3k★ · Python
+- [langgenius/dify](https://github.com/langgenius/dify/contribute) — 163.5k★ · Python
 - [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/contribute) — 137.8k★ · TypeScript
+- [microsoft/vscode](https://github.com/microsoft/vscode/contribute) — 194.6k★ · TypeScript
 - [pytorch/pytorch](https://github.com/pytorch/pytorch/contribute) — 106.2k★ · Python
-- [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid/contribute) — 91.6k★ · TypeScript
 - [oven-sh/bun](https://github.com/oven-sh/bun/contribute) — 97.5k★ · Rust
-- [elastic/elasticsearch](https://github.com/elastic/elasticsearch/contribute) — 79.6k★ · Java
-- [metabase/metabase](https://github.com/metabase/metabase/contribute) — 51.0k★ · Clojure
+- [juspay/hyperswitch](https://github.com/juspay/hyperswitch/contribute) — 47.1k★ · Rust
+- [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid/contribute) — 91.6k★ · TypeScript
 
 ### 💡 Build opportunities
-
-#### LLM Apps & RAG
-
-Agent skills and harnesses lead this category: ponytail gained 6790 stars and orca 3039, and a mobile client for DeepSeek Harness (dsh-Go) gained 2787. On r/ClaudeAI, posts about giving Claude access to personal tools reached 2066 and 732 points. An LLM Memory Calculator reached 132 points on Hacker News.
-
-**Gaps:** Unclear safety for personal-data integrations like calendar access; No way to verify whether 'free model' plugins are legitimate or safe; Hard to know what a long agent session actually costs in tokens; Knowledge-base quality in chat bots is rarely checked
-
-- **Personal Integration Permission Layer** _(intermediate 🎓)_ — A local broker that gives assistants limited, revocable access to calendar, email and files, with an action log. It is for people connecting Claude to their personal life.
-- **Plugin Trust Checker** _(intermediate 🎓)_ — A tool that inspects LLM plugins for where they send data and what credentials they handle before you install them. It is for users of dsh and similar plugin ecosystems.
-- **Session Cost Visualizer** _(beginner 🎓)_ — A tool that reads agent session logs and shows where tokens and money go, turn by turn. It is for heavy users of chat and coding agents.
 
 #### AI Agents
 
@@ -104,15 +94,25 @@ Running coding agents at scale (orca +3039) and agents that do specialized work 
 - **Memory Bench Harness** _(intermediate 🎓)_ — A small test suite that plugs in different memory backends and scores how well an agent recalls past tasks. It is for teams deciding whether to adopt a memory layer like hindsight.
 - **Red-Team Scope Guard** _(advanced)_ — A proxy that sits in front of pentest agents, enforces the allowed targets and records every action for reporting. It is for security teams trying tools like Decepticon or ARTEX.
 
-#### Infra, Self-hosting & Security
+#### LLM Apps & RAG
 
-Remote access tools (tailremote +2579) and AI-driven offensive security (Decepticon, ARTEX, shannon) are growing fast. Local and uncensored AI stacks are also rising. A Hacker News post about getting hacked and taking local security more seriously drew 349 points.
+Agent skills and harnesses lead this category: ponytail gained 6790 stars and orca 3039, and a mobile client for DeepSeek Harness (dsh-Go) gained 2787. On r/ClaudeAI, posts about giving Claude access to personal tools reached 2066 and 732 points. An LLM Memory Calculator reached 132 points on Hacker News.
 
-**Gaps:** Little hardening guidance for local machines that run agents; Docker tools mark in-use volumes as safe to prune; Lightweight file-based wikis for homelabs are hard to find; AI pentest results are hard to triage
+**Gaps:** Unclear safety for personal-data integrations like calendar access; No way to verify whether 'free model' plugins are legitimate or safe; Hard to know what a long agent session actually costs in tokens; Knowledge-base quality in chat bots is rarely checked
 
-- **Local Dev Security Audit** _(beginner 🎓)_ — A CLI that checks a developer machine for exposed tokens, risky agent permissions and open ports, then gives fixes. It is for developers running agents and self-hosted tools locally.
-- **Safe Docker Prune** _(beginner 🎓)_ — A tool that cross-checks compose files and stopped containers before suggesting which volumes to delete. It is for self-hosters.
-- **Pentest Findings Triage** _(intermediate)_ — A tool that merges output from shannon, Decepticon and similar tools, removes duplicates and ranks issues by how exploitable they are. It is for small security teams.
+- **Personal Integration Permission Layer** _(intermediate 🎓)_ — A local broker that gives assistants limited, revocable access to calendar, email and files, with an action log. It is for people connecting Claude to their personal life.
+- **Plugin Trust Checker** _(intermediate 🎓)_ — A tool that inspects LLM plugins for where they send data and what credentials they handle before you install them. It is for users of dsh and similar plugin ecosystems.
+- **Session Cost Visualizer** _(beginner 🎓)_ — A tool that reads agent session logs and shows where tokens and money go, turn by turn. It is for heavy users of chat and coding agents.
+
+#### MCP Tooling
+
+MCP servers are becoming the default interface for specialized engines, such as sculta for 3D and worldmonitor for global intelligence data, and for recorders and skill packs. Companies are starting to ship them too: Nubank's MCP server announcement drew 88 points on Hacker News. Tools that feed agents richer context, like clipy and context-mode, are also growing.
+
+**Gaps:** No security review process for third-party MCP servers, especially in finance; Few tools for testing MCP servers against different clients; MCP calls lack permission prompts that match how risky the action is; Hard to discover which MCP server fits a task
+
+- **MCP Conformance Tester** _(intermediate 🎓)_ — A CLI that checks an MCP server's tool schemas and error handling and how well it works across clients. It is for MCP server authors.
+- **MCP Policy Gateway** _(advanced)_ — A proxy that labels MCP tools as read or write and requires approval for risky calls such as payments. It is for users connecting agents to financial or personal services.
+- **MCP Server Finder** _(beginner 🎓)_ — A searchable directory that indexes MCP servers by capability and shows their trust signals. It is for developers choosing which tools to connect.
 
 #### AI Coding Tools
 
@@ -124,15 +124,15 @@ Skills that steer coding agents (ponytail +6790) and orchestrators (orca +3039) 
 - **Cross-Agent Skill Converter** _(intermediate 🎓)_ — A converter that ports skills and plugins between Claude Code, Codex and the Cursor plugin spec. It is for developers who use several agents.
 - **Fleet Diff Reviewer** _(advanced)_ — A review interface that groups, ranks and summarizes pull requests from many parallel agents. It is for developers running orca-style fleets.
 
-#### MCP Tooling
+#### Infra, Self-hosting & Security
 
-MCP servers are becoming the default interface for specialized engines, such as sculta for 3D and worldmonitor for global intelligence data, and for recorders and skill packs. Companies are starting to ship them too: Nubank's MCP server announcement drew 88 points on Hacker News. Tools that feed agents richer context, like clipy and context-mode, are also growing.
+Remote access tools (tailremote +2579) and AI-driven offensive security (Decepticon, ARTEX, shannon) are growing fast. Local and uncensored AI stacks are also rising. A Hacker News post about getting hacked and taking local security more seriously drew 349 points.
 
-**Gaps:** No security review process for third-party MCP servers, especially in finance; Few tools for testing MCP servers against different clients; MCP calls lack permission prompts that match how risky the action is; Hard to discover which MCP server fits a task
+**Gaps:** Little hardening guidance for local machines that run agents; Docker tools mark in-use volumes as safe to prune; Lightweight file-based wikis for homelabs are hard to find; AI pentest results are hard to triage
 
-- **MCP Conformance Tester** _(intermediate 🎓)_ — A CLI that checks an MCP server's tool schemas and error handling and how well it works across clients. It is for MCP server authors.
-- **MCP Policy Gateway** _(advanced)_ — A proxy that labels MCP tools as read or write and requires approval for risky calls such as payments. It is for users connecting agents to financial or personal services.
-- **MCP Server Finder** _(beginner 🎓)_ — A searchable directory that indexes MCP servers by capability and shows their trust signals. It is for developers choosing which tools to connect.
+- **Local Dev Security Audit** _(beginner 🎓)_ — A CLI that checks a developer machine for exposed tokens, risky agent permissions and open ports, then gives fixes. It is for developers running agents and self-hosted tools locally.
+- **Safe Docker Prune** _(beginner 🎓)_ — A tool that cross-checks compose files and stopped containers before suggesting which volumes to delete. It is for self-hosters.
+- **Pentest Findings Triage** _(intermediate)_ — A tool that merges output from shannon, Decepticon and similar tools, removes duplicates and ranks issues by how exploitable they are. It is for small security teams.
 
 #### Developer Tools
 
@@ -186,19 +186,19 @@ Students are anxious about jobs: career threads scored 116-117 points, and local
 
 ### 💬 Most-discussed
 
-- [Anthropic is becoming one of the greatest threats to scientific freedom](https://news.ycombinator.com/item?id=50965083) — Hacker News, 2904 points
-- [MIT + NO CLAUDE License (MITNC-1.0)](https://news.ycombinator.com/item?id=50966598) — Hacker News, 2127 points
-- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) — Hacker News, 1860 points
-- [Block Anthropic traffic from your websites](https://news.ycombinator.com/item?id=50976255) — Hacker News, 1585 points
-- [Goodbye, Anthropic](https://news.ycombinator.com/item?id=50983207) — Hacker News, 1514 points
-- [Don't pay Claude API rates](https://news.ycombinator.com/item?id=50971112) — Hacker News, 978 points
-- [It's already too late](https://news.ycombinator.com/item?id=50978627) — Hacker News, 840 points
-- [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901) — Hacker News, 839 points
-- [I got a live feed of everyone's Gemini chat titles](https://news.ycombinator.com/item?id=50980867) — Hacker News, 809 points
-- [Cloudflare blocks users who try to avoid being fingerprinted](https://news.ycombinator.com/item?id=50975635) — Hacker News, 752 points
-- [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) — Hacker News, 655 points
-- [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://news.ycombinator.com/item?id=50983657) — Hacker News, 574 points
-- [TypeScript's new Content Mapper API is a big deal](https://news.ycombinator.com/item?id=50974454) — Hacker News, 567 points
-- [Anthropic to block Claude from being used to pretrain new AI models](https://news.ycombinator.com/item?id=50984048) — Hacker News, 555 points
-- [Anthropic's developer backlash has officially broken a GitHub record](https://news.ycombinator.com/item?id=50983734) — Hacker News, 538 points
+- [Goodbye, Anthropic](https://news.ycombinator.com/item?id=50983207) — Hacker News, 1702 points
+- [Block Anthropic traffic from your websites](https://news.ycombinator.com/item?id=50976255) — Hacker News, 1629 points
+- [Not a great way for paying back what you learned from others](https://news.ycombinator.com/item?id=50988103) — Hacker News, 1300 points
+- [Opus 5.6 and Sonnet 5.6](https://news.ycombinator.com/item?id=50995718) — Hacker News, 897 points
+- [It's already too late](https://news.ycombinator.com/item?id=50978627) — Hacker News, 895 points
+- [I hope Anthropic don’t bring an end to our luck](https://news.ycombinator.com/item?id=50991352) — Hacker News, 857 points
+- [I got a live feed of everyone's Gemini chat titles](https://news.ycombinator.com/item?id=50980867) — Hacker News, 844 points
+- [Cloudflare blocks users who try to avoid being fingerprinted](https://news.ycombinator.com/item?id=50975635) — Hacker News, 779 points
+- [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) — Hacker News, 758 points
+- [Pi Roam](https://news.ycombinator.com/item?id=50993391) — Hacker News, 648 points
+- [There's currently no reason to use Fable 5.2 or Opus 5.5](https://news.ycombinator.com/item?id=50994244) — Hacker News, 596 points
+- [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://news.ycombinator.com/item?id=50983657) — Hacker News, 596 points
+- [TypeScript's new Content Mapper API is a big deal](https://news.ycombinator.com/item?id=50974454) — Hacker News, 574 points
+- [Anthropic's developer backlash has officially broken a GitHub record](https://news.ycombinator.com/item?id=50983734) — Hacker News, 570 points
+- [Anthropic to block Claude from being used to pretrain new AI models](https://news.ycombinator.com/item?id=50984048) — Hacker News, 563 points
 
