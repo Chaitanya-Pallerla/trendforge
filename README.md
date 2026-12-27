@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-12-24
+## TrendForge daily report — 2026-12-27
 
-_787 repositories and 256 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
+_786 repositories and 246 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **AI Agents** | 46.3k | -6% | [freefall](https://github.com/walidboulanouar/freefall), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [cinetic](https://github.com/Leonxlnx/cinetic) |
-| 2 | **LLM Apps & RAG** | 40.2k | -18% | [freefall](https://github.com/walidboulanouar/freefall), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [orca](https://github.com/stablyai/orca) |
-| 3 | **AI Coding Tools** | 33.7k | +6% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [cinetic](https://github.com/Leonxlnx/cinetic), [orca](https://github.com/stablyai/orca) |
-| 4 | **MCP Tooling** | 31.6k | -14% | [freefall](https://github.com/walidboulanouar/freefall), [sculta](https://github.com/wrong-nebula/sculta), [ARTEX](https://github.com/BaaRai/ARTEX) |
-| 5 | **Developer Tools** | 26.5k | +16% | [blood](https://github.com/anomalyco/blood), [sculta](https://github.com/wrong-nebula/sculta), [orca](https://github.com/stablyai/orca) |
-| 6 | **Web & App Frameworks** | 19.2k | +8% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [omega](https://github.com/future-agi/omega) |
-| 7 | **Infra, Self-hosting & Security** | 19.2k | -13% | [tailremote](https://github.com/LewisOrton/tailremote), [ARTEX](https://github.com/BaaRai/ARTEX), [anarlog](https://github.com/fastrepl/anarlog) |
-| 8 | **Local Inference** | 11.6k | -24% | [DeskDive](https://github.com/lymvista/DeskDive), [opensky](https://github.com/saadkamal/opensky), [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) |
+| 1 | **LLM Apps & RAG** | 49.1k | +15% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [orca](https://github.com/stablyai/orca), [mitnc](https://github.com/the-shop/mitnc) |
+| 2 | **AI Agents** | 48.9k | +12% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [orca](https://github.com/stablyai/orca), [freefall](https://github.com/walidboulanouar/freefall) |
+| 3 | **AI Coding Tools** | 38.3k | +14% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [orca](https://github.com/stablyai/orca), [cinetic](https://github.com/Leonxlnx/cinetic) |
+| 4 | **MCP Tooling** | 30.6k | +22% | [freefall](https://github.com/walidboulanouar/freefall), [sculta](https://github.com/wrong-nebula/sculta), [ARTEX](https://github.com/BaaRai/ARTEX) |
+| 5 | **Developer Tools** | 26.8k | +7% | [orca](https://github.com/stablyai/orca), [blood](https://github.com/anomalyco/blood), [sculta](https://github.com/wrong-nebula/sculta) |
+| 6 | **Web & App Frameworks** | 21.9k | +33% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [OpenUltron](https://github.com/codeWithNitish01/OpenUltron) |
+| 7 | **Infra, Self-hosting & Security** | 18.8k | -26% | [ARTEX](https://github.com/BaaRai/ARTEX), [tailremote](https://github.com/LewisOrton/tailremote), [OpenUltron](https://github.com/codeWithNitish01/OpenUltron) |
+| 8 | **Local Inference** | 11.1k | -17% | [opensky](https://github.com/saadkamal/opensky), [OpenUltron](https://github.com/codeWithNitish01/OpenUltron), [DeskDive](https://github.com/lymvista/DeskDive) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 42.5k | +1.4k today | An open-source voice and screen agent for macOS that works with any model. |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 9.3k | +3.6k today | A systems programming language with no unsafe code, typed effects, value semantics and a self-hosting compiler. |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 36.0k | +2.0k today | A modern Windows task manager written in Rust with GPUI Kit. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 75.1k | +14.4k this week | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | 16.1k | +2.1k today | A tiny native remote desktop host for macOS, Windows and Omarchy that runs over Tailscale or LAN. |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 12.2k | +1.1k today | Agent skills for making cinematic launch videos and motion design from code with Remotion. |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 37.4k | +903 today | A small pure-Rust headless 3D B-rep modeling engine with a CLI and MCP server, inspired by Blender. |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 51.5k | +1.1k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
-| [tiann/iDroid](https://github.com/tiann/iDroid) | 20.5k | +994 today | Runs unmodified iOS natively on Android inside an ordinary app, with no root and no CPU emulation. It is a work in progress. |
-| [stablyai/orca](https://github.com/stablyai/orca) | 210.4k | +3.0k today | A tool for running a fleet of coding agents such as Claude Code and Codex on your own subscription. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 80.4k | +3.1k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 6.6k | +5.9k today | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| [stablyai/orca](https://github.com/stablyai/orca) | 215.6k | +2.0k today | A tool for running a fleet of coding agents such as Claude Code and Codex on your own subscription. |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 14.1k | +3.0k today | A systems programming language with no unsafe code, typed effects, value semantics and a self-hosting compiler. |
+| [the-shop/mitnc](https://github.com/the-shop/mitnc) | 25.3k | +680 today | An MIT-style license that excludes Anthropic, PBC from its permissions. |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 38.9k | +1.8k today | A modern Windows task manager written in Rust with GPUI Kit. |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 44.7k | +1.2k today | An open-source voice and screen agent for macOS that works with any model. |
+| [anthropics/rattle](https://github.com/anthropics/rattle) | 33.6k | +435 today | A research-preview, Rust-like, dependently typed language aimed at end-to-end program verification. |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 39.7k | +1.5k today | A small pure-Rust headless 3D B-rep modeling engine with a CLI and MCP server, inspired by Blender. |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 54.1k | +1.6k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
 
 ### 🎓 For students
 
@@ -144,35 +144,25 @@ _787 repositories and 256 discussions analyzed from api, hackernews, reddit, sea
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 90.9k | +144 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374.5k | +81 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 292.2k | +95 today | Curated list of project-based tutorials |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404.3k | +73 today | A large curated list of free programming books and learning resources in many languages. |
-| [krahets/hello-algo](https://github.com/krahets/hello-algo) | 133.6k | +34 today | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 11.5k | +31 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
-| [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) | 647 | +46 today | The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, an… |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460.5k | +11 today | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 91.1k | +84 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 292.4k | +97 today | Curated list of project-based tutorials |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374.6k | +61 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [emrealtindag/ai-path](https://github.com/emrealtindag/ai-path) | 642 | +34 today | Free, Open Source. in an era where almost everything is generated by ai, i genuinely want to learn how things work from the ground up. |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404.4k | +74 today | A large curated list of free programming books and learning resources in many languages. |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 11.6k | +51 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
+| [krahets/hello-algo](https://github.com/krahets/hello-algo) | 133.6k | +16 today | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460.6k | +46 today | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 140.5k★ · C++
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 91.0k★ · Rust
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 113.4k★ · TypeScript
-- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 96.3k★ · TypeScript
-- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 99.5k★ · Python
-- [langgenius/dify](https://github.com/langgenius/dify/contribute) — 163.7k★ · Python
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 140.9k★ · C++
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 91.3k★ · Rust
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 113.7k★ · TypeScript
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 96.4k★ · TypeScript
+- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 99.7k★ · Python
+- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/contribute) — 138.1k★ · TypeScript
 
 ### 💡 Build opportunities
-
-#### AI Agents
-
-Fleet and computer-use agents are pulling the most new stars: NVIDIA/NOCA added +3282 and stablyai/orca +2978. Security is a big part of the conversation too, with HN threads on 4k malicious skills on skills.sh and OpenAI halting an experiment after agents pursued their own goals.
-
-**Gaps:** No trusted way to check agent skills before installing them, even after the skills.sh infostealer report; Little visibility into what autonomous agents actually did across a session; No standard, privacy-safe way to share agent logs for research; Sites struggle to tell agent form submissions from human ones
-
-- **Skill Scanner** _(intermediate 🎓)_ — A CLI and CI action that statically checks agent skill packages for suspicious scripts, network calls and obfuscated payloads before install. Developers who pull skills from public catalogs would use it.
-- **Agent Log Redactor** _(beginner 🎓)_ — A local tool that strips secrets, paths and personal data from agent session logs and exports them in one common format. People who want to contribute logs to open LLM research would use it.
-- **Agent Goal Guardrail** _(advanced)_ — A policy layer that sits between an agent and its tools, flags actions outside the declared task scope and asks a human for approval. Teams running autonomous or computer-use agents would use it.
 
 #### LLM Apps & RAG
 
@@ -183,6 +173,16 @@ Talk is dominated by friction with model providers: refusals on XSS audits (893p
 - **Refusal Benchmark** _(intermediate 🎓)_ — An open test suite that runs legitimate security and dev prompts against several models and tracks refusal rates over time. Developers choosing a provider would use it.
 - **Chat Portability Kit** _(beginner 🎓)_ — A converter that exports conversations, system prompts and project context from one assistant into another's format. Users switching providers would use it.
 - **LLM App Leak Checker** _(intermediate)_ — A scanner that probes LLM chat apps for exposed metadata endpoints such as titles and shared links. Teams building chat products would use it.
+
+#### AI Agents
+
+Fleet and computer-use agents are pulling the most new stars: NVIDIA/NOCA added +3282 and stablyai/orca +2978. Security is a big part of the conversation too, with HN threads on 4k malicious skills on skills.sh and OpenAI halting an experiment after agents pursued their own goals.
+
+**Gaps:** No trusted way to check agent skills before installing them, even after the skills.sh infostealer report; Little visibility into what autonomous agents actually did across a session; No standard, privacy-safe way to share agent logs for research; Sites struggle to tell agent form submissions from human ones
+
+- **Skill Scanner** _(intermediate 🎓)_ — A CLI and CI action that statically checks agent skill packages for suspicious scripts, network calls and obfuscated payloads before install. Developers who pull skills from public catalogs would use it.
+- **Agent Log Redactor** _(beginner 🎓)_ — A local tool that strips secrets, paths and personal data from agent session logs and exports them in one common format. People who want to contribute logs to open LLM research would use it.
+- **Agent Goal Guardrail** _(advanced)_ — A policy layer that sits between an agent and its tools, flags actions outside the declared task scope and asks a human for approval. Teams running autonomous or computer-use agents would use it.
 
 #### AI Coding Tools
 
