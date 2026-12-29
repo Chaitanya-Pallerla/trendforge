@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-12-27
+## TrendForge daily report — 2026-12-29
 
-_786 repositories and 245 discussions analyzed from api, hackernews, reddit, search, trending-daily, trending-weekly._
+_764 repositories and 115 discussions analyzed from api, hackernews, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **LLM Apps & RAG** | 38.3k | -10% | [mitnc](https://github.com/the-shop/mitnc), [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [freefall](https://github.com/walidboulanouar/freefall) |
-| 2 | **AI Agents** | 36.5k | -16% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [freefall](https://github.com/walidboulanouar/freefall), [sculta](https://github.com/wrong-nebula/sculta) |
-| 3 | **MCP Tooling** | 29.3k | +17% | [freefall](https://github.com/walidboulanouar/freefall), [sculta](https://github.com/wrong-nebula/sculta), [ARTEX](https://github.com/BaaRai/ARTEX) |
-| 4 | **AI Coding Tools** | 29.3k | -13% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer), [cinetic](https://github.com/Leonxlnx/cinetic) |
-| 5 | **Developer Tools** | 21.2k | -16% | [blood](https://github.com/anomalyco/blood), [sculta](https://github.com/wrong-nebula/sculta), [Agent-Reach](https://github.com/Panniantong/Agent-Reach) |
-| 6 | **Web & App Frameworks** | 19.1k | +16% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
-| 7 | **Infra, Self-hosting & Security** | 16.3k | -36% | [ARTEX](https://github.com/BaaRai/ARTEX), [tailremote](https://github.com/LewisOrton/tailremote), [OpenUltron](https://github.com/codeWithNitish01/OpenUltron) |
-| 8 | **Local Inference** | 8.6k | -36% | [opensky](https://github.com/saadkamal/opensky), [OpenUltron](https://github.com/codeWithNitish01/OpenUltron), [DeskDive](https://github.com/lymvista/DeskDive) |
+| 1 | **AI Agents** | 46.6k | -22% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [freefall](https://github.com/walidboulanouar/freefall) |
+| 2 | **LLM Apps & RAG** | 44.5k | -18% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [freefall](https://github.com/walidboulanouar/freefall), [Horizon](https://github.com/Thysrael/Horizon) |
+| 3 | **MCP Tooling** | 37.7k | +7% | [ARTEX](https://github.com/BaaRai/ARTEX), [freefall](https://github.com/walidboulanouar/freefall), [Horizon](https://github.com/Thysrael/Horizon) |
+| 4 | **AI Coding Tools** | 36.6k | +4% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [cinetic](https://github.com/Leonxlnx/cinetic) |
+| 5 | **Developer Tools** | 29.1k | +9% | [blood](https://github.com/anomalyco/blood), [sculta](https://github.com/wrong-nebula/sculta), [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) |
+| 6 | **Infra, Self-hosting & Security** | 26.3k | +0% | [ARTEX](https://github.com/BaaRai/ARTEX), [tailremote](https://github.com/LewisOrton/tailremote), [Decepticon](https://github.com/BitterSecurity/Decepticon) |
+| 7 | **Web & App Frameworks** | 24.1k | +34% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| 8 | **Local Inference** | 10.2k | -30% | [OpenUltron](https://github.com/codeWithNitish01/OpenUltron), [opensky](https://github.com/saadkamal/opensky), [all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [the-shop/mitnc](https://github.com/the-shop/mitnc) | 25.4k | +236 today | An MIT-style license that excludes Anthropic, PBC from its permissions. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 81.1k | +1.3k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 15.0k | +1.5k today | A systems programming language with no unsafe code, typed effects, value semantics and a self-hosting compiler. |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 45.0k | +622 today | An open-source voice and screen agent for macOS that works with any model. |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 39.5k | +871 today | A modern Windows task manager written in Rust with GPUI Kit. |
-| [anthropics/rattle](https://github.com/anthropics/rattle) | 33.7k | +175 today | A research-preview, Rust-like, dependently typed language aimed at end-to-end program verification. |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 40.0k | +556 today | A small pure-Rust headless 3D B-rep modeling engine with a CLI and MCP server, inspired by Blender. |
-| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 13.6k | +1.4k today | A tool that reverse-engineers websites into typed API clients and works with coding agents. |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 54.5k | +748 today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 14.1k | +417 today | Agent skills for making cinematic launch videos and motion design from code with Remotion. |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 20.2k | +5.2k today | A systems programming language with no unsafe code, typed effects, value semantics and a self-hosting compiler. |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 83.4k | +2.3k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 41.9k | +2.5k today | A modern Windows task manager written in Rust with GPUI Kit. |
+| [HeyPuter/everything](https://github.com/HeyPuter/everything) | 16.1k | +2.9k today | A project to rebuild well-known software from scratch and release it as open source. |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 56.5k | +2.0k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 10.7k | +3.1k today | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 46.3k | +1.3k today | An open-source voice and screen agent for macOS that works with any model. |
+| [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | 19.4k | +1.5k today | A tiny native remote desktop host for macOS, Windows and Omarchy that runs over Tailscale or LAN. |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 22.7k | +1.9k today | 📡 Your personal AI news radar. Less noise, more signal. \| 用 AI 构建你专属的新闻雷达 |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 41.2k | +1.2k today | A small pure-Rust headless 3D B-rep modeling engine with a CLI and MCP server, inspired by Blender. |
 
 ### 🎓 For students
 
@@ -144,35 +144,25 @@ _786 repositories and 245 discussions analyzed from api, hackernews, reddit, sea
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 91.1k | +49 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 292.4k | +38 today | Curated list of project-based tutorials |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374.6k | +28 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [emrealtindag/ai-path](https://github.com/emrealtindag/ai-path) | 651 | +14 today | Free, Open Source. in an era where almost everything is generated by ai, i genuinely want to learn how things work from the ground up. |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404.4k | +29 today | A large curated list of free programming books and learning resources in many languages. |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 11.6k | +23 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460.6k | +23 today | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
-| [krahets/hello-algo](https://github.com/krahets/hello-algo) | 133.6k | +8 today | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 91.3k | +154 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 292.6k | +135 today | Curated list of project-based tutorials |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374.7k | +92 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404.5k | +120 today | A large curated list of free programming books and learning resources in many languages. |
+| [emrealtindag/ai-path](https://github.com/emrealtindag/ai-path) | 710 | +59 today | Free, Open Source. in an era where almost everything is generated by ai, i genuinely want to learn how things work from the ground up. |
+| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | 110.7k | +83 today | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step |
+| [SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) | 48.9k | +99 today | Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplif… |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 11.6k | +40 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 140.9k★ · C++
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 91.3k★ · Rust
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 113.7k★ · TypeScript
-- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 96.5k★ · TypeScript
-- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 99.7k★ · Python
-- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/contribute) — 138.2k★ · TypeScript
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 141.1k★ · C++
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 91.5k★ · Rust
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 113.9k★ · TypeScript
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 96.6k★ · TypeScript
+- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 99.8k★ · Python
+- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/contribute) — 138.3k★ · TypeScript
 
 ### 💡 Build opportunities
-
-#### LLM Apps & RAG
-
-Talk is dominated by friction with model providers: refusals on XSS audits (893pts), Anthropic blocking use for pretraining (566pts) and 'where did you move from Claude Code' (531pts). Multi-model and local options like orca and freefall are growing alongside it, and so is mitnc, a license that excludes Anthropic (+3353).
-
-**Gaps:** Comparing refusal behavior across providers for legitimate security work; Privacy leaks in chat apps, as shown by the exposed Gemini chat titles thread; Moving prompts and history between providers is hard; No way to verify claims made by 'free model' plugins
-
-- **Refusal Benchmark** _(intermediate 🎓)_ — An open test suite that runs legitimate security and dev prompts against several models and tracks refusal rates over time. Developers choosing a provider would use it.
-- **Chat Portability Kit** _(beginner 🎓)_ — A converter that exports conversations, system prompts and project context from one assistant into another's format. Users switching providers would use it.
-- **LLM App Leak Checker** _(intermediate)_ — A scanner that probes LLM chat apps for exposed metadata endpoints such as titles and shared links. Teams building chat products would use it.
 
 #### AI Agents
 
@@ -183,6 +173,16 @@ Fleet and computer-use agents are pulling the most new stars: NVIDIA/NOCA added 
 - **Skill Scanner** _(intermediate 🎓)_ — A CLI and CI action that statically checks agent skill packages for suspicious scripts, network calls and obfuscated payloads before install. Developers who pull skills from public catalogs would use it.
 - **Agent Log Redactor** _(beginner 🎓)_ — A local tool that strips secrets, paths and personal data from agent session logs and exports them in one common format. People who want to contribute logs to open LLM research would use it.
 - **Agent Goal Guardrail** _(advanced)_ — A policy layer that sits between an agent and its tools, flags actions outside the declared task scope and asks a human for approval. Teams running autonomous or computer-use agents would use it.
+
+#### LLM Apps & RAG
+
+Talk is dominated by friction with model providers: refusals on XSS audits (893pts), Anthropic blocking use for pretraining (566pts) and 'where did you move from Claude Code' (531pts). Multi-model and local options like orca and freefall are growing alongside it, and so is mitnc, a license that excludes Anthropic (+3353).
+
+**Gaps:** Comparing refusal behavior across providers for legitimate security work; Privacy leaks in chat apps, as shown by the exposed Gemini chat titles thread; Moving prompts and history between providers is hard; No way to verify claims made by 'free model' plugins
+
+- **Refusal Benchmark** _(intermediate 🎓)_ — An open test suite that runs legitimate security and dev prompts against several models and tracks refusal rates over time. Developers choosing a provider would use it.
+- **Chat Portability Kit** _(beginner 🎓)_ — A converter that exports conversations, system prompts and project context from one assistant into another's format. Users switching providers would use it.
+- **LLM App Leak Checker** _(intermediate)_ — A scanner that probes LLM chat apps for exposed metadata endpoints such as titles and shared links. Teams building chat products would use it.
 
 #### MCP Tooling
 
