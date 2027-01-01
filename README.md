@@ -106,37 +106,37 @@ dashboard (`site/`), or add tests (`tests/`). See the roadmap below.
 ## Latest
 
 <!-- TRENDFORGE:START -->
-## TrendForge daily report — 2026-12-31
+## TrendForge daily report — 2027-01-01
 
-_763 repositories and 135 discussions analyzed from api, hackernews, search, trending-daily, trending-weekly._
+_772 repositories and 122 discussions analyzed from api, hackernews, search, trending-daily, trending-weekly._
 
 ### 🔥 Trending technologies
 
 | # | Topic | Momentum | Change (7d) | Leading repos |
 |---|---|---|---|---|
-| 1 | **AI Agents** | 59.4k | +28% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [Decepticon](https://github.com/BitterSecurity/Decepticon) |
-| 2 | **LLM Apps & RAG** | 51.4k | +28% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [Decepticon](https://github.com/BitterSecurity/Decepticon), [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) |
-| 3 | **AI Coding Tools** | 50.8k | +51% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge), [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
-| 4 | **MCP Tooling** | 40.5k | +28% | [ARTEX](https://github.com/BaaRai/ARTEX), [Horizon](https://github.com/Thysrael/Horizon), [freefall](https://github.com/walidboulanouar/freefall) |
-| 5 | **Developer Tools** | 35.8k | +35% | [blood](https://github.com/anomalyco/blood), [Agent-Reach](https://github.com/Panniantong/Agent-Reach), [sculta](https://github.com/wrong-nebula/sculta) |
-| 6 | **Web & App Frameworks** | 29.1k | +51% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
-| 7 | **Infra, Self-hosting & Security** | 24.9k | +30% | [ARTEX](https://github.com/BaaRai/ARTEX), [Decepticon](https://github.com/BitterSecurity/Decepticon), [tailremote](https://github.com/LewisOrton/tailremote) |
-| 8 | **Local Inference** | 10.8k | -7% | [opensky](https://github.com/saadkamal/opensky), [OpenUltron](https://github.com/codeWithNitish01/OpenUltron), [all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) |
+| 1 | **AI Agents** | 53.8k | +13% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [Decepticon](https://github.com/BitterSecurity/Decepticon) |
+| 2 | **LLM Apps & RAG** | 46.2k | +1% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [Decepticon](https://github.com/BitterSecurity/Decepticon), [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) |
+| 3 | **AI Coding Tools** | 42.7k | +7% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [wet-pixels](https://github.com/DeadInternetStudios/wet-pixels), [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) |
+| 4 | **MCP Tooling** | 33.5k | +20% | [ARTEX](https://github.com/BaaRai/ARTEX), [freefall](https://github.com/walidboulanouar/freefall), [sculta](https://github.com/wrong-nebula/sculta) |
+| 5 | **Developer Tools** | 32.8k | +24% | [blood](https://github.com/anomalyco/blood), [sculta](https://github.com/wrong-nebula/sculta), [Agent-Reach](https://github.com/Panniantong/Agent-Reach) |
+| 6 | **Web & App Frameworks** | 26.5k | +20% | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go), [ARTEX](https://github.com/BaaRai/ARTEX), [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| 7 | **Infra, Self-hosting & Security** | 22.9k | +42% | [ARTEX](https://github.com/BaaRai/ARTEX), [Decepticon](https://github.com/BitterSecurity/Decepticon), [Trapman](https://github.com/colombo-77/Trapman) |
+| 8 | **Local Inference** | 10.5k | -6% | [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash), [opensky](https://github.com/saadkamal/opensky), [OpenUltron](https://github.com/codeWithNitish01/OpenUltron) |
 
 ### 🚀 Top repositories today
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 28.8k | +8.6k today | A systems programming language with no unsafe code, typed effects, value semantics and a self-hosting compiler. |
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 86.0k | +2.6k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 59.8k | +3.3k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
-| [HeyPuter/everything](https://github.com/HeyPuter/everything) | 18.8k | +2.7k today | A project to rebuild well-known software from scratch and release it as open source. |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 32.1k | +2.1k today | An autonomous AI agent for red-team hacking. |
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 14.7k | +2.3k today | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 24.6k | +1.9k today | 📡 Your personal AI news radar. Less noise, more signal. \| 用 AI 构建你专属的新闻雷达 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 176.6k | +1.8k today | An AI skill that gives coding agents design knowledge for building UI/UX. |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 47.7k | +1.4k today | An open-source voice and screen agent for macOS that works with any model. |
-| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | 3.6k | +3.0k today | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the … |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 35.6k | +6.8k today | A systems programming language with no unsafe code, typed effects, value semantics and a self-hosting compiler. |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 15.3k | +2.2k today | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 88.7k | +2.7k today | An Android client for DeepSeek Harness that runs on the phone itself or remotely controls DSH on a computer. |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 61.8k | +2.1k today | An English translation of ARTEX, an autonomous AI penetration testing system written in Go. |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 34.2k | +2.1k today | An autonomous AI agent for red-team hacking. |
+| [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | 5.2k | +3.4k today | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weathe… |
+| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 18.3k | +2.2k today | A tool that reverse-engineers websites into typed API clients and works with coding agents. |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 178.0k | +1.3k today | An AI skill that gives coding agents design knowledge for building UI/UX. |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 48.7k | +995 today | An open-source voice and screen agent for macOS that works with any model. |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 43.7k | +1.2k today | A small pure-Rust headless 3D B-rep modeling engine with a CLI and MCP server, inspired by Blender. |
 
 ### 🎓 For students
 
@@ -144,23 +144,23 @@ _763 repositories and 135 discussions analyzed from api, hackernews, search, tre
 
 | Repository | Stars | Growth | What it is |
 |---|---|---|---|
-| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 91.5k | +197 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
-| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 292.7k | +147 today | Curated list of project-based tutorials |
-| [oldfast1998/superagi](https://github.com/oldfast1998/superagi) | 580 | +104 today | Superagi is an AI agent platform that lets teams build and run autonomous assistants to automate workflows across tools. |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404.6k | +74 today | A large curated list of free programming books and learning resources in many languages. |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374.8k | +89 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) | 49.0k | +60 today | Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplif… |
-| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 11.7k | +96 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460.7k | +53 today | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. |
+| [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 91.6k | +87 today | A Chinese tutorial on building AI-native agents from scratch, from theory to practice. |
+| [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) | 292.8k | +97 today | Curated list of project-based tutorials |
+| [oldfast1998/superagi](https://github.com/oldfast1998/superagi) | 675 | +95 today | Superagi is an AI agent platform that lets teams build and run autonomous assistants to automate workflows across tools. |
+| [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | 110.9k | +56 today | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 404.7k | +71 today | A large curated list of free programming books and learning resources in many languages. |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 374.9k | +78 today | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) | 49.0k | +39 today | Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplif… |
+| [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 11.8k | +65 today | A knowledge graph for 10 Chinese K-12 subjects, with 4,068 topics, 6,429 prerequisite links and 16,419 questions. |
 
 **Make your first open-source contribution** (active projects with many `good first issue`s)
 
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 91.9k★ · Rust
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 141.3k★ · C++
-- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 114.2k★ · TypeScript
-- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 96.7k★ · TypeScript
-- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 99.9k★ · Python
-- [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/contribute) — 138.4k★ · TypeScript
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk/contribute) — 92.1k★ · Rust
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/contribute) — 141.6k★ · C++
+- [nexu-io/open-design](https://github.com/nexu-io/open-design/contribute) — 114.3k★ · TypeScript
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands/contribute) — 96.8k★ · TypeScript
+- [vllm-project/vllm](https://github.com/vllm-project/vllm/contribute) — 100.0k★ · Python
+- [juspay/hyperswitch](https://github.com/juspay/hyperswitch/contribute) — 47.5k★ · Rust
 
 ### 💡 Build opportunities
 
